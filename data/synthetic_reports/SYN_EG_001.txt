@@ -1,0 +1,17 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Cairo Synthetic Diagnostic Imaging Unit (Demo)
+REPORT TYPE: Bilateral Digital Mammography & Complementary Breast Ultrasound
+EXAM DATE: 2026-10-12 | CASE CODE: DEMO-BR-001
+
+CLINICAL INDICATION:
+Palpable painless lump in the upper outer quadrant of the right breast noticed 4 weeks ago.
+
+FINDINGS:
+- Breast composition: ACR category C (heterogeneously dense breast parenchyma).
+- Right breast (10 o'clock position): Irregular, spiculated, hypoechoic solid mass measuring 2.1 x 1.8 cm with fine pleomorphic microcalcifications on mammography.
+- Right axilla: One mildly enlarged axillary lymph node (short axis 1.2 cm) with focal cortical thickening (suspicious lymphadenopathy).
+- Left breast and left axilla: Unremarkable; no suspicious masses or calcifications.
+
+IMPRESSION:
+- Suspicious right breast mass classified as BI-RADS 4B (moderate suspicion for malignancy).
+- Recommendation: Ultrasound-guided core needle biopsy of the right breast mass and fine-needle assessment of the right axillary node for definitive histopathology.

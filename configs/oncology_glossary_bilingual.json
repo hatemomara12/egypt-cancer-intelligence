@@ -1,0 +1,1553 @@
+{
+  "metadata": {
+    "version": "2.0.0",
+    "scope": "Educational Bilingual Oncology, General Lab & Radiology Terminology Glossary (Release 2 — Non-Clinical)",
+    "disclaimer_en": "For patient literacy and doctor-visit preparation only. Does not constitute medical diagnosis, staging confirmation, or treatment advice.",
+    "disclaimer_ar": "لأغراض التوعية الصحية وتجهيز الأسئلة قبل زيارة الطبيب فقط. لا يُعد تشخيصاً طبياً أو تأكيداً لمرحلة المرض أو وصفة علاجية.",
+    "primary_references": [
+      "NCI Dictionary of Cancer Terms (National Cancer Institute)",
+      "MedlinePlus / NIH Medical Tests & Diagnostic Imaging",
+      "WHO / IARC Classification of Tumours",
+      "ACR BI-RADS, LI-RADS, TI-RADS & PI-RADS Reporting Lexicons",
+      "AJCC / UICC TNM Staging Principles"
+    ]
+  },
+  "terms": [
+    {
+      "term": "BI-RADS",
+      "aliases": ["BIRADS", "BI-RADS 4A", "BI-RADS 4B", "BI-RADS 4C", "BI-RADS 5"],
+      "category": "Breast Imaging",
+      "plain_en": "Breast Imaging-Reporting and Data System — a standardized 0 to 6 scale radiologists use to describe mammogram, ultrasound, or breast MRI findings and whether follow-up imaging or a biopsy is recommended.",
+      "plain_ar": "نظام قياسي (من 0 إلى 6) يستخدمه أطباء الأشعة لوصف نتائج الماموجرام أو السونار أو الرنين المغناطيسي للثدي وتحديد الحاجة للمتابعة أو أخذ عينة.",
+      "questions_for_doctor_en": [
+        "What does my specific BI-RADS category mean for my next diagnostic step?",
+        "Do I need a core needle biopsy or additional targeted imaging?"
+      ],
+      "questions_for_doctor_ar": [
+        "ماذا تعني درجة BI-RADS المذكورة في تقريري بالنسبة للخطوة التشخيصية القادمة؟",
+        "هل أحتاج إلى أخذ عينة بإبرة (خزعة) أم فحص إشعاعي إضافي؟"
+      ],
+      "source_reference": "ACR BI-RADS Atlas / NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "LI-RADS",
+      "aliases": ["LIRADS", "LI-RADS 4", "LI-RADS 5"],
+      "category": "Liver Imaging",
+      "plain_en": "Liver Imaging Reporting and Data System — a standardized scale used on contrast CT or MRI scans in patients with chronic liver disease or cirrhosis to categorize the likelihood that a liver lesion is hepatocellular carcinoma.",
+      "plain_ar": "نظام تصنيف قياسي يُستخدم في تقارير الأشعة المقطعية ثلاثية المراحل أو الرنين المغناطيسي للكبد لتقييم احتمالية كون البؤرة الكبدية ورماً كبدياً أولياً لدى مرضى الكبد المزمن.",
+      "questions_for_doctor_en": [
+        "What does this LI-RADS category mean in the context of my liver health?",
+        "Should this scan be reviewed by a multidisciplinary liver tumor board?"
+      ],
+      "questions_for_doctor_ar": [
+        "ماذا تعني فئة LI-RADS المذكورة في ضوء حالة الكبد العامة لدي؟",
+        "هل يُنصح بعرض الأشعة على لجنة أورام كبد متعددة التخصصات؟"
+      ],
+      "source_reference": "ACR LI-RADS Lexicon / WHO"
+    },
+    {
+      "term": "TNM Staging",
+      "aliases": ["TNM", "T2N1M0", "pT2N1M0", "cT2N1M0"],
+      "category": "Staging & Classification",
+      "plain_en": "A global system that summarizes the extent of a solid tumor: T describes the size/extent of the primary tumor, N describes whether nearby lymph nodes are involved, and M describes whether cancer has spread to distant organs.",
+      "plain_ar": "نظام عالمي لتوصيف مدى انتشار الورم: يرمز حرف T لحجم الورم الأساسي وامتداده، ويرمز N لتأثر الغدد الليمفاوية القريبة، بينما يشير M إلى وجود انتشار بعيد في أعضاء أخرى من عدمه.",
+      "questions_for_doctor_en": [
+        "Is this TNM description clinical (from scans) or pathological (after surgery)?",
+        "Are additional scans needed before the overall stage is finalized?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل توصيف TNM في التقرير إكلينيكي (بناءً على الأشعة) أم باثولوجي (بعد الجراحة)؟",
+        "هل هناك فحوصات إضافية مطلوبة قبل تحديد المرحلة النهائية؟"
+      ],
+      "source_reference": "AJCC / UICC TNM & NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Tumor Grade (Grade I-III)",
+      "aliases": ["Grade I", "Grade II", "Grade III", "Histologic Grade"],
+      "category": "Pathology",
+      "plain_en": "Describes how abnormal cancer cells look under a microscope compared with normal cells. Grade I (well-differentiated) generally grows more slowly, Grade II is intermediate, and Grade III (poorly differentiated) tends to grow faster.",
+      "plain_ar": "يصف مدى اختلاف شكل الخلايا الورمية تحت المجهر مقارنة بالخلايا الطبيعية؛ الدرجة الأولى (I) تكون أبطأ نمواً وأقرب للطبيعي، والثانية (II) متوسطة، والثالثة (III) أكثر نشاطاً في الانقسام.",
+      "questions_for_doctor_en": [
+        "How does the tumor grade differ from the cancer stage?",
+        "Does this grade influence which systemic or local options we will discuss?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما الفرق بين درجة الورم (Grade) ومرحلة الورم (Stage) في حالتي؟",
+        "هل تؤثر هذه الدرجة على الخيارات العلاجية التي سنناقشها؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "ER (Estrogen Receptor)",
+      "aliases": ["ER+", "ER-", "Estrogen Receptor"],
+      "category": "Breast Biomarkers",
+      "plain_en": "A protein found inside some breast cells that binds to the hormone estrogen. If a pathology test reports ER-positive (ER+), hormone-blocking therapies may be discussed by the oncologist.",
+      "plain_ar": "مستقبلات لهرمون الإستروجين قد توجد على خلايا سرطان الثدي؛ وعندما تكون إيجابية (ER+) فقد يستجيب الورم للعلاجات الهرمونية التي يقررها طبيب الأورام.",
+      "questions_for_doctor_en": [
+        "What percentage of cells tested positive for estrogen receptors?",
+        "How does ER status shape the long-term treatment plan?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هي النسبة المئوية لإيجابية مستقبلات الإستروجين في العينة؟",
+        "كيف تؤثر نتيجة مستقبلات الإستروجين على خطة المتابعة والعلاج؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "PR (Progesterone Receptor)",
+      "aliases": ["PR+", "PR-", "Progesterone Receptor"],
+      "category": "Breast Biomarkers",
+      "plain_en": "A protein inside some breast cells that binds to the hormone progesterone. Checked together with ER in immunohistochemistry (IHC) to guide hormone-receptor classification.",
+      "plain_ar": "مستقبلات لهرمون البروجسترون تُفحص مع مستقبلات الإستروجين في تحليل الصبغات المناعية لتحديد ما إذا كان الورم حساساً للهرمونات.",
+      "questions_for_doctor_en": [
+        "Are both ER and PR positive, or only one of them?",
+        "Does PR status change the choice of endocrine therapy?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل كل من ER و PR إيجابي أم أحدهما فقط؟",
+        "هل تؤثر نتيجة PR على نوع العلاج الهرموني المحتمل؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "HER2",
+      "aliases": ["HER2/neu", "HER2 3+", "HER2 2+", "HER2 0", "ERBB2"],
+      "category": "Breast Biomarkers",
+      "plain_en": "Human Epidermal Growth Factor Receptor 2 — a growth-promoting protein on the surface of breast and some stomach cells. Scored 0, 1+, 2+ (equivocal, often confirmed by FISH/ISH), or 3+ (positive, eligible for targeted anti-HER2 options).",
+      "plain_ar": "بروتين محفز للنمو على سطح بعض خلايا الثدي أو المعدة، يُقيم بدرجات من 0 إلى +3؛ النتيجة (+2) تتطلب عادةً فحصاً تأكيدياً (FISH)، والنتيجة (+3) تعني إيجابية قد تتيح استخدام علاجات موجهة.",
+      "questions_for_doctor_en": [
+        "Is my HER2 score definitive, or is a confirmatory FISH/ISH test needed?",
+        "If HER2 is positive or HER2-low, what targeted therapies are relevant to discuss?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نتيجة HER2 نهائية أم نحتاج لتحليل تأكيدي (FISH)؟",
+        "إذا كانت النتيجة إيجابية أو منخفضة (HER2-low)، ما هي العلاجات الموجهة التي يمكن مناقشتها؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Ki-67",
+      "aliases": ["Ki67", "Ki-67 index", "Proliferation index"],
+      "category": "Pathology",
+      "plain_en": "A laboratory percentage showing how many tumor cells are actively dividing at the time of the biopsy. Higher percentages indicate faster cell proliferation.",
+      "plain_ar": "مؤشر مخبري يُعرض كنسبة مئوية يوضح نسبة الخلايا النشطة في الانقسام وقت أخذ العينة؛ وكلما ارتفعت النسبة دلّ ذلك على سرعة أكبر في تكاثر الخلايا.",
+      "questions_for_doctor_en": [
+        "Is my Ki-67 percentage considered low, intermediate, or high for this tumor type?",
+        "How is Ki-67 interpreted alongside hormone receptors and grade?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تُعد نسبة Ki-67 في تقريري منخفضة أم متوسطة أم مرتفعة لهذا النوع؟",
+        "كيف يتم تقييم هذا المؤشر إلى جانب درجة الورم والمستقبلات الهرمونية؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "AFP (Alpha-Fetoprotein)",
+      "aliases": ["AFP", "Alpha-Fetoprotein"],
+      "category": "Tumor Markers",
+      "plain_en": "A blood protein normally high in fetal life that can rise in adults with hepatocellular carcinoma (primary liver cancer), some germ-cell tumors, or active chronic liver inflammation.",
+      "plain_ar": "بروتين يُقاس في الدم قد يرتفع في حالات سرطان الكبد الأولي أو بعض أورام الخلايا الجرثومية، وقد يرتفع أحياناً بدرجة محدودة مع التهاب الكبد المزمن النشط.",
+      "questions_for_doctor_en": [
+        "How does my AFP level correlate with my liver imaging findings?",
+        "Will AFP be tracked over time to monitor response?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف ترتبط قراءة AFP بنتائج الأشعة ثلاثية المراحل على الكبد؟",
+        "هل سيتم تكرار تحليل AFP دورياً لمتابعة الاستجابة؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "CEA (Carcinoembryonic Antigen)",
+      "aliases": ["CEA"],
+      "category": "Tumor Markers",
+      "plain_en": "A blood tumor marker most often checked in colorectal and some gastrointestinal or lung cancers to establish a baseline and monitor treatment response or recurrence. Smoking and benign inflammation can also raise CEA slightly.",
+      "plain_ar": "دلالة أورام في الدم تُطلب غالباً في أورام القولون والمستقيم وبعض أورام الجهاز الهضمي أو الرئة لقياس مستوى أساس قبل العلاج ومتابعة الاستجابة لاحقاً، وقد ترتفع قليلاً لدى المدخنين أو مع بعض الالتهابات الحميدة.",
+      "questions_for_doctor_en": [
+        "Is this CEA value being used as a baseline before treatment?",
+        "Could non-cancer factors like smoking or inflammation affect this reading?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تُستخدم نتيجة CEA الحالية كمرجع أساسي قبل بدء الخطة العلاجية؟",
+        "هل يمكن أن تتأثر هذه القراءة بعوامل غير ورمية مثل التدخين أو الالتهاب؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "CA 15-3",
+      "aliases": ["CA15-3", "CA 15.3"],
+      "category": "Tumor Markers",
+      "plain_en": "A blood protein sometimes monitored in patients already diagnosed with breast cancer. It is not used alone to diagnose breast cancer because benign conditions can elevate it and early breast cancer often has normal levels.",
+      "plain_ar": "دلالة أورام في الدم تُستخدم أحياناً في متابعة بعض حالات سرطان الثدي، ولا تُعتمد وحدها للتشخيص لأنها قد تكون طبيعية في المراحل المبكرة أو ترتفع لأسباب حميدة.",
+      "questions_for_doctor_en": [
+        "Why was CA 15-3 ordered, and should it be interpreted alongside imaging?",
+        "Does a single reading matter more than the trend over time?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما الهدف من قياس CA 15-3 في هذه المرحلة، وهل يُفسر مع الأشعة؟",
+        "هل الأهم هو القراءة الفردية أم تغيّر القراءة بمرور الوقت؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "CA 125",
+      "aliases": ["CA125", "CA-125"],
+      "category": "Tumor Markers",
+      "plain_en": "A blood protein often measured when evaluating ovarian masses or monitoring ovarian cancer. Many non-cancerous conditions (such as fibroids, endometriosis, or fluid buildup) can also elevate CA 125.",
+      "plain_ar": "بروتين في الدم يُقاس غالباً عند تقييم أورام المبيض أو متابعتها، لكنه قد يرتفع أيضاً في حالات حميدة شائعة مثل بطانة الرحم المهاجرة أو الأورام الليفية أو الالتهابات.",
+      "questions_for_doctor_en": [
+        "Could benign pelvic or inflammatory conditions explain this CA 125 result?",
+        "What imaging or surgical evaluation is needed alongside this lab test?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يمكن أن تفسّر أسباب حميدة أو التهابية ارتفاع CA 125؟",
+        "ما هي الأشعة أو الفحوصات المكملة المطلوبة إلى جانب هذا التحليل؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "PSA (Prostate-Specific Antigen)",
+      "aliases": ["PSA", "Total PSA", "Free PSA"],
+      "category": "Tumor Markers",
+      "plain_en": "A protein produced by normal and cancerous prostate cells. Elevated blood PSA can result from benign prostate enlargement (BPH), infection/prostatitis, or prostate cancer.",
+      "plain_ar": "بروتين تفرزه خلايا غدة البروستاتا الطبيعية والورمية؛ ويمكن أن يرتفع في الدم بسبب تضخم البروستاتا الحميد أو الالتهاب أو سرطان البروستاتا.",
+      "questions_for_doctor_en": [
+        "Should we repeat the PSA test or check a prostate MRI before considering a biopsy?",
+        "What does the free-to-total PSA ratio suggest?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نعيد تحليل PSA أو نجري رنيناً مغناطيسياً على البروستاتا قبل التفكير في العينة؟",
+        "ماذا تعني نسبة PSA الحر إلى الكلي في التقرير؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "CBC (Complete Blood Count)",
+      "aliases": ["CBC", "Complete Blood Count", "Hemogram"],
+      "category": "Hematology & Labs",
+      "plain_en": "A routine blood panel measuring red blood cells (hemoglobin), white blood cells (including neutrophils), and platelets. Essential for checking bone marrow function and safety before and during oncology treatment.",
+      "plain_ar": "تحليل صورة الدم الكاملة الذي يقيس كرات الدم الحمراء والهيموجلوبين وكرات الدم البيضاء (ومنها الخلايا المتعادلة) والصفائح الدموية، ويُعد أساسياً للاطمئنان على كفاءة نخاع العظم قبل وأثناء العلاج.",
+      "questions_for_doctor_en": [
+        "Are my hemoglobin, neutrophil, and platelet counts within a safe range?",
+        "Do any CBC values require supportive care or a short delay before the next cycle?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستويات الهيموجلوبين والصفائح وكرات الدم البيضاء ضمن النطاق الآمن؟",
+        "هل تتطلب أي قراءة في صورة الدم علاجاً داعماً أو تأجيلاً بسيطاً؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Neutropenia",
+      "aliases": ["ANC", "Absolute Neutrophil Count", "Febrile Neutropenia"],
+      "category": "Hematology & Labs",
+      "plain_en": "A lower-than-normal level of neutrophils (a key infection-fighting white blood cell). Common temporarily after chemotherapy; fever during neutropenia requires prompt medical evaluation.",
+      "plain_ar": "انخفاض عدد خلايا الدم البيضاء المتعادلة المسؤولة عن مقاومة العدوى البكتيرية؛ وقد يحدث مؤقتاً بعد العلاج الكيماوي، ويستلزم التقييم الطبي الفوري في حال ظهور حرارة.",
+      "questions_for_doctor_en": [
+        "What is my current Absolute Neutrophil Count (ANC)?",
+        "What temperature threshold means I should contact the oncology unit immediately?"
+      ],
+      "questions_for_doctor_ar": [
+        "كم يبلغ العدد المطلق للخلايا المتعادلة (ANC) حالياً؟",
+        "ما هي درجة الحرارة التي تستدعي التوجه الفوري لقسم الأورام أو الطوارئ؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Biopsy",
+      "aliases": ["Core Needle Biopsy", "Tru-Cut Biopsy", "Excisional Biopsy"],
+      "category": "Diagnostics & Pathology",
+      "plain_en": "A procedure to remove a small sample of tissue or cells so a pathologist can examine them under a microscope. It is the definitive way to confirm whether a finding is benign or malignant and identify its exact subtype.",
+      "plain_ar": "إجراء طبي لأخذ عينة صغيرة من النسيج أو الخلايا لفحصها مجهرياً بواسطة طبيب الباثولوجي، وهو الطريقة القاطعة لتحديد طبيعة الكتلة (حميدة أم خبيثة) ومعرفة نوعها الدقيق.",
+      "questions_for_doctor_en": [
+        "Was the biopsy sample adequate for all required pathology and biomarker stains?",
+        "How long will the full immunohistochemistry or molecular report take?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل كانت العينة كافية لإجراء جميع فحوصات الباثولوجي والصبغات المناعية المطلوبة؟",
+        "كم يستغرق صدور التقرير النهائي للصبغات المناعية أو التحاليل الجينية؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Metastasis",
+      "aliases": ["Metastatic", "Secondary Deposits", "M1"],
+      "category": "Staging & Classification",
+      "plain_en": "The spread of cancer cells from the original (primary) site through the bloodstream or lymphatic system to another organ or distant site in the body.",
+      "plain_ar": "انتقال خلايا ورمية من العضو الأصلي (الموقع الأولي) عبر الدم أو الجهاز الليمفاوي إلى عضو أو موضع آخر بعيد في الجسم.",
+      "questions_for_doctor_en": [
+        "Are the suspected distant findings confirmed by biopsy or only seen on imaging?",
+        "What are the main goals of treatment in this situation?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تم تأكيد البؤر البعيدة بعينة أم أنها ملاحظة إشعاعية فقط حتى الآن؟",
+        "ما هي الأهداف الرئيسية لخطة العلاج في هذه المرحلة؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Benign",
+      "aliases": ["Benign Lesion", "Non-malignant"],
+      "category": "Pathology",
+      "plain_en": "Not cancerous. Benign growths do not invade surrounding tissues or spread to distant organs, though some still require routine monitoring or removal if they cause symptoms.",
+      "plain_ar": "غير سرطاني (حميد)؛ فالنمو الحميد لا يغزو الأنسجة المجاورة ولا ينتشر إلى أعضاء بعيدة، وقد يكتفي الطبيب بمتابعته دورياً أو استئصاله إذا سبب أعراضاً.",
+      "questions_for_doctor_en": [
+        "Does this benign finding match what was seen on imaging (concordance)?",
+        "How often should I return for routine follow-up?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تتطابق النتيجة الحميدة للباثولوجي مع وصف الأشعة؟",
+        "ما هي مواعيد المتابعة الدورية الموصى بها؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Malignant",
+      "aliases": ["Malignancy", "Carcinoma"],
+      "category": "Pathology",
+      "plain_en": "Cancerous cells that can grow uncontrollably, invade nearby tissues, and potentially spread to other parts of the body. Exact behavior depends heavily on cancer type, grade, stage, and biology.",
+      "plain_ar": "خلايا سرطانية (خبيثة) قد تنمو بصورة غير منضبطة ولديها القدرة على غزو الأنسجة المجاورة أو الانتشار، وتختلف درجة خطورتها واستجابتها للعلاج كثيراً حسب النوع والمرحلة والخصائص البيولوجية.",
+      "questions_for_doctor_en": [
+        "What is the exact histological type of malignancy identified?",
+        "What staging scans and biomarker tests are needed before starting treatment?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو النوع النسيجي الدقيق للورم الموصوف في التقرير؟",
+        "ما هي فحوصات تحديد المرحلة والدلالات اللازمة قبل بدء العلاج؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "In Situ",
+      "aliases": ["DCIS", "Carcinoma In Situ", "Tis"],
+      "category": "Pathology",
+      "plain_en": "Abnormal or cancerous cells confined strictly to the surface layer or milk duct where they started, without invading through the basement membrane into deeper surrounding tissue.",
+      "plain_ar": "خلايا سرطانية موضعية محصورة تماماً داخل الطبقة السطحية أو القناة التي نشأت فيها دون أن تخترق الغشاء القاعدي إلى الأنسجة العميقة المجاورة.",
+      "questions_for_doctor_en": [
+        "Is the finding purely in situ, or is there any invasive component?",
+        "What local treatment and follow-up options apply to in situ disease?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل التغير موضعي بالكامل (In Situ) أم يوجد جزء مخترق للأنسجة؟",
+        "ما هي خيارات العلاج الموضعي والمتابعة المناسبة للحالات الموضعية؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Surgical Margins",
+      "aliases": ["Margins", "Clear Margins", "Free Margins", "Positive Margin", "R0"],
+      "category": "Surgical Pathology",
+      "plain_en": "The rim of normal tissue removed around a tumor during surgery. 'Negative/Clear/Free' margins mean no cancer cells were seen at the cut edge; 'Close' or 'Positive' margins mean cancer cells were near or at the edge.",
+      "plain_ar": "حواف الأنسجة السليمة المستأصلة حول الورم أثناء الجراحة؛ تعني «حواف سليمة/خالية» عدم وجود خلايا ورمية عند حد القطع، بينما تعني «حواف إيجابية أو قريبة» وجود خلايا عند الحافة أو قربها.",
+      "questions_for_doctor_en": [
+        "Are all surgical margins clear, and what is the closest margin distance in millimeters?",
+        "If a margin is close or positive, is re-excision or radiotherapy discussed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل جميع حواف الاستئصال الجراحي خالية، وما هي أقرب مسافة أمان بالمليمتر؟",
+        "إذا كانت إحدى الحواف قريبة أو إيجابية، هل يتطلب ذلك جراحة تكميلية أم علاجاً إشعاعياً؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Lymphovascular Invasion (LVI)",
+      "aliases": ["LVI", "Lymphovascular Invasion", "Vascular Invasion"],
+      "category": "Pathology",
+      "plain_en": "The presence of tumor cells inside tiny blood vessels or lymphatic channels seen under the microscope. It is one risk factor oncologists weigh alongside lymph node status and stage.",
+      "plain_ar": "ملاحظة خلايا ورمية داخل الأوعية الدموية أو الليمفاوية الدقيقة تحت المجهر، وهي أحد العوامل المجهرية التي يأخذها الطبيب في الاعتبار إلى جانب حالة الغدد الليمفاوية والمرحلة.",
+      "questions_for_doctor_en": [
+        "How does the presence or absence of LVI affect my post-surgery plan?",
+        "Were nearby lymph nodes also examined, and what did they show?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف يؤثر وجود أو غياب LVI على الخطة العلاجية بعد الجراحة؟",
+        "هل تم فحص الغدد الليمفاوية المجاورة وما هي نتيجتها؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "PET-CT",
+      "aliases": ["FDG PET-CT", "PET/CT", "Whole-Body PET-CT"],
+      "category": "Imaging",
+      "plain_en": "Positron Emission Tomography combined with Computed Tomography — a nuclear imaging scan using a small glucose tracer (FDG) to highlight areas of high metabolic activity together with detailed anatomy.",
+      "plain_ar": "فحص المسح الذري البوزيتروني المدمج بالأشعة المقطعية، يستخدم مادة سكرية مشعة بجرعة آمنة لإظهار مواضع النشاط الأيضي المرتفع إلى جانب تفاصيل التشريح بدقة.",
+      "questions_for_doctor_en": [
+        "Could any bright FDG-avid areas be caused by infection or inflammation rather than tumor?",
+        "How does this PET-CT compare with any prior baseline scan?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يمكن أن تكون بعض مناطق الامتصاص المرتفع ناتجة عن التهاب وليس ورماً؟",
+        "كيف تُقارن نتيجة المسح الذري الحالية بالفحص المرجعي السابق؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "SUVmax",
+      "aliases": ["SUV max", "Standardized Uptake Value"],
+      "category": "Imaging",
+      "plain_en": "Maximum Standardized Uptake Value — a numerical measurement on a PET-CT scan indicating how intensely a tissue absorbed the glucose tracer. High values occur in active tumors as well as infections or healing tissue.",
+      "plain_ar": "قيمة رقمية في تقرير المسح الذري (PET-CT) تقيس شدة امتصاص النسيج للمادة السكرية المشعة؛ ترتفع مع الأنسجة النشطة ورمياً وأحياناً مع الالتهابات النشطة.",
+      "questions_for_doctor_en": [
+        "How does the SUVmax in the report help assess disease activity or response?",
+        "What Deauville score (if lymphoma) corresponds to these uptake values?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تساعد قيمة SUVmax المذكورة في تقييم نشاط المرض أو الاستجابة للعلاج؟",
+        "ما هي درجة Deauville المقابلة لهذه القيم في حالة الليمفوما؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Invasive Ductal Carcinoma (IDC)",
+      "aliases": ["IDC", "Invasive Carcinoma of No Special Type", "NST"],
+      "category": "Breast Pathology",
+      "plain_en": "The most common type of breast cancer, starting in the lining of a milk duct and growing into the surrounding breast tissue. Also called Invasive Carcinoma of No Special Type (NST).",
+      "plain_ar": "النوع الأكثر شيوعاً من سرطان الثدي، يبدأ في بطانة القنوات اللبنية ويمتد إلى أنسجة الثدي المحيطة، ويُسمى أيضاً السرطان القنوي الغازي أو غير محدد النوع (NST).",
+      "questions_for_doctor_en": [
+        "What are the ER, PR, HER2, and Ki-67 results for this invasive carcinoma?",
+        "Is systemic therapy recommended before surgery (neoadjuvant) or after surgery?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هي نتائج الصبغات المناعية (ER و PR و HER2 و Ki-67) لهذا الورم؟",
+        "هل يُفضل البدء بالعلاج الدوائي قبل الجراحة أم إجراء الجراحة أولاً؟"
+      ],
+      "source_reference": "WHO Classification of Breast Tumours / NCI"
+    },
+    {
+      "term": "Triple-Negative Breast Cancer (TNBC)",
+      "aliases": ["TNBC", "Triple Negative"],
+      "category": "Breast Biomarkers",
+      "plain_en": "Breast cancer that tests negative for estrogen receptors (ER-), progesterone receptors (PR-), and HER2 overexpression. Treated with dedicated systemic approaches rather than hormone blockers.",
+      "plain_ar": "نوع من سرطان الثدي تكون فيه مستقبلات الإستروجين (ER) والبروجسترون (PR) وبروتين HER2 سالبة جميعها، وله بروتوكولات علاجية مخصصة لا تعتمد على العلاج الهرموني.",
+      "questions_for_doctor_en": [
+        "Should genetic counseling or BRCA testing be considered?",
+        "Are immunotherapy or neoadjuvant chemotherapy regimens relevant to discuss?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يُنصح بالاستشارة الوراثية أو فحص جينات BRCA؟",
+        "هل توجد بروتوكولات كيماوية أو مناعية مناسبة لمناقشتها؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Triphasic CT",
+      "aliases": ["Triphasic Abdominal CT", "Dynamic CT Liver", "Multiphasic CT"],
+      "category": "Liver Imaging",
+      "plain_en": "A specialized contrast CT scan of the liver capturing images across three blood-flow phases (arterial, portal venous, and delayed) to characterize focal liver lesions without always needing a biopsy.",
+      "plain_ar": "أشعة مقطعية بالصبغة على الكبد تلتقط الصور عبر ثلاث مراحل لتدفق الدم (الشريانية، والوريدية البابية، والمتأخرة) لتوصيف البؤر الكبدية بدقة عالية.",
+      "questions_for_doctor_en": [
+        "Did the lesion show classic arterial enhancement and delayed washout?",
+        "Are my kidney function labs (creatinine/eGFR) safe for future contrast scans?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أظهرت البؤرة تشبعاً بالصبغة في المرحلة الشريانية وغسلاً في المرحلة المتأخرة؟",
+        "هل وظائف الكلى لدي آمنة لتكرار فحوصات الصبغة عند المتابعة؟"
+      ],
+      "source_reference": "ACR LI-RADS / WHO"
+    },
+    {
+      "term": "Hepatocellular Carcinoma (HCC)",
+      "aliases": ["HCC", "Primary Liver Cancer"],
+      "category": "Liver Oncology",
+      "plain_en": "The most common form of primary liver cancer, arising from hepatocytes (main liver cells), frequently developing on a background of chronic viral hepatitis (HCV/HBV) or liver cirrhosis.",
+      "plain_ar": "النوع الأكثر شيوعاً من سرطان الكبد الأولي، ينشأ من خلايا الكبد الرئيسية وغالباً ما يرتبط بوجود تليف كبدي مزمن أو تاريخ إصابة بفيروسات الكبد.",
+      "questions_for_doctor_en": [
+        "What is my underlying liver function score (Child-Pugh class)?",
+        "Which local (ablation, TACE, resection) or systemic options fit my liver function?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو تقييم كفاءة وظائف الكبد لدي (تصنيف Child-Pugh)؟",
+        "ما هي الخيارات الموضعية (التردد الحراري أو الحقن الشرياني أو الجراحة) أو الدوائية المناسبة لحالتي؟"
+      ],
+      "source_reference": "WHO / IARC & NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Cirrhosis",
+      "aliases": ["Liver Cirrhosis", "Cirrhotic Liver", "Chronic Liver Disease"],
+      "category": "Liver Oncology",
+      "plain_en": "Long-term scarring (fibrosis) of the liver that alters its structure and function. In oncology, assessing cirrhosis severity is critical because it determines which liver-directed or systemic treatments are safe.",
+      "plain_ar": "تليف مزمن في أنسجة الكبد يؤثر على بنيته وكفاءته الوظيفية، ويُعد تقييم درجته أساسياً لاختيار الإجراءات الآمنة التي تحافظ على وظيفة الكبد.",
+      "questions_for_doctor_en": [
+        "Is my cirrhosis compensated or decompensated right now?",
+        "Should a hepatologist co-manage my liver care alongside the oncologist?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تليف الكبد لدي متكافئ حالياً أم غير متكافئ؟",
+        "هل يُنصح بمتابعة مشتركة بين طبيب الكبد وطبيب الأورام؟"
+      ],
+      "source_reference": "WHO / NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Portal Vein Thrombosis",
+      "aliases": ["PVT", "Portal Vein", "Patent Portal Vein"],
+      "category": "Liver Imaging",
+      "plain_en": "A blood clot or tumor extension inside the portal vein (the main vessel carrying blood into the liver). Reports note whether the portal vein is 'patent' (open and normal) or obstructed.",
+      "plain_ar": "وجود جلطة أو امتداد داخل الوريد البابي الرئيسي المغذي للكبد؛ وتوضح تقارير الأشعة عادةً ما إذا كان الوريد البابي «سالكاً/طبيعياً» (Patent) أم به انسداد.",
+      "questions_for_doctor_en": [
+        "Is the portal vein completely open (patent) on this scan?",
+        "If a thrombus is noted, is it a benign blood clot or tumor thrombus?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل الوريد البابي سالك بالكامل في هذا الفحص؟",
+        "إذا ذُكرت جلطة بالوريد البابي، هل هي جلطة دموية عادية أم امتداد ورمي؟"
+      ],
+      "source_reference": "ACR LI-RADS / NCI"
+    },
+    {
+      "term": "Non-Hodgkin Lymphoma (NHL)",
+      "aliases": ["NHL", "DLBCL", "Diffuse Large B-Cell Lymphoma", "Follicular Lymphoma"],
+      "category": "Hematology & Lymphoma",
+      "plain_en": "A diverse group of blood cancers starting in lymphocytes (white blood cells of the immune system) in lymph nodes or other organs. Exact subtype (e.g., B-cell vs T-cell, indolent vs aggressive) guides management.",
+      "plain_ar": "مجموعة متنوعة من أورام الجهاز الليمفاوي تبدأ في الخلايا الليمفاوية، ويُعد تحديد النوع الفرعي الدقيق (مثل الخلايا البائية أو التائية) أساسياً في خطة العلاج.",
+      "questions_for_doctor_en": [
+        "What is the exact WHO subtype of Non-Hodgkin Lymphoma?",
+        "Is this subtype considered fast-growing (aggressive) or slow-growing (indolent)?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو النوع الفرعي الدقيق لليمفوما اللاهودجكينية وفق تصنيف منظمة الصحة العالمية؟",
+        "هل يُعد هذا النوع سريع النمو أم بطيء النمو؟"
+      ],
+      "source_reference": "WHO Classification of Haematolymphoid Tumours / NCI"
+    },
+    {
+      "term": "CD20",
+      "aliases": ["CD20+", "CD20 positive", "B-cell marker"],
+      "category": "Hematology & Lymphoma",
+      "plain_en": "A surface protein marker found on most B-cell lymphomas. Detecting CD20+ by immunohistochemistry tells hematologists that targeted anti-CD20 antibody therapies may be considered.",
+      "plain_ar": "علامة بروتينية توجد على سطح معظم خلايا ليمفوما الخلايا البائية، وإيجابيتها (CD20+) في الصبغات المناعية تفيد بإمكانية مناقشة العلاجات الموجهة بالأجسام المضادة.",
+      "questions_for_doctor_en": [
+        "Does CD20 positivity make targeted antibody therapy part of standard care for my subtype?",
+        "Should hepatitis B screening be done before starting anti-CD20 therapy?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تتيح إيجابية CD20 إضافة العلاج الموجه بالأجسام المضادة للبروتوكول؟",
+        "هل يجب إجراء فحص فيروس الكبد B قبل البدء بالعلاج الموجه؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Lymphadenopathy",
+      "aliases": ["Enlarged Lymph Nodes", "Lymph Node Involvement"],
+      "category": "Imaging & Clinical",
+      "plain_en": "Swelling or enlargement of one or more lymph nodes. Enlarged nodes can be caused by everyday infections and reactive inflammation as well as lymphoma or spread from a solid tumor.",
+      "plain_ar": "تضخم في غدة ليمفاوية واحدة أو أكثر؛ وقد ينتج عن التهابات وعدوى شائعة وتفاعلية، كما قد يرتبط بالليمفوما أو امتداد ورمي ويُحسم تقييمه بواسطة الطبيب.",
+      "questions_for_doctor_en": [
+        "Do the enlarged lymph nodes look reactive/benign or suspicious on imaging?",
+        "Do any lymph nodes need a biopsy to confirm what is causing the enlargement?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تبدو الغدد المتضخمة تفاعلية/التهابية أم مشتبهاً بها في الأشعة؟",
+        "هل نحتاج إلى أخذ عينة من إحدى الغدد لتأكيد سبب التضخم؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Cystoscopy",
+      "aliases": ["Flexible Cystoscopy", "Diagnostic Cystoscopy"],
+      "category": "Bladder & Urology",
+      "plain_en": "A procedure in which a urologist looks directly inside the bladder lining using a thin lighted scope to inspect areas of bleeding, polyps, or lesions and take samples if needed.",
+      "plain_ar": "منظار طبي رفيع ومزود بإضاءة يستخدمه طبيب المسالك البولية لفحص بطانة المثانة البولية مباشرة وتقييم أي زوائد أو مناطق نزيف أو أخذ عينات.",
+      "questions_for_doctor_en": [
+        "How many lesions were seen, and where were they located inside the bladder?",
+        "Will repeat surveillance cystoscopies be scheduled during follow-up?"
+      ],
+      "questions_for_doctor_ar": [
+        "كم عدد الزوائد أو البؤر التي شوهدت وأين تقع داخل المثانة؟",
+        "هل ستكون هناك مناظير متابعة دورية للمثانة مستقبلاً؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "TURBT",
+      "aliases": ["Transurethral Resection of Bladder Tumor"],
+      "category": "Bladder & Urology",
+      "plain_en": "Transurethral Resection of Bladder Tumor — a minimally invasive endoscopic procedure through the urethra to remove visible bladder tumor tissue and sample the underlying bladder muscle layer for accurate pathology.",
+      "plain_ar": "استئصال ورم المثانة بالمنظار عبر مجرى البول، وهو إجراء يهدف لإزالة الورم الظاهر وأخذ عينة تشمل الطبقة العضلية لجدار المثانة لتحديد العمق بدقة.",
+      "questions_for_doctor_en": [
+        "Did the pathology sample include detrusor muscle so depth of invasion could be accurately checked?",
+        "Is a second-look TURBT needed before deciding next steps?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل احتوت عينة المنظار على الطبقة العضلية لجدار المثانة لتقييم عمق الورم بدقة؟",
+        "هل هناك حاجة لمنظار استئصال تأكيدي ثانٍ قبل تحديد الخطة التالية؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Urothelial Carcinoma",
+      "aliases": ["Transitional Cell Carcinoma", "Bladder Carcinoma"],
+      "category": "Bladder & Urology",
+      "plain_en": "The most common type of bladder cancer, originating in the urothelial cells lining the inside of the bladder and urinary tract.",
+      "plain_ar": "النوع الأكثر شيوعاً من سرطان المثانة، وينشأ في الخلايا الطلائية المبطنة للمثانة والمسالك البولية.",
+      "questions_for_doctor_en": [
+        "Is the tumor non-muscle-invasive (NMIBC) or muscle-invasive (MIBC)?",
+        "Is it classified as low-grade or high-grade urothelial carcinoma?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل الورم سطحي غير مخترق للعضلة أم مخترق لعضلة المثانة؟",
+        "هل هو من الدرجة المنخفضة أم العالية؟"
+      ],
+      "source_reference": "WHO Classification of Urinary Tumours / NCI"
+    },
+    {
+      "term": "Muscle-Invasive (MIBC)",
+      "aliases": ["MIBC", "NMIBC", "Detrusor Muscle Invasion"],
+      "category": "Bladder & Urology",
+      "plain_en": "Bladder cancer that has grown into the thick muscular wall (detrusor muscle) of the bladder (stage T2 or higher), as distinguished from Non-Muscle-Invasive Bladder Cancer (NMIBC) confined to the inner lining.",
+      "plain_ar": "سرطان مثانة امتد إلى الطبقة العضلية لجدار المثانة، ويختلف في خطته العلاجية عن السرطان السطحي غير المخترق للعضلة (NMIBC) المحصور في البطانة الداخلية.",
+      "questions_for_doctor_en": [
+        "What staging CT scans of the chest, abdomen, and pelvis are needed?",
+        "What multidisciplinary options (surgery vs bladder-preserving protocols) apply to my case?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هي الأشعة المقطعية المطلوبة لتقييم الصدر والبطن والحوض؟",
+        "ما هي الخيارات العلاجية المتاحة متعددة التخصصات (الجراحة مقابل بروتوكولات الحفاظ على المثانة)؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "NSCLC (Non-Small Cell Lung Cancer)",
+      "aliases": ["NSCLC", "Lung Adenocarcinoma", "Squamous Cell Carcinoma of Lung"],
+      "category": "Lung Oncology",
+      "plain_en": "The most common broad group of lung cancers (roughly 80–85%), including adenocarcinoma and squamous cell carcinoma. Molecular biomarker testing (such as EGFR, ALK, PD-L1) is routinely discussed in NSCLC.",
+      "plain_ar": "المجموعة الأكثر شيوعاً من أورام الرئة (نحو 80–85%)، وتشمل السرطان الغدي وسرطان الخلايا الحرشفية، وغالباً ما تُجرى لها فحوصات جينية ومناعية (مثل EGFR و ALK و PD-L1).",
+      "questions_for_doctor_en": [
+        "What is the exact NSCLC subtype (adenocarcinoma vs squamous)?",
+        "Has comprehensive molecular biomarker testing been ordered on the biopsy tissue?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو النوع الفرعي الدقيق لسرطان الرئة غير صغير الخلايا في العينة؟",
+        "هل تم طلب التحاليل الجزيئية والطفرات الجينية على نسيج العينة؟"
+      ],
+      "source_reference": "WHO Classification of Thoracic Tumours / NCI"
+    },
+    {
+      "term": "EGFR",
+      "aliases": ["EGFR Mutation", "EGFR Exon 19", "EGFR L858R"],
+      "category": "Molecular Biomarkers",
+      "plain_en": "Epidermal Growth Factor Receptor — a gene checked in lung adenocarcinoma and some other cancers. Detecting specific activating EGFR mutations may open eligibility for oral targeted therapies.",
+      "plain_ar": "جين مستقبل عامل نمو البشرة يُفحص في عينات سرطان الرئة الغدي وبعض الأورام الأخرى؛ ووجود طفرات معينة فيه قد يتيح مناقشة علاجات موجهة فموية.",
+      "questions_for_doctor_en": [
+        "Was an EGFR mutation detected, and if so, which specific exon variant?",
+        "Were other actionable markers like ALK, ROS1, and PD-L1 tested at the same time?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تم رصد طفرة في جين EGFR، وما هو نوعها الدقيق؟",
+        "هل شمل الفحص بقية الدلالات مثل ALK و PD-L1 في نفس الوقت؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "ALK",
+      "aliases": ["ALK Rearrangement", "ALK Translocation", "ALK+"],
+      "category": "Molecular Biomarkers",
+      "plain_en": "Anaplastic Lymphoma Kinase — a gene alteration tested in non-small cell lung cancer (NSCLC) via IHC, FISH, or NGS to check whether targeted ALK-inhibitor therapy may be relevant.",
+      "plain_ar": "تغير جيني (إعادة ترتيب في جين ALK) يُفحص في سرطان الرئة غير صغير الخلايا لتحديد إمكانية الاستفادة من العلاجات الموجهة.",
+      "questions_for_doctor_en": [
+        "Was ALK tested by IHC, FISH, or next-generation sequencing (NGS)?",
+        "How do my combined molecular results guide the treatment conversation?"
+      ],
+      "questions_for_doctor_ar": [
+        "بأي تقنية تم فحص جين ALK (صبغة مناعية أم فحص جيني شامل)؟",
+        "كيف توجه نتائج الفحوصات الجزيئية مجتمعةً خطة العلاج؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "PD-L1",
+      "aliases": ["PD-L1 TPS", "PD-L1 CPS", "Programmed Death-Ligand 1"],
+      "category": "Molecular Biomarkers",
+      "plain_en": "A surface protein measured as a percentage score (TPS or CPS) on tumor cells to help oncologists evaluate whether immune checkpoint inhibitor therapy (immunotherapy) might be considered.",
+      "plain_ar": "بروتين يُقاس كنسبة مئوية على خلايا الورم (TPS أو CPS) لمساعدة طبيب الأورام في تقييم مدى ملاءمة العلاج المناعي.",
+      "questions_for_doctor_en": [
+        "What is my PD-L1 percentage score (TPS or CPS)?",
+        "How is PD-L1 weighed alongside driver mutations like EGFR or ALK?"
+      ],
+      "questions_for_doctor_ar": [
+        "كم تبلغ نسبة تعبير PD-L1 في التقرير؟",
+        "كيف يتم تقييم نتيجة PD-L1 مقارنة بنتائج الطفرات الجينية مثل EGFR و ALK؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Adenocarcinoma",
+      "aliases": ["Colorectal Adenocarcinoma", "Gastric Adenocarcinoma", "Pulmonary Adenocarcinoma"],
+      "category": "Pathology",
+      "plain_en": "A cancer that begins in glandular (secretory) cells lining organs such as the colon, lung, breast, stomach, pancreas, or prostate.",
+      "plain_ar": "نوع من السرطان ينشأ في الخلايا الغُدّية المبطنة لأعضاء مختلفة مثل القولون أو الرئة أو المعدة أو البنكرياس أو البروستاتا.",
+      "questions_for_doctor_en": [
+        "Which primary organ did this adenocarcinoma originate from?",
+        "What biomarker or molecular tests are standard for adenocarcinoma of this site?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو العضو الأساسي الذي نشأ منه هذا السرطان الغدي؟",
+        "ما هي التحاليل الجزيئية أو الصبغات القياسية لهذا الموقع؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Colonoscopy",
+      "aliases": ["Lower GI Endoscopy", "Colonoscopic Biopsy"],
+      "category": "GI Diagnostics",
+      "plain_en": "An endoscopic examination of the inner lining of the large intestine (colon and rectum) allowing a gastroenterologist to visualize polyps or masses and take targeted biopsies.",
+      "plain_ar": "منظار لفحص البطانة الداخلية للأمعاء الغليظة (القولون والمستقيم) يتيح للطبيب رؤية الزوائد اللحمية أو الكتل وأخذ عينات نسيجية دقيقة.",
+      "questions_for_doctor_en": [
+        "Was the colonoscopy complete up to the cecum, and where was the biopsy taken?",
+        "Were any other polyps found and removed during the procedure?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل وصل المنظار لكامل القولون، وأين تحديداً تم أخذ العينة؟",
+        "هل وُجدت زوائد لحمية أخرى وتم استئصالها أثناء الفحص؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "MSI / MMR",
+      "aliases": ["MSI-H", "MSS", "dMMR", "pMMR", "Mismatch Repair"],
+      "category": "Molecular Biomarkers",
+      "plain_en": "Microsatellite Instability (MSI) and Mismatch Repair (MMR) status — a pathology test performed routinely on colorectal and endometrial cancers to check DNA repair function, hereditary risk (Lynch syndrome), and immunotherapy eligibility.",
+      "plain_ar": "فحص كفاءة إصلاح الحمض النووي في الخلايا الورمية (يُجرى بشكل روتيني في أورام القولون وبطانة الرحم) لتقييم الاستعداد الوراثي واحتمال الاستفادة من العلاج المناعي.",
+      "questions_for_doctor_en": [
+        "Is the tumor MSI-High / dMMR or Microsatellite Stable (MSS / pMMR)?",
+        "Does this result suggest genetic counseling for my family?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل النتيجة مستقرة (MSS / pMMR) أم مرتفعة عدم الاستقرار (MSI-H / dMMR)؟",
+        "هل تستدعي هذه النتيجة استشارة وراثية للأسرة؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Immunohistochemistry (IHC)",
+      "aliases": ["IHC", "Immunostaining", "Immunophenotyping"],
+      "category": "Pathology",
+      "plain_en": "A specialized laboratory technique using tagged antibodies on biopsy tissue slices to identify specific proteins (such as ER, PR, HER2, Ki-67, or CD20) that confirm tumor type and guide therapy discussions.",
+      "plain_ar": "تقنية مخبرية متقدمة تُجرى على شرائح العينة النسيجية باستخدام أجسام مضادة خاصة لرصد بروتينات محددة (مثل ER و HER2 و CD20) لتأكيد النوع الدقيق للورم وتوجيه الخطة العلاجية.",
+      "questions_for_doctor_en": [
+        "Are all planned IHC stains finished, or are additional markers still pending?",
+        "Should I keep the original paraffin tissue blocks safe in case future molecular tests are needed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل اكتملت جميع الصبغات المناعية المطلوبة أم لا تزال بعض النتائج قيد الإعداد؟",
+        "هل يجب الاحتفاظ بقوالب الشمع (Paraffin blocks) للعينة لأي فحوصات مستقبلية؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Bronchoscopy",
+      "aliases": ["Fiberoptic Bronchoscopy", "EBUS"],
+      "category": "Lung Diagnostics",
+      "plain_en": "A procedure using a thin flexible tube with a camera passed into the airways to examine the bronchi and collect tissue samples or washings from lung lesions or nearby lymph nodes (EBUS).",
+      "plain_ar": "منظار مرن يُدخل عبر الشعب الهوائية لفحص الممرات التنفسية وأخذ عينات من الرئة أو الغدد الليمفاوية الصدرية المجاورة.",
+      "questions_for_doctor_en": [
+        "Did the bronchoscopy obtain enough tissue for both pathology and molecular markers?",
+        "Were mediastinal lymph nodes sampled during the procedure?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل وفّر منظار الشعب الهوائية نسيجاً كافياً للباثولوجي والفحوصات الجزيئية معاً؟",
+        "هل تم أخذ عينات من الغدد الليمفاوية بالصدر أثناء الإجراء؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Mammography",
+      "aliases": ["Mammogram", "Digital Mammogram", "Tomosynthesis"],
+      "category": "Breast Imaging",
+      "plain_en": "A low-dose X-ray examination of the breast used for early screening and diagnostic evaluation of breast lumps, calcifications, or architectural distortion, reported using the BI-RADS scale.",
+      "plain_ar": "فحص أشعة سينية بجرعة منخفضة جداً على الثدي يُستخدم للكشف المبكر أو تقييم أي كتل أو تكلسات، وتُصنف نتائجه وفق نظام BI-RADS القياسي.",
+      "questions_for_doctor_en": [
+        "Does my breast density mean an ultrasound is also helpful alongside the mammogram?",
+        "How do these images compare with my previous mammograms?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تستدعي كثافة نسيج الثدي إجراء سونار مكمل إلى جانب الماموجرام؟",
+        "كيف تُقارن هذه الصور بفحوصات الماموجرام السابقة إن وجدت؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms / ACR"
+    },
+    {
+      "term": "Bone Marrow Biopsy",
+      "aliases": ["Bone Marrow Aspirate", "Trephine Biopsy"],
+      "category": "Hematology & Lymphoma",
+      "plain_en": "A test that takes a tiny sample of liquid marrow and spongy bone (usually from the back of the hip bone) to check blood cell production or whether lymphoma/leukemia involves the bone marrow.",
+      "plain_ar": "فحص يُؤخذ فيه جزء صغير من سائل ونسيج نخاع العظم (غالباً من عظمة الحوض الخلفية) لتقييم إنتاج خلايا الدم ومعرفة مدى تأثر النخاع في حالات أورام الدم أو الليمفوما.",
+      "questions_for_doctor_en": [
+        "Is a bone marrow biopsy necessary in my case, or is PET-CT sufficient for marrow assessment?",
+        "What specific stains or flow cytometry tests will be run on the sample?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل عينة نخاع العظم ضرورية في حالتي أم يكفي المسح الذري لتقييم النخاع؟",
+        "ما هي التحاليل المكملة (مثل التدفق الخلوي) التي ستُجرى على العينة؟"
+      ],
+      "source_reference": "NCI Dictionary of Cancer Terms"
+    },
+    {
+      "term": "Total Cholesterol (الكوليسترول الكلي)",
+      "aliases": ["Total Cholesterol", "Cholesterol", "الكوليسترول الكلي", "الكوليسترول", "كوليسترول"],
+      "category": "Lipid Profile",
+      "plain_en": "Measures the overall amount of cholesterol circulating in the blood, combining LDL, HDL, and a portion of triglycerides. Doctors evaluate total cholesterol alongside individual lipid fractions and overall cardiovascular risk.",
+      "plain_ar": "يقيس إجمالي نسبة الكوليسترول في الدم (مجموع الكوليسترول الضار والنافع وجزء من الدهون الثلاثية)، ويُقيّمه الطبيب دائماً مع بقية مكونات تحليل الدهون وعوامل صحة القلب.",
+      "questions_for_doctor_en": [
+        "How does my total cholesterol compare with my LDL and HDL breakdown?",
+        "Should I repeat a fasting lipid profile or discuss lifestyle steps?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تُقرأ نتيجة الكوليسترول الكلي مقارنةً بنسب الكوليسترول الضار (LDL) والنافع (HDL)؟",
+        "هل أحتاج لإعادة التحليل صائماً أو مناقشة تعديلات نمط الحياة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "LDL Cholesterol (الكوليسترول الضار)",
+      "aliases": ["LDL", "LDL-C", "LDL Cholesterol", "الكوليسترول الضار"],
+      "category": "Lipid Profile",
+      "plain_en": "Low-Density Lipoprotein cholesterol, often called 'bad' cholesterol because excess levels can gradually build up inside artery walls. Target ranges vary by age, diabetes status, and cardiovascular history.",
+      "plain_ar": "البروتين الدهني منخفض الكثافة (يُعرف بالكوليسترول الضار) لأن ارتفاعه لفترات طويلة قد يسهم في ترسب الدهون داخل جدران الشرايين؛ وتختلف النسبة المستهدفة حسب العمر والحالة الصحية.",
+      "questions_for_doctor_en": [
+        "What is the appropriate LDL target for my personal cardiovascular risk profile?",
+        "What dietary or follow-up steps do you recommend before rechecking LDL?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو المستوى المستهدف لـ LDL المناسب لعمري وحالتي الصحية؟",
+        "ما هي الخطوات الغذائية أو مواعيد المتابعة الموصى بها لإعادة قياسه؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "HDL Cholesterol (الكوليسترول النافع)",
+      "aliases": ["HDL", "HDL-C", "HDL Cholesterol", "الكوليسترول النافع"],
+      "category": "Lipid Profile",
+      "plain_en": "High-Density Lipoprotein cholesterol, often called 'good' cholesterol because it helps transport excess cholesterol away from blood vessels back to the liver for clearance.",
+      "plain_ar": "البروتين الدهني عالي الكثافة (الكوليسترول النافع) الذي يساعد في نقل الكوليسترول الزائد من الأوعية الدموية إلى الكبد للتخلص منه.",
+      "questions_for_doctor_en": [
+        "Is my HDL level within a healthy protective range?",
+        "What regular physical activity or nutrition habits help support HDL?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستوى الكوليسترول النافع (HDL) لدي في النطاق الصحي المناسب؟",
+        "ما هي العادات الحركية والغذائية التي تدعم تحسين مستوى HDL؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Triglycerides (الدهون الثلاثية)",
+      "aliases": ["Triglycerides", "TG", "الدهون الثلاثية", "دهون ثلاثية"],
+      "category": "Lipid Profile",
+      "plain_en": "The most common type of stored energy fat carried in the bloodstream. Levels rise temporarily after meals (so fasting is often requested) and can be elevated by refined sugars, diabetes, thyroid changes, or certain medications.",
+      "plain_ar": "النوع الأكثر شيوعاً من الدهون الحاملة للطاقة في الدم؛ قد ترتفع مؤقتاً بعد الأكل (لذا يُطلب الصيام غالباً قبل التحليل) أو مع السكري والسكريات البسيطة أو بعض الأدوية.",
+      "questions_for_doctor_en": [
+        "Was this triglyceride result taken after an adequate fasting window?",
+        "Could blood sugar or thyroid levels be contributing to elevated triglycerides?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تم إجراء تحليل الدهون الثلاثية بعد عدد ساعات صيام كافٍ؟",
+        "هل يمكن أن يرتبط ارتفاع الدهون الثلاثية بمستوى السكر أو الغدة الدرقية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "AST / SGOT (إنزيم الكبد AST)",
+      "aliases": ["AST", "SGOT", "Aspartate Aminotransferase", "إنزيم الكبد AST", "انزيمات الكبد"],
+      "category": "Liver Function Panel",
+      "plain_en": "Aspartate Aminotransferase (SGOT) — an enzyme found in the liver as well as in heart and skeletal muscle. Elevated AST can occur with liver irritation, fatty liver, medications, viral hepatitis, or intense muscle strain, and is always interpreted alongside ALT.",
+      "plain_ar": "إنزيم يوجد في خلايا الكبد والعضلات والقلب؛ قد يرتفع في حالات الكبد الدهني أو التهاب الكبد أو بعض الأدوية أو الإجهاد العضلي، ويُفسّر دائماً مع إنزيم ALT وبقية وظائف الكبد.",
+      "questions_for_doctor_en": [
+        "How does my AST level compare with ALT and other liver tests?",
+        "Could current medications, supplements, or fatty liver explain this elevation?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تُقرأ نتيجة AST مقارنة بإنزيم ALT وبقية وظائف الكبد؟",
+        "هل يمكن أن يكون الارتفاع ناتجاً عن الكبد الدهني أو بعض الأدوية أو المكملات؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "ALT / SGPT (إنزيم الكبد ALT)",
+      "aliases": ["ALT", "SGPT", "Alanine Aminotransferase", "إنزيم الكبد ALT"],
+      "category": "Liver Function Panel",
+      "plain_en": "Alanine Aminotransferase (SGPT) — an enzyme concentrated primarily in liver cells. Mild to moderate elevations commonly reflect fatty liver, medication effects, or viral hepatitis, and require physician review rather than self-interpretation.",
+      "plain_ar": "إنزيم يتركز أساساً داخل خلايا الكبد؛ وغالباً ما يعكس ارتفاعه البسيط أو المتوسط إجهاداً في خلايا الكبد مثل الكبد الدهني أو تأثير أدوية أو التهاب فيروسي، ويتطلب تقييم الطبيب لمعرفة السبب.",
+      "questions_for_doctor_en": [
+        "Is this ALT elevation considered mild or significant, and when should it be rechecked?",
+        "Do I need an abdominal ultrasound or viral hepatitis panel alongside this test?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يُعد ارتفاع ALT الحالي بسيطاً أم ملحوظاً، ومتى يُنصح بإعادة التحليل؟",
+        "هل أحتاج إلى سونار على البطن أو فحوصات مكملة للوقوف على سبب الارتفاع؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Bilirubin — Total & Direct (الصفراء / البيليروبين)",
+      "aliases": ["Bilirubin", "Total Bilirubin", "Direct Bilirubin", "الصفراء", "البيليروبين"],
+      "category": "Liver Function Panel",
+      "plain_en": "A yellow pigment formed from normal breakdown of red blood cells and processed by the liver into bile. Elevated Total or Direct Bilirubin can reflect liver inflammation, bile duct blockage, gallstones, or benign inherited traits like Gilbert syndrome.",
+      "plain_ar": "صبغة صفراء تنتج عن التكسير الطبيعي لكرات الدم الحمراء ويتخلص منها الكبد عبر العصارة الصفراوية؛ وقد يرتفع البيليروبين الكلي أو المباشر مع التهاب الكبد أو حصوات المرارة أو حالات حميدة مثل متلازمة جيلبرت.",
+      "questions_for_doctor_en": [
+        "Is the elevation mainly in Direct (conjugated) or Indirect bilirubin?",
+        "Should we evaluate the gallbladder and bile ducts with an ultrasound?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل الارتفاع يتركز في الصفراء المباشرة أم غير المباشرة؟",
+        "هل يُنصح بإجراء سونار على الكبد والمرارة والقنوات المرارية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Albumin (الألبومين)",
+      "aliases": ["Albumin", "Serum Albumin", "الألبومين", "الزلال"],
+      "category": "Liver Function Panel",
+      "plain_en": "A major blood protein produced by the liver that helps maintain fluid balance inside blood vessels and carries hormones and nutrients. Low albumin can occur with chronic liver disease, kidney protein loss, inflammation, or poor nutrition.",
+      "plain_ar": "بروتين أساسي يصنعه الكبد للمساعدة في الحفاظ على توازن السوائل داخل الأوعية الدموية؛ وقد ينخفض مع أمراض الكبد المزمنة أو فقدان البروتين عبر الكلى أو الالتهابات أو سوء التغذية.",
+      "questions_for_doctor_en": [
+        "Does my albumin level reflect stable liver synthetic function and nutrition?",
+        "If albumin is low, should we also check a urine protein test?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يعكس مستوى الألبومين كفاءة جيدة في تصنيع الكبد والتغذية؟",
+        "في حال انخفاضه، هل نحتاج لفحص نسبة الزلال في البول أيضاً؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "ALP (Alkaline Phosphatase)",
+      "aliases": ["ALP", "Alkaline Phosphatase", "الفوسفاتاز القلوي"],
+      "category": "Liver Function Panel",
+      "plain_en": "An enzyme found primarily in bile ducts of the liver and in growing or remodeling bone. Elevated ALP can originate from either the liver/biliary tract or bone turnover, so doctors often check GGT alongside it.",
+      "plain_ar": "إنزيم يوجد أساساً في القنوات المرارية بالكبد وكذلك في العظام؛ لذا قد يرتفع لأسباب كبدية/مرارية أو عظمية، وغالباً ما يطلب الطبيب تحليل GGT معه لتحديد المصدر.",
+      "questions_for_doctor_en": [
+        "Was GGT checked to confirm whether ALP is coming from the liver or bone?",
+        "Does this ALP value require imaging or just routine follow-up?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تم فحص إنزيم GGT للتأكد مما إذا كان ارتفاع ALP مصدره الكبد أم العظام؟",
+        "هل تستدعي هذه القراءة أشعة مكملة أم متابعة دورية فقط؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "GGT (Gamma-Glutamyl Transferase)",
+      "aliases": ["GGT", "Gamma GT", "Gamma-Glutamyl Transferase"],
+      "category": "Liver Function Panel",
+      "plain_en": "A liver and bile-duct enzyme that helps clarify the source of an elevated ALP and reflects biliary irritation, fatty liver, or medication effects.",
+      "plain_ar": "إنزيم مرتبط بالكبد والقنوات المرارية، يُستخدم غالباً لتأكيد المصدر الكبدي عند ارتفاع إنزيم ALP أو لمتابعة إجهاد القنوات المرارية والكبد الدهني.",
+      "questions_for_doctor_en": [
+        "How should my GGT level be interpreted alongside ALP, AST, and ALT?",
+        "Could any prescription medicines or supplements be raising GGT?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف يُفسّر مستوى GGT إلى جانب ALP وAST وALT؟",
+        "هل يمكن أن تؤثر بعض الأدوية الحالية على ارتفاع GGT؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "INR / PT (سيولة الدم)",
+      "aliases": ["INR", "PT", "Prothrombin Time", "سيولة الدم", "زمن البروثرومبين"],
+      "category": "Liver Function Panel",
+      "plain_en": "Prothrombin Time (PT) and International Normalized Ratio (INR) measure how quickly blood clots. Used to monitor blood-thinning medications (like warfarin), assess liver synthetic function, and verify safe clotting before biopsies or procedures.",
+      "plain_ar": "تحليل زمن التجلط ومعامل السيولة (PT / INR) يقيس سرعة تجلط الدم، ويُستخدم لمتابعة أدوية السيولة وتقييم كفاءة الكبد والاطمئنان قبل أخذ العينات أو العمليات الجراحية.",
+      "questions_for_doctor_en": [
+        "Is my INR within a safe range for any upcoming biopsy or procedure?",
+        "Does my INR reflect liver function or blood-thinner therapy?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نسبة السيولة (INR) في النطاق الآمن لإجراء أي عينة أو تدخل طبي قادم؟",
+        "هل تعكس النتيجة حالة الكبد أم تأثير أدوية السيولة إن وجدت؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Creatinine (الكرياتينين)",
+      "aliases": ["Creatinine", "Serum Creatinine", "الكرياتينين", "كرياتينين"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "A natural waste product of muscle metabolism filtered out of the blood by the kidneys. Checked routinely to evaluate kidney health and verify safety before contrast CT/MRI scans or systemic oncology treatments.",
+      "plain_ar": "مادة طبيعية ناتجة عن نشاط العضلات تتخلص منها الكلى عبر البول؛ يُقاس الكرياتينين لتقييم كفاءة وظائف الكلى وللاطمئنان قبل أشعة الصبغة أو جلسات العلاج.",
+      "questions_for_doctor_en": [
+        "Is my creatinine level safe for contrast-enhanced CT or MRI imaging?",
+        "Could temporary dehydration or muscle mass influence this reading?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستوى الكرياتينين لدي آمن لإجراء الأشعة بالصبغة أو تلقي العلاج؟",
+        "هل يمكن أن يؤثر نقص شرب السوائل المؤقت على هذه القراءة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "eGFR (معدل الترشيح الكلوي)",
+      "aliases": ["eGFR", "GFR", "معدل الترشيح الكلوي"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "Estimated Glomerular Filtration Rate — a calculated estimate of how well the kidneys filter blood per minute, derived from creatinine, age, and sex. Doctors track eGFR trends over time rather than a single isolated number.",
+      "plain_ar": "تقدير حسابي لكفاءة الكلى في تنقية الدم في الدقيقة، يُحسب من الكرياتينين والعمر والنوع؛ ويعتمد الطبيب على متابعة التغير بمرور الوقت وليس قراءة منفردة.",
+      "questions_for_doctor_en": [
+        "How does my current eGFR compare with my previous kidney function labs?",
+        "Are there hydration steps or medications to avoid to protect my kidneys?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف يُقارن معدل الترشيح الكلوي (eGFR) الحالي بالتحاليل السابقة؟",
+        "ما هي الإرشادات المناسبة للحفاظ على صحة الكلى والأدوية التي ينبغي الحذر منها؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Urea / BUN (اليوريا / البولينا)",
+      "aliases": ["Urea", "BUN", "Blood Urea Nitrogen", "اليوريا", "البولينا"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "Measures waste nitrogen formed from protein breakdown and cleared by the kidneys. Elevated urea/BUN can be caused by dehydration, high protein intake, or reduced kidney clearance, and is always interpreted alongside creatinine.",
+      "plain_ar": "يقيس نواتج تكسير البروتين التي تتخلص منها الكلى؛ وقد يرتفع بسبب الجفاف وقلة السوائل أو زيادة البروتين أو ضعف وظائف الكلى، ويُفسّر دائماً مع الكرياتينين.",
+      "questions_for_doctor_en": [
+        "Is the urea/BUN reading consistent with my creatinine and hydration status?",
+        "Should we repeat kidney labs after improving fluid intake?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تتوافق قراءة اليوريا مع مستوى الكرياتينين وحالة السوائل بالجسم؟",
+        "هل يُفضل إعادة التحليل بعد الاهتمام بشرب السوائل؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Uric Acid (حمض اليوريك / النقرس)",
+      "aliases": ["Uric Acid", "Serum Uric Acid", "حمض اليوريك", "النقرس", "الاملاح"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "A breakdown product of purines from cells and food. High blood uric acid (hyperuricemia) can be linked to gout joint pain, kidney stones, dehydration, or rapid cell turnover during certain oncology treatments.",
+      "plain_ar": "ناتج طبيعي لتكسير البيورينات في الجسم والطعام؛ قد يرتبط ارتفاعه بنوبات النقرس أو حصوات الكلى أو الجفاف أو ارتفاع تكسير الخلايا أثناء بعض العلاجات.",
+      "questions_for_doctor_en": [
+        "Does an elevated uric acid level without joint symptoms need treatment or monitoring?",
+        "What hydration or dietary adjustments are appropriate for my case?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يحتاج ارتفاع حمض اليوريك دون ألم مفاصل إلى متابعة فقط أم تدخل طبي؟",
+        "ما هي الإرشادات الغذائية وشرب السوائل المناسبة لحالتي؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Sodium / Na (الصوديوم)",
+      "aliases": ["Sodium", "Serum Sodium", "Na+", "الصوديوم"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "A vital blood electrolyte regulating body water balance, blood pressure, and nerve signaling. Low or high sodium can occur with dehydration, vomiting, diarrhea, diuretics, or hormone shifts.",
+      "plain_ar": "أحد الأملاح الأساسية بالدم لتنظيم توازن السوائل وضغط الدم والإشارات العصبية؛ وقد يتأثر مستواه مع الجفاف أو القيء أو الإسهال أو مدرات البول.",
+      "questions_for_doctor_en": [
+        "Is my sodium level safely within normal range, or does it need fluid adjustment?",
+        "Could any of my current medications affect sodium balance?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستوى الصوديوم طبيعي أم يحتاج لتعديل توازن السوائل؟",
+        "هل يمكن أن تؤثر بعض أدويتي الحالية على مستوى الصوديوم؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Potassium / K (البوتاسيوم)",
+      "aliases": ["Potassium", "Serum Potassium", "K+", "البوتاسيوم"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "An essential electrolyte required for steady heart rhythm and muscle function. Both unusually low and unusually high potassium levels require timely review by a physician.",
+      "plain_ar": "عنصر أساسي لانتظام ضربات القلب وكفاءة العضلات؛ لذا يستدعي أي انخفاض أو ارتفاع ملحوظ في البوتاسيوم مراجعة الطبيب سريعاً.",
+      "questions_for_doctor_en": [
+        "Is my potassium result within a safe range, or could sample hemolysis explain an abnormal value?",
+        "Should potassium be rechecked alongside my kidney labs?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نتيجة البوتاسيوم طبيعية وآمنة، أم يحتمل وجود تكسير بالعينة يستدعي الإعادة؟",
+        "هل نحتاج لمتابعة البوتاسيوم مع تحاليل الكلى؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Calcium / Ca (الكالسيوم)",
+      "aliases": ["Calcium", "Total Calcium", "Ionized Calcium", "الكالسيوم"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "A mineral critical for bone strength, nerve signals, and muscle contraction. Doctors often interpret total blood calcium together with albumin (corrected calcium) or check ionized calcium and vitamin D.",
+      "plain_ar": "معدن ضروري لصحة العظام والأعصاب والعضلات؛ وغالباً ما يحسب الطبيب الكالسيوم المصحح مقارنةً بمستوى الألبومين أو يطلب الكالسيوم المتأين وفيتامين د.",
+      "questions_for_doctor_en": [
+        "What is my corrected calcium (or ionized calcium) when adjusted for albumin?",
+        "Should vitamin D or parathyroid hormone (PTH) be evaluated if calcium is outside normal?"
+      ],
+      "questions_for_doctor_ar": [
+        "كم يبلغ الكالسيوم المصحح مقارنة بمستوى الألبومين في تحليلي؟",
+        "هل نحتاج لفحص فيتامين د أو هرمون الجار درقية عند تغير مستوى الكالسيوم؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Fasting Blood Glucose (السكر الصائم)",
+      "aliases": ["Fasting Blood Glucose", "Fasting Glucose", "FBS", "Blood Sugar", "السكر الصائم", "سكر صائم"],
+      "category": "Blood Sugar & Thyroid",
+      "plain_en": "Measures blood sugar concentration after an overnight fast (typically 8–12 hours). Used to screen for or monitor prediabetes and diabetes, and to watch for temporary sugar rises caused by steroid medications.",
+      "plain_ar": "يقيس مستوى السكر في الدم بعد صيام 8 إلى 12 ساعة، ويُستخدم لاكتشاف أو متابعة ما قبل السكري والسكري أو رصد ارتفاع السكر المؤقت المصاحب لبعض أدوية الكورتيزون.",
+      "questions_for_doctor_en": [
+        "Should my fasting glucose be interpreted alongside an HbA1c test?",
+        "Could temporary stress or steroid medications have elevated this fasting reading?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يُنصح بقراءة السكر الصائم إلى جانب تحليل السكر التراكمي (HbA1c)؟",
+        "هل يمكن أن يكون التوتر أو بعض الأدوية كالكورتيزون سبباً في ارتفاع القراءة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "HbA1c (السكر التراكمي)",
+      "aliases": ["HbA1c", "A1C", "Glycated Hemoglobin", "السكر التراكمي", "سكر تراكمي"],
+      "category": "Blood Sugar & Thyroid",
+      "plain_en": "Hemoglobin A1c reflects average blood sugar levels over the past 2 to 3 months. Because it relies on red blood cell lifespan, severe anemia or recent blood transfusions can affect accuracy.",
+      "plain_ar": "يعكس متوسط مستوى السكر في الدم خلال آخر شهرين إلى ثلاثة أشهر؛ ونظراً لاعتماده على كرات الدم الحمراء فقد تتأثر دقته أحياناً في حالات الأنيميا الشديدة أو نقل الدم الحديث.",
+      "questions_for_doctor_en": [
+        "What HbA1c range is targeted for my age and overall health?",
+        "Could anemia affect how accurately my HbA1c reflects average blood sugar?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو مستوى السكر التراكمي المستهدف لحالتي الصحية؟",
+        "هل قد تؤثر الأنيميا على دقة قراءة السكر التراكمي لدي؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "TSH (هرمون الغدة الدرقية)",
+      "aliases": ["TSH", "Thyroid Stimulating Hormone", "هرمون الغدة الدرقية", "الغدة الدرقية"],
+      "category": "Blood Sugar & Thyroid",
+      "plain_en": "Thyroid-Stimulating Hormone produced by the pituitary gland to regulate thyroid activity. High TSH commonly suggests an underactive thyroid (hypothyroidism), while low TSH suggests an overactive thyroid (hyperthyroidism); interpreted together with Free T4 and Free T3.",
+      "plain_ar": "الهرمون المحفز للغدة الدرقية؛ غالباً ما يشير ارتفاعه إلى كسل في نشاط الغدة الدرقية، بينما يشير انخفاضه إلى زيادة نشاطها، ويُقيّم دائماً مع هرموني Free T4 وFree T3.",
+      "questions_for_doctor_en": [
+        "Should Free T4 and Free T3 be checked alongside this TSH value?",
+        "Could my symptoms (such as fatigue or weight changes) be linked to thyroid function?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نحتاج لفحص Free T4 وFree T3 مع نتيجة TSH الحالية؟",
+        "هل يمكن أن ترتبط أعراض مثل الإرهاق أو تغير الوزن بنشاط الغدة الدرقية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Free T3 / Free T4 (هرمونات الغدة الدرقية الحرة)",
+      "aliases": ["Free T3", "Free T4", "FT3", "FT4", "Thyroxine", "هرمونات الغدة الدرقية الحرة"],
+      "category": "Blood Sugar & Thyroid",
+      "plain_en": "Measures the active, unbound forms of thyroid hormones (triiodothyronine and thyroxine) circulating in the blood, giving a direct picture of thyroid hormone availability alongside TSH.",
+      "plain_ar": "يقيس الصورة النشطة الحرة لهرمونات الغدة الدرقية في الدم لتقييم توازن نشاط الغدة بدقة إلى جانب تحليل TSH.",
+      "questions_for_doctor_en": [
+        "Are my Free T4 and Free T3 levels normal even if TSH is mildly outside the range?",
+        "How often should thyroid labs be monitored?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستويات Free T4 وFree T3 طبيعية حتى لو كان TSH متغيراً بشكل طفيف؟",
+        "كل كم شهر يُنصح بمتابعة تحاليل الغدة الدرقية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Hemoglobin / Hb (الهيموجلوبين / الأنيميا)",
+      "aliases": ["Hemoglobin", "Hb", "Hgb", "Anemia", "الهيموجلوبين", "الأنيميا", "انيميا"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "The iron-rich protein inside red blood cells that carries oxygen from the lungs to tissues. Low hemoglobin indicates anemia (which has many possible causes including iron/B12 deficiency, chronic illness, or cancer therapy).",
+      "plain_ar": "البروتين الغني بالحديد داخل كرات الدم الحمراء والمسؤول عن نقل الأكسجين للجسم؛ وانخفاضه يعني وجود أنيميا تتعدد أسبابها بين نقص الحديد أو الفيتامينات أو الأمراض المزمنة أو العلاجات.",
+      "questions_for_doctor_en": [
+        "What is the likely underlying cause of my low hemoglobin (e.g., iron, B12, or treatment effect)?",
+        "Which follow-up tests like ferritin or reticulocytes should be checked?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هو السبب الأرجح لانخفاض الهيموجلوبين (نقص حديد أم فيتامين ب12 أم سبب آخر)؟",
+        "هل أحتاج لتحاليل مكملة مثل مخزون الحديد (Ferritin) لتحديد نوع الأنيميا؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "RBC (كرات الدم الحمراء)",
+      "aliases": ["RBC", "Red Blood Cells", "كرات الدم الحمراء"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "Counts the number of red blood cells carrying oxygen in a given volume of blood. Interpreted together with Hemoglobin, Hematocrit, and MCV on a Complete Blood Count (CBC).",
+      "plain_ar": "يقيس عدد كرات الدم الحمراء الناقلة للأكسجين، ويُقرأ دائماً ضمن صورة الدم الكاملة إلى جانب الهيموجلوبين والهيماتوكريت ومؤشر MCV.",
+      "questions_for_doctor_en": [
+        "Are my RBC count and MCV pointing toward a specific type of anemia?",
+        "Does my overall CBC look stable compared with prior results?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تشير أرقام كرات الدم الحمراء وحجمها (MCV) إلى نوع محدد من الأنيميا؟",
+        "هل صورة الدم مستقرة مقارنة بالتحاليل السابقة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "WBC / ANC (كرات الدم البيضاء / العدلات)",
+      "aliases": ["WBC", "White Blood Cells", "Leukocytes", "كرات الدم البيضاء", "العدلات"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "White Blood Cell count (WBC) and Absolute Neutrophil Count (ANC) measure immune cells that defend against infection. Elevated WBC often accompanies infection or inflammation, while low ANC (neutropenia) increases infection risk.",
+      "plain_ar": "يقيس عدد كرات الدم البيضاء وخلايا العدلات المسؤولة عن المناعة ومقاومة العدوى؛ قد يرتفع مع الالتهاب أو العدوى، بينما يزيد انخفاض العدلات من القابلية للعدوى.",
+      "questions_for_doctor_en": [
+        "What is my differential breakdown (neutrophils and lymphocytes) within the WBC count?",
+        "Does my ANC level indicate any infection precautions?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف يبدو توزيع الخلايا البيضاء التفصيلي (المتعادلة والليمفاوية)؟",
+        "هل يستدعي مستوى العدلات الحالي أي احتياطات وقائية من العدوى؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests / NCI"
+    },
+    {
+      "term": "Platelets / PLT (الصفائح الدموية)",
+      "aliases": ["Platelets", "PLT", "Thrombocytopenia", "الصفائح الدموية", "صفائح"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "Tiny blood cell fragments essential for clotting and stopping bleeding. Low platelets (thrombocytopenia) can occur with cirrhosis, viral infections, or oncology therapy; high platelets can accompany inflammation or iron deficiency.",
+      "plain_ar": "أجزاء خلوية دقيقة مسؤولة عن تجلط الدم ووقف النزيف؛ قد تنخفض مع تليف الكبد أو بعض العلاجات أو العدوى، وقد ترتفع مع الالتهابات أو نقص الحديد.",
+      "questions_for_doctor_en": [
+        "Is my platelet count safely above the threshold where bruising or bleeding becomes a concern?",
+        "Do my platelets require monitoring before any procedure or treatment cycle?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل عدد الصفائح الدموية لدي ضمن النطاق الآمن بعيداً عن خطر النزيف أو الكدمات؟",
+        "هل يتطلب عدد الصفائح متابعة قبل أي إجراء طبي أو جلسة علاج؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests / NCI"
+    },
+    {
+      "term": "Ferritin (مخزون الحديد)",
+      "aliases": ["Ferritin", "Serum Ferritin", "مخزون الحديد", "الفيريتين"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "A blood protein reflecting stored iron reserves in the body. Low ferritin is the clearest indicator of iron deficiency, while elevated ferritin can occur either from excess iron or simply as a non-specific marker of inflammation or liver irritation.",
+      "plain_ar": "بروتين يعكس مخزون الحديد في الجسم؛ انخفاضه هو المؤشر الأدق لنقص الحديد، بينما قد يرتفع ليس فقط لزيادة الحديد وإنما أيضاً كاستجابة للالتهاب أو إجهاد الكبد.",
+      "questions_for_doctor_en": [
+        "Should ferritin be read alongside serum iron, TIBC, and CRP?",
+        "If ferritin is elevated, could inflammation rather than iron overload explain it?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل نحتاج لقراءة مخزون الحديد إلى جانب تحليل الحديد والالتهاب (CRP)؟",
+        "إذا كان مخزون الحديد مرتفعاً، هل يمكن أن يكون بسبب التهاب وليس زيادة حديد؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Vitamin D (فيتامين د)",
+      "aliases": ["Vitamin D", "25-OH Vitamin D", "25(OH)D", "فيتامين د"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "Measured via 25-hydroxyvitamin D [25(OH)D], this vitamin supports calcium absorption, bone density, and muscle function. Low levels are very common and are evaluated by a physician alongside calcium and bone health.",
+      "plain_ar": "يُقاس عبر تحليل 25-OH Vitamin D ويدعم امتصاص الكالسيوم وقوة العظام والعضلات؛ ونقصه شائع جداً ويُقيّم بواسطة الطبيب مع الكالسيوم وصحة العظام.",
+      "questions_for_doctor_en": [
+        "Is my 25-OH Vitamin D level considered sufficient, insufficient, or deficient?",
+        "Should calcium or bone density (DEXA) also be reviewed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يُعد مستوى فيتامين د في تحليلي كافياً أم به نقص يحتاج لتصحيح تحت إشرافك؟",
+        "هل يُنصح بتقييم الكالسيوم أو كثافة العظام معه؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Vitamin B12 (فيتامين ب12)",
+      "aliases": ["Vitamin B12", "Cobalamin", "B12", "فيتامين ب12"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "An essential nutrient needed for healthy nerve function and red blood cell production. Low Vitamin B12 can contribute to fatigue, numbness/tingling in hands or feet, and macrocytic anemia.",
+      "plain_ar": "فيتامين ضروري لصحة الأعصاب وتكوين كرات الدم الحمراء؛ وقد يرتبط انخفاضه بالإرهاق أو التنميل في الأطراف أو نوع معين من الأنيميا.",
+      "questions_for_doctor_en": [
+        "Could low Vitamin B12 explain numbness, tingling, or fatigue symptoms?",
+        "Should we check whether stomach absorption issues or medications are affecting B12?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يمكن أن يفسر انخفاض فيتامين ب12 أعراض الإرهاق أو تنميل الأطراف؟",
+        "هل هناك أسباب تتعلق بالامتصاص أو الأدوية تؤثر على مستوى ب12؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "CRP (بروتين سي التفاعلي)",
+      "aliases": ["CRP", "C-Reactive Protein", "hs-CRP", "بروتين سي التفاعلي"],
+      "category": "Inflammatory Markers",
+      "plain_en": "C-Reactive Protein is produced by the liver in response to inflammation anywhere in the body. An elevated CRP signals active inflammation (from infection, injury, autoimmune conditions, or other causes) but does NOT identify the exact cause on its own.",
+      "plain_ar": "بروتين يفرزه الكبد استجابةً لوجود التهاب في أي موضع بالجسم؛ وارتفاعه يدل على نشاط التهابي (بسبب عدوى أو التهاب مفاصل أو غيره) لكنه لا يحدد السبب الدقيق بمفرده.",
+      "questions_for_doctor_en": [
+        "What clinical clues or follow-up tests will help pinpoint the source of an elevated CRP?",
+        "Will CRP be repeated later to confirm the inflammation has settled?"
+      ],
+      "questions_for_doctor_ar": [
+        "ما هي الأعراض أو الفحوصات المكملة التي تساعد في تحديد سبب ارتفاع CRP؟",
+        "هل سنعيد تحليل CRP لاحقاً للاطمئنان على تراجع الالتهاب؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "ESR (سرعة الترسيب)",
+      "aliases": ["ESR", "Erythrocyte Sedimentation Rate", "سرعة الترسيب", "سرعه الترسيب"],
+      "category": "Inflammatory Markers",
+      "plain_en": "Erythrocyte Sedimentation Rate measures how quickly red blood cells settle in a test tube over one hour. Like CRP, a high ESR is a broad, non-specific indicator of inflammation, infection, or anemia that requires clinical correlation.",
+      "plain_ar": "تحليل يقيس سرعة ترسب كرات الدم الحمراء خلال ساعة؛ ومثل CRP يُعد مؤشراً عاماً غير محدد لوجود التهاب أو عدوى أو أنيميا، ولا يُشخص مرضاً بعينه وحده.",
+      "questions_for_doctor_en": [
+        "How does my ESR result fit together with my CBC, CRP, and physical exam?",
+        "Could anemia or age contribute to a mildly elevated ESR?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تُقرأ سرعة الترسيب إلى جانب صورة الدم وتحليل CRP والفحص الإكلينيكي؟",
+        "هل يمكن أن تؤثر الأنيميا أو العمر على ارتفاع طفيف في سرعة الترسيب؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "X-Ray (أشعة عادية / سينية)",
+      "aliases": ["X-Ray", "Xray", "Chest X-Ray", "CXR", "أشعة عادية", "أشعة سينية", "اشعه عاديه"],
+      "category": "Radiology & Imaging",
+      "plain_en": "A fast, low-dose imaging test using X-ray beams to produce two-dimensional pictures of dense structures like bones, chest/lungs, and joints. Often used as an initial screening or triage scan before more detailed CT or MRI.",
+      "plain_ar": "فحص تصويري سريع بجرعة إشعاعية منخفضة يُظهر العظام والصدر والرئتين والمفاصل بصورة مبدئية، وغالباً ما يكون الخطوة الأولى قبل الأشعة المقطعية أو الرنين عند الحاجة.",
+      "questions_for_doctor_en": [
+        "Does this X-ray fully answer the clinical question, or is a CT/MRI needed?",
+        "Are there any findings that should be compared with older X-rays?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تكفي الأشعة العادية للإجابة عن السبب الطبي أم نحتاج لأشعة مقطعية أو رنين؟",
+        "هل هناك ملاحظات ينبغي مقارنتها بأشعات سابقة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "Ultrasound / Sonar (سونار / موجات فوق صوتية)",
+      "aliases": ["Ultrasound", "Sonar", "Sonography", "US", "Abdominal Ultrasound", "سونار", "موجات فوق صوتية"],
+      "category": "Radiology & Imaging",
+      "plain_en": "A radiation-free imaging test using high-frequency sound waves to visualize soft organs (such as the liver, gallbladder, kidneys, thyroid, breast, or pelvis) and distinguish fluid-filled cysts from solid nodules.",
+      "plain_ar": "فحص آمن تماماً بدون إشعاع يستخدم الموجات فوق الصوتية لتصوير الأعضاء الرخوة (مثل الكبد والمرارة والكلى والغدة الدرقية والثدي والحوض) والتمييز بين الأكياس المائية والكتل الصلبة.",
+      "questions_for_doctor_en": [
+        "Did the ultrasound show any findings that require follow-up or a contrast scan?",
+        "Are the described cysts or nodules typical benign features?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أظهر السونار أي ملاحظات تستدعي متابعة أو أشعة إضافية بالصبغة؟",
+        "هل الأكياس أو البؤر الموصوفة تحمل خصائص حميدة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "Doppler Ultrasound (أشعة دوبلر)",
+      "aliases": ["Doppler", "Doppler Ultrasound", "Duplex", "Color Doppler", "أشعة دوبلر", "دوبلر"],
+      "category": "Radiology & Imaging",
+      "plain_en": "A specialized radiation-free ultrasound that measures the direction and speed of blood flow inside arteries and veins—commonly used to check for deep vein blood clots (DVT), arterial narrowing, or liver portal vein flow.",
+      "plain_ar": "نوع متخصص وآمن من السونار يقيس اتجاه وسرعة تدفق الدم داخل الشرايين والأوردة، ويُستخدم بكثرة للاطمئنان على عدم وجود جلطات بالأوردة أو تقييم سريان الدم بالوريد البابي.",
+      "questions_for_doctor_en": [
+        "Did the Doppler confirm normal, unobstructed blood flow in all examined vessels?",
+        "Are any further vascular checks needed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أظهر الدوبلر تدفقاً طبيعياً للدم دون انسداد أو جلطات؟",
+        "هل أحتاج لمتابعة إضافية للأوعية الدموية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "CT Scan (أشعة مقطعية بالصبغة وبدون)",
+      "aliases": ["CT Scan", "CT", "Computed Tomography", "Contrast CT", "أشعة مقطعية", "اشعه مقطعيه"],
+      "category": "Radiology & Imaging",
+      "plain_en": "Computed Tomography combines multiple X-ray angles into detailed cross-sectional slices of the chest, abdomen, pelvis, or brain. Intravenous or oral contrast dye is sometimes used to highlight blood vessels and organs (requiring a recent kidney creatinine check).",
+      "plain_ar": "تصوير مقطعي دقيق يلتقط شرائح تفصيلية للصدر أو البطن أو الحوض أو المخ؛ وقد تُستخدم صبغة وريدية أو فموية لإبراز الأوعية والأنسجة (ما يتطلب فحص وظائف الكلى قبل الصبغة).",
+      "questions_for_doctor_en": [
+        "Do I need a recent kidney creatinine test before a contrast CT scan?",
+        "How do the key findings on this CT compare with any previous scans?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أحتاج لتحليل كرياتينين حديث قبل إجراء الأشعة المقطعية بالصبغة؟",
+        "كيف تُقارن النتائج الرئيسية في هذه الأشعة بالفحوصات السابقة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "MRI (أشعة الرنين المغناطيسي)",
+      "aliases": ["MRI", "Magnetic Resonance Imaging", "Pelvic MRI", "Brain MRI", "الرنين المغناطيسي", "رنين مغناطيسي", "رنين"],
+      "category": "Radiology & Imaging",
+      "plain_en": "A radiation-free imaging scan using strong magnetic fields and radio waves to produce very high-contrast pictures of soft tissues such as the brain, spine, joints, liver, pelvis, prostate, or breast. Patients must inform staff about any metal implants or pacemakers.",
+      "plain_ar": "فحص تصويري عالي الدقة بدون إشعاع يعتمد على المجال المغناطيسي لإظهار الأنسجة الرخوة (كالمخ والعمود الفقري والمفاصل والكبد والحوض والبروستاتا والثدي)، ويجب إبلاغ المركز بأي شرائح معدنية أو منظم لضربات القلب.",
+      "questions_for_doctor_en": [
+        "Will this MRI require gadolinium contrast, and do I need a kidney check beforehand?",
+        "What specific soft-tissue detail is this MRI helping to clarify?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يتطلب الرنين المغناطيسي صبغة، وهل نحتاج لتحليل كلى قبلها؟",
+        "ما هي النقطة الدقيقة التي يساعد الرنين في توضيحها؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "TI-RADS (تصنيف عقيدات الغدة الدرقية)",
+      "aliases": ["TI-RADS", "TIRADS", "TR1", "TR2", "TR3", "TR4", "TR5", "عقيدات الغدة الدرقية"],
+      "category": "Radiology & Imaging",
+      "plain_en": "Thyroid Imaging Reporting and Data System — a 1 to 5 ultrasound scoring scale (TR1 benign to TR5 highly suspicious) used alongside nodule size in centimeters to help doctors decide whether routine ultrasound monitoring or a fine-needle biopsy (FNA) is appropriate.",
+      "plain_ar": "نظام تصنيف قياسي من 1 إلى 5 في سونار الغدة الدرقية لتقييم خصائص العقيدات (من TR1 الحميدة إلى TR5 عالية الاشتباه)، ويُستخدم مع حجم العقيدة لتحديد الحاجة للمتابعة أو أخذ عينة بإبرة دقيقة.",
+      "questions_for_doctor_en": [
+        "Based on my TI-RADS score and nodule size, is routine follow-up or an FNA biopsy recommended?",
+        "Should thyroid blood labs (TSH) be checked alongside this ultrasound?"
+      ],
+      "questions_for_doctor_ar": [
+        "بناءً على درجة TI-RADS وحجم العقيدة، هل نكتفي بالمتابعة بالسونار أم نحتاج لعينة بإبرة دقيقة؟",
+        "هل نحتاج لمتابعة تحليل TSH مع هذا الفحص؟"
+      ],
+      "source_reference": "ACR TI-RADS / MedlinePlus (NIH)"
+    },
+    {
+      "term": "PI-RADS (تصنيف رنين البروستاتا)",
+      "aliases": ["PI-RADS", "PIRADS", "PI-RADS 3", "PI-RADS 4", "PI-RADS 5", "رنين البروستاتا"],
+      "category": "Radiology & Imaging",
+      "plain_en": "Prostate Imaging Reporting and Data System — a 1 to 5 scoring scale on multiparametric prostate MRI describing the likelihood of clinically significant prostate cancer (PI-RADS 1–2 very low/low, PI-RADS 3 equivocal, PI-RADS 4–5 high/very high likelihood) to guide urology discussions.",
+      "plain_ar": "نظام تصنيف من 1 إلى 5 يُستخدم في الرنين المغناطيسي متعدد المعايير للبروستاتا لتقدير احتمالية وجود ورم مهم إكلينيكياً (1–2 منخفضة، 3 متوسطة/غير حاسمة، 4–5 مرتفعة) لمساعدة طبيب المسالك في القرار التشخيصي.",
+      "questions_for_doctor_en": [
+        "How does my PI-RADS score combine with my PSA level and prostate volume?",
+        "Does a PI-RADS 3, 4, or 5 lesion mean an MRI-targeted biopsy should be discussed?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تُقرأ درجة PI-RADS مع نتيجة تحليل PSA وحجم البروستاتا؟",
+        "هل تستدعي هذه الدرجة مناقشة أخذ عينة موجهة أم المتابعة الدورية؟"
+      ],
+      "source_reference": "ACR PI-RADS / NCI"
+    },
+    {
+      "term": "DEXA Scan (قياس كثافة العظام / الهشاشة)",
+      "aliases": ["DEXA", "DXA", "DEXA Scan", "Bone Mineral Density", "T-Score", "كثافة العظام", "هشاشة العظام"],
+      "category": "Radiology & Imaging",
+      "plain_en": "Dual-Energy X-ray Absorptiometry — a quick, very low-dose scan measuring bone mineral density (reported as a T-score at the hip and spine) to check for normal bone strength, osteopenia, or osteoporosis—especially helpful during long-term hormone therapy.",
+      "plain_ar": "فحص سريع وآمن بجرعة إشعاعية ضئيلة جداً يقيس كثافة المعادن في العظام (بمقياس T-score في الحوض والعمود الفقري) لتقييم هشاشة العظام أو لينها، خاصةً أثناء بعض العلاجات الهرمونية.",
+      "questions_for_doctor_en": [
+        "Do my DEXA T-scores fall in the normal, osteopenia, or osteoporosis range?",
+        "Should calcium, Vitamin D, or bone-protective follow-up be discussed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تقع قراءات T-score في نطاق الطبيعي أم نقص الكثافة أم الهشاشة؟",
+        "هل أحتاج لمتابعة فيتامين د والكالسيوم أو خطة لحماية العظام؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "Echocardiogram / Echo (إيكو / موجات صوتية على القلب)",
+      "aliases": ["Echocardiogram", "Echo", "TTE", "LVEF", "Ejection Fraction", "إيكو", "ايكو", "موجات صوتية على القلب"],
+      "category": "Radiology & Imaging",
+      "plain_en": "A radiation-free heart ultrasound showing heart chambers, valves, and pumping strength (Left Ventricular Ejection Fraction / LVEF). Commonly checked before and during certain oncology therapies to monitor heart safety.",
+      "plain_ar": "فحص بالموجات فوق الصوتية على القلب بدون إشعاع يوضح كفاءة عضلة القلب (نسبة الضخ LVEF) وصمامات القلب، ويُطلب كثيراً للاطمئنان على صحة القلب قبل وأثناء بعض العلاجات.",
+      "questions_for_doctor_en": [
+        "Is my Ejection Fraction (LVEF) within the normal range?",
+        "Will repeat echocardiograms be scheduled to monitor heart health during treatment?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل كفاءة ضخ عضلة القلب (EF / LVEF) في النطاق الطبيعي؟",
+        "هل سنحتاج لتكرار فحص الإيكو دورياً للاطمئنان على القلب أثناء المتابعة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "ECG / EKG (رسم قلب)",
+      "aliases": ["ECG", "EKG", "Electrocardiogram", "رسم قلب", "تخطيط القلب"],
+      "category": "Radiology & Imaging",
+      "plain_en": "Electrocardiogram — a brief, painless surface test recording the heart's electrical rhythm and rate to check for arrhythmias, conduction intervals (such as QTc), or strain before procedures or medications.",
+      "plain_ar": "فحص سريع وغير مؤلم يسجل النشاط الكهربائي للقلب وانتظام نبضاته، ويُجرى للاطمئنان على إيقاع القلب قبل العمليات أو بعض الأدوية.",
+      "questions_for_doctor_en": [
+        "Did the ECG show a normal heart rhythm and normal QTc interval?",
+        "Are any follow-up cardiology tests needed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أظهر رسم القلب إيقاعاً طبيعياً للنبض دون اضطراب؟",
+        "هل هناك حاجة لأي فحوصات قلبية إضافية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "Endoscopy (منظار المعدة أو القولون)",
+      "aliases": ["Endoscopy", "Upper Endoscopy", "Gastroscopy", "EGD", "منظار المعدة", "منظار"],
+      "category": "GI Diagnostics",
+      "plain_en": "A procedure using a thin flexible tube with a tiny camera to inspect the lining of the upper digestive tract (esophagus, stomach, duodenum — EGD) or lower tract (colonoscopy) and take painless biopsies if needed.",
+      "plain_ar": "فحص طبي باستخدام أنبوب مرن رفيع مزود بكاميرا دقيقة لرؤية بطانة المريء والمعدة والاثني عشر (منظار معدة) أو القولون وأخذ عينات نسيجية عند الحاجة.",
+      "questions_for_doctor_en": [
+        "Were any biopsies taken during the endoscopy, and when will pathology return?",
+        "What findings (such as gastritis, ulcers, or polyps) were observed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تم أخذ عينات أثناء المنظار، ومتى تظهر نتيجة الباثولوجي؟",
+        "ما أبرز الملاحظات التي ظهرت (مثل التهاب المعدة أو قرحة أو زوائد)؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Diagnostic Imaging"
+    },
+    {
+      "term": "Hematocrit / MCV (مؤشرات الأنيميا وحجم كرات الدم)",
+      "aliases": ["Hematocrit", "Hct", "MCV", "MCH", "MCHC", "RDW", "الهيماتوكريت"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "CBC indices describing red blood cell volume percentage (Hematocrit) and average cell size (MCV). Low MCV often suggests iron deficiency or thalassemia trait, while high MCV can point toward Vitamin B12 or folate deficiency.",
+      "plain_ar": "مؤشرات ضمن صورة الدم توضح نسبة كرات الدم الحمراء (الهيماتوكريت) ومتوسط حجم الخلية (MCV)؛ يساعد انخفاض MCV أو ارتفاعه الطبيب في التفريق بين أسباب الأنيميا كنقص الحديد أو فيتامين ب12.",
+      "questions_for_doctor_en": [
+        "Does my MCV size suggest microcytic (small-cell) or macrocytic (large-cell) anemia?",
+        "What targeted iron or vitamin labs should we check next?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل يشير مؤشر MCV إلى أنيميا صغيرة الخلايا أم كبيرة الخلايا؟",
+        "ما هي تحاليل الحديد أو الفيتامينات الأنسب كخطوة تالية؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "LDH (Lactate Dehydrogenase)",
+      "aliases": ["LDH", "Lactate Dehydrogenase", "إنزيم LDH"],
+      "category": "Hematology & Labs",
+      "plain_en": "An enzyme present in almost all body tissues released into the blood whenever cells turn over or are irritated. Checked in general labs and lymphoma/oncology panels; elevated LDH is non-specific and always interpreted with clinical context.",
+      "plain_ar": "إنزيم موجود في معظم أنسجة الجسم ويرتفع في الدم عند تكسير الخلايا أو التهابها؛ يُطلب في تحاليل الدم والليمفوما والأورام ويُفسّر دائماً ضمن الصورة الإكلينيكية الكاملة.",
+      "questions_for_doctor_en": [
+        "What does my LDH value add to my overall lab and imaging evaluation?",
+        "Could benign cell turnover, exercise, or sample hemolysis have elevated LDH?"
+      ],
+      "questions_for_doctor_ar": [
+        "ماذا تضيف نتيجة LDH إلى تقييم بقية التحاليل والأشعة؟",
+        "هل يمكن أن يتأثر التحليل بعوامل غير ورمية أو تكسير العينة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests / NCI"
+    },
+    {
+      "term": "Serum Iron & TIBC (الحديد في الدم)",
+      "aliases": ["Serum Iron", "TIBC", "Transferrin Saturation", "الحديد في الدم", "الحديد"],
+      "category": "CBC, Anemia & Vitamins",
+      "plain_en": "Measures circulating iron and Total Iron-Binding Capacity (TIBC) to evaluate how well iron is transported in the blood—reviewed together with Ferritin and CBC to clarify anemia causes.",
+      "plain_ar": "يقيس نسبة الحديد المتداول في الدم وسعة ارتباطه بالبروتينات الناقلة (TIBC)، ويُفسّر مع مخزون الحديد (Ferritin) وصورة الدم لتحديد سبب الأنيميا.",
+      "questions_for_doctor_en": [
+        "How do my serum iron, TIBC, and ferritin results fit together?",
+        "Do we need to investigate why iron stores are low?"
+      ],
+      "questions_for_doctor_ar": [
+        "كيف تتكامل نتائج الحديد وTIBC ومخزون الحديد معاً؟",
+        "هل نحتاج للبحث عن سبب انخفاض الحديد؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Urine Analysis (تحليل البول الكامل)",
+      "aliases": ["Urine Analysis", "Urinalysis", "Pus Cells", "Hematuria", "تحليل البول", "تحليل بول"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "Examines urine appearance, chemistry (protein, glucose, nitrites), and microscopic cells (red blood cells, white/pus cells, crystals). Used to detect urinary infections, kidney protein loss, stones, or microscopic blood in urine.",
+      "plain_ar": "فحص شامل للبول (كيميائي ومجهري) للكشف عن التهابات المسالك البولية (خلايا صديدية) أو وجود أملاح أو زلال أو دم مجهري في البول.",
+      "questions_for_doctor_en": [
+        "Does my urinalysis show signs of infection, crystals, protein, or blood?",
+        "Is a urine culture or follow-up kidney/bladder check needed?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل أظهر تحليل البول وجود صديد أو أملاح أو زلال أو كرات دم حمراء؟",
+        "هل أحتاج لمزرعة بول أو فحص مكمل للكلى والمثانة؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "H. pylori Test (تحليل جرثومة المعدة)",
+      "aliases": ["H. pylori", "Helicobacter pylori", "Stool Antigen", "جرثومة المعدة"],
+      "category": "GI Diagnostics",
+      "plain_en": "Tests (usually stool antigen or urea breath test) checking for Helicobacter pylori, a common stomach bacterium linked to gastritis and stomach ulcers. Recent acid-suppressing medications (PPIs) can cause false-negative results.",
+      "plain_ar": "تحليل (غالباً في البراز أو اختبار التنفس) للكشف عن بكتيريا جرثومة المعدة الشائعة المرتبطة بالتهاب وقرحة المعدة، وقد تؤثر أدوية الحموضة الحديثة على دقة النتيجة.",
+      "questions_for_doctor_en": [
+        "Should acid-reducing medications be paused before repeating an H. pylori test?",
+        "When should eradication be re-tested after finishing physician-prescribed therapy?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل تؤثر أدوية الحموضة على دقة تحليل جرثومة المعدة؟",
+        "متى يُنصح بإعادة التحليل للتأكد من زوال الجرثومة بعد استشارة الطبيب؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    },
+    {
+      "term": "Magnesium / Mg (المغنيسيوم)",
+      "aliases": ["Magnesium", "Serum Magnesium", "Mg", "المغنيسيوم"],
+      "category": "Kidney Function & Electrolytes",
+      "plain_en": "An essential electrolyte supporting muscle relaxation, nerve function, and heart rhythm. Monitored routinely during certain chemotherapy regimens or in patients experiencing prolonged diarrhea or diuretic use.",
+      "plain_ar": "عنصر معدني مهم لوظائف العضلات والأعصاب وانتظام ضربات القلب، وتتم متابعته أحياناً مع بعض العلاجات الكيماوية أو حالات الإسهال الممتد.",
+      "questions_for_doctor_en": [
+        "Is my magnesium level within the expected range alongside potassium and calcium?",
+        "Could any of my treatments lower magnesium levels?"
+      ],
+      "questions_for_doctor_ar": [
+        "هل مستوى المغنيسيوم طبيعي مقارنة بالبوتاسيوم والكالسيوم؟",
+        "هل تؤثر أي من الأدوية الحالية على مستوى المغنيسيوم؟"
+      ],
+      "source_reference": "MedlinePlus (NIH) Lab Tests"
+    }
+  ]
+}

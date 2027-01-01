@@ -1,0 +1,20 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_013",
+  "cancer_site": "Ovarian / Pelvic Workup",
+  "report_type": "Radiology & Labs — Pelvic Ultrasound & CA 125",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "CA 125",
+    "Benign",
+    "Malignant",
+    "Biopsy"
+  ],
+  "clinical_markers_to_preserve": [
+    "CA 125: 145 U/mL"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Damietta Synthetic Women's Health Diagnostics (Demo)\nREPORT TYPE: Transvaginal Pelvic Ultrasound & Serum CA 125\nREPORT DATE: 2026-11-19 | CASE CODE: DEMO-OV-013\n\nFINDINGS:\n- Left adnexa shows a 5.4 cm complex multilocular ovarian cyst with internal septations and small mural nodule.\n- Serum CA 125: 145 U/mL (reference < 35 U/mL).\n\nIMPRESSION:\n- Indeterminate adnexal mass; note that CA 125 can rise in both benign conditions (such as endometriosis) and malignant ovarian tumors. Gynecologic oncology consultation and pelvic MRI are advised before any biopsy or surgery.\n"
+}

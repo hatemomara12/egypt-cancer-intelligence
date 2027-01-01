@@ -1,0 +1,42 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_015",
+  "cancer_site": "Liver / HCC",
+  "report_type": "Bilingual (AR/EN) Triphasic CT & AFP Report — WITH SYNTHETIC PII",
+  "language": "bilingual_ar_en",
+  "contains_synthetic_pii": true,
+  "key_terms": [
+    "LI-RADS",
+    "AFP (Alpha-Fetoprotein)",
+    "Cirrhosis",
+    "CBC (Complete Blood Count)",
+    "Neutropenia"
+  ],
+  "clinical_markers_to_preserve": [
+    "LI-RADS 5",
+    "AFP 420 ng/mL",
+    "CBC"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nمركز الأشعة التشخيصية التجريبي — الدلتا (بيانات افتراضية للاختبار فقط)\nاسم المريض: محمود السيد إبراهيم\nPatient Name: Mahmoud El-Sayed Ibrahim | Age: 61\nNational ID: 26511201204917\nDate of Birth: 20/11/1965\nMobile: +20 11 2345 6789 | Contact Email: mahmoud.test@example.org\nReported By: Dr. Hisham El-Masry\n\nالنتائج الإشعاعية والمخبرية / RADIOLOGY & LAB FINDINGS:\n- Triphasic Abdominal CT: Cirrhotic liver with a 3.4 cm Segment VII focal lesion graded LI-RADS 5.\n- Portal Vein: Patent main portal vein.\n- Serum Tumor Marker: AFP 420 ng/mL.\n- CBC: Hemoglobin 11.8 g/dL, ANC 1.4 x 10^9/L (borderline neutropenia), Platelets 112 x 10^9/L.\n- ملاحظة: تقرير افتراضي للتجربة التقنية فقط (SYNTHETIC_DEMO_ONLY).\n",
+  "synthetic_pii_injected": {
+    "national_ids": [
+      "26511201204917"
+    ],
+    "phones": [
+      "+20 11 2345 6789"
+    ],
+    "emails": [
+      "mahmoud.test@example.org"
+    ],
+    "names": [
+      "محمود السيد إبراهيم",
+      "Mahmoud El-Sayed Ibrahim",
+      "Hisham El-Masry"
+    ],
+    "dobs": [
+      "20/11/1965"
+    ]
+  }
+}

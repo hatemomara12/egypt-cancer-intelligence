@@ -1,0 +1,20 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_009",
+  "cancer_site": "Bladder",
+  "report_type": "Radiology — Contrast CT Abdomen & Pelvis Staging",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "TNM Staging",
+    "Lymphadenopathy",
+    "Metastasis",
+    "Muscle-Invasive (MIBC)"
+  ],
+  "clinical_markers_to_preserve": [
+    "cT2N0M0"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Ismailia Synthetic Radiology Department (Demo)\nREPORT TYPE: Contrast-Enhanced CT Chest, Abdomen & Pelvis\nEXAM DATE: 2026-11-02 | CASE CODE: DEMO-BL-009\n\nFINDINGS:\n- Urinary Bladder: Focal thickening along the right lateral bladder wall consistent with post-TURBT site; no gross perivesical fat stranding.\n- Lymph Nodes: No enlarged pelvic or retroperitoneal lymphadenopathy.\n- Liver, Lungs & Bones: No radiologic evidence of distant visceral or osseous metastasis.\n\nIMPRESSION:\n- Organ-confined clinical staging appearance (radiologic cT2N0M0) for multidisciplinary uro-oncology discussion.\n"
+}

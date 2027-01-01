@@ -1,0 +1,22 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_004",
+  "cancer_site": "Liver / HCC",
+  "report_type": "Radiology — Triphasic Abdominal CT",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Triphasic CT",
+    "LI-RADS",
+    "Hepatocellular Carcinoma (HCC)",
+    "Cirrhosis",
+    "Portal Vein Thrombosis"
+  ],
+  "clinical_markers_to_preserve": [
+    "LI-RADS 5",
+    "3.6 cm"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Mansoura Synthetic Hepatobiliary Imaging Center (Demo)\nREPORT TYPE: Triphasic Contrast-Enhanced CT of the Liver\nEXAM DATE: 2026-10-08 | CASE CODE: DEMO-LV-004\n\nCLINICAL CONTEXT:\nRoutine 6-month surveillance in a patient with chronic liver disease and cirrhosis.\n\nFINDINGS:\n- Liver parenchyma: Coarse, nodular contour compatible with established liver cirrhosis and mild splenomegaly.\n- Focal hepatic lesion: Segment VI demonstrates a well-defined 3.6 cm mass showing avid non-rim arterial phase hyperenhancement with unequivocal portal venous and delayed phase washout and enhancing capsule.\n- Vasculature: Main portal vein and its right/left branches are completely patent (no portal vein thrombosis).\n- No intra-abdominal lymphadenopathy or ascites.\n\nIMPRESSION:\n- Segment VI 3.6 cm focal hepatic lesion categorized as LI-RADS 5 (definitely Hepatocellular Carcinoma / HCC on background cirrhosis).\n"
+}

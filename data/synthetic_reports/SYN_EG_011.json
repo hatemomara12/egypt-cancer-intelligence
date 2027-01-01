@@ -1,0 +1,22 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_011",
+  "cancer_site": "Lung",
+  "report_type": "Molecular Pathology — NSCLC Biomarker Panel",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "NSCLC (Non-Small Cell Lung Cancer)",
+    "Adenocarcinoma",
+    "EGFR",
+    "ALK",
+    "PD-L1"
+  ],
+  "clinical_markers_to_preserve": [
+    "EGFR Exon 19",
+    "PD-L1 TPS 25%"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Cairo Synthetic Molecular Oncology Lab (Demo)\nREPORT TYPE: Targeted Molecular Pathology Panel (NSCLC Adenocarcinoma)\nREPORT DATE: 2026-11-12 | CASE CODE: DEMO-LG-011\n\nBIOMARKER RESULTS:\n- EGFR Mutation Analysis (PCR/NGS): POSITIVE — EGFR Exon 19 deletion detected.\n- ALK Rearrangement (IHC / FISH): NEGATIVE (no ALK translocation).\n- PD-L1 Expression (22C3 IHC): PD-L1 TPS 25%.\n\nEDUCATIONAL NOTE:\nMolecular biomarker results should be reviewed directly with a medical oncologist to discuss targeted therapy options.\n"
+}

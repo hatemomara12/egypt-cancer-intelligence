@@ -1,0 +1,12 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Ismailia Synthetic Radiology Department (Demo)
+REPORT TYPE: Contrast-Enhanced CT Chest, Abdomen & Pelvis
+EXAM DATE: 2026-11-02 | CASE CODE: DEMO-BL-009
+
+FINDINGS:
+- Urinary Bladder: Focal thickening along the right lateral bladder wall consistent with post-TURBT site; no gross perivesical fat stranding.
+- Lymph Nodes: No enlarged pelvic or retroperitoneal lymphadenopathy.
+- Liver, Lungs & Bones: No radiologic evidence of distant visceral or osseous metastasis.
+
+IMPRESSION:
+- Organ-confined clinical staging appearance (radiologic cT2N0M0) for multidisciplinary uro-oncology discussion.

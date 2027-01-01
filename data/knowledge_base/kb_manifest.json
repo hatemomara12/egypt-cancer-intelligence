@@ -1,0 +1,33 @@
+{
+  "generated_at_utc": "2027-01-01 02:50:28 UTC",
+  "kb_parquet_path": "data/knowledge_base/kb_chunks.parquet",
+  "compression": "ZSTD",
+  "file_size_kb": 60.76,
+  "total_chunks": 125,
+  "curated_educational_chunks": 29,
+  "auto_indexed_glossary_chunks": 96,
+  "source_org_breakdown": {
+    "NCI (National Cancer Institute)": 51,
+    "MedlinePlus (NIH)": 50,
+    "WHO / NCI": 6,
+    "WHO": 5,
+    "ACR / NCI": 3,
+    "ACR / WHO": 3,
+    "ACR / MedlinePlus (NIH)": 2,
+    "Egypt MoHP / 100 Million Health": 2,
+    "Egypt Cancer Intelligence (Release 1 Verified Directory)": 1,
+    "MedlinePlus (NIH) / ACR": 1,
+    "NCI / AJCC-UICC": 1
+  },
+  "topic_category_breakdown": {
+    "Clinical Terminology Glossary": 96,
+    "Report Literacy & Biomarkers": 9,
+    "Egypt Priority Cancers": 6,
+    "Egypt Public Health Pathways": 4,
+    "General Medical Labs": 4,
+    "Red-Flag Emergency Symptoms": 4,
+    "Radiology & Imaging": 1,
+    "Safety & Scope": 1
+  },
+  "safety_policy": "Strictly non-prescriptive patient education & red-flag awareness. Zero drug dosages, regimens, or diagnostic rules."
+}

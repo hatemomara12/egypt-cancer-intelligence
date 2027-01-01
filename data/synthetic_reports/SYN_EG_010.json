@@ -1,0 +1,21 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_010",
+  "cancer_site": "Lung",
+  "report_type": "Radiology & Procedure — CT Chest & Bronchoscopy",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "NSCLC (Non-Small Cell Lung Cancer)",
+    "Bronchoscopy",
+    "TNM Staging",
+    "Lymphadenopathy"
+  ],
+  "clinical_markers_to_preserve": [
+    "T2N1M0",
+    "NSCLC"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Assiut Synthetic Thoracic Diagnostics Unit (Demo)\nREPORT TYPE: Contrast CT Chest & Diagnostic Bronchoscopy Summary\nEXAM DATE: 2026-11-05 | CASE CODE: DEMO-LG-010\n\nCT CHEST FINDINGS:\n- Right upper lobe spiculated pulmonary mass measuring 3.8 cm without chest wall invasion.\n- Enlarged ipsilateral right hilar lymph node (1.5 cm short axis); contralateral mediastinum unremarkable.\n- Preliminary clinical TNM imaging descriptor: T2N1M0.\n\nBRONCHOSCOPY & BIOPSY NOTE:\nFiberoptic bronchoscopy with endobronchial ultrasound (EBUS) obtained adequate core tissue showing Non-Small Cell Lung Cancer (NSCLC) — pulmonary adenocarcinoma. Tissue forwarded for molecular biomarker panel.\n"
+}

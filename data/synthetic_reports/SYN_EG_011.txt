@@ -1,0 +1,12 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Cairo Synthetic Molecular Oncology Lab (Demo)
+REPORT TYPE: Targeted Molecular Pathology Panel (NSCLC Adenocarcinoma)
+REPORT DATE: 2026-11-12 | CASE CODE: DEMO-LG-011
+
+BIOMARKER RESULTS:
+- EGFR Mutation Analysis (PCR/NGS): POSITIVE — EGFR Exon 19 deletion detected.
+- ALK Rearrangement (IHC / FISH): NEGATIVE (no ALK translocation).
+- PD-L1 Expression (22C3 IHC): PD-L1 TPS 25%.
+
+EDUCATIONAL NOTE:
+Molecular biomarker results should be reviewed directly with a medical oncologist to discuss targeted therapy options.

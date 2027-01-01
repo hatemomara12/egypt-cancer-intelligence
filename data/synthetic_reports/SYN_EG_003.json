@@ -1,0 +1,23 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_003",
+  "cancer_site": "Breast",
+  "report_type": "Surgical Pathology & Tumor Marker Summary",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "TNM Staging",
+    "Surgical Margins",
+    "Lymphovascular Invasion (LVI)",
+    "CA 15-3",
+    "In Situ"
+  ],
+  "clinical_markers_to_preserve": [
+    "pT2N1M0",
+    "CA 15-3",
+    "Grade II"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Delta Synthetic Oncology Surgery Pathology Unit (Demo)\nREPORT TYPE: Modified Radical / Conservative Breast Excision Pathology + Lab Note\nREPORT DATE: 2026-11-04 | CASE CODE: DEMO-BR-003\n\nPATHOLOGIC SUMMARY:\n- Histologic Type: Invasive Ductal Carcinoma (IDC), Grade II, with minor DCIS (in situ) component.\n- Primary Tumor Size: 2.8 cm greatest dimension.\n- Surgical Margins: All six radial surgical margins are negative (clear margins; closest posterior margin 4 mm).\n- Lymphovascular Invasion (LVI): Present focally.\n- Axillary Lymph Nodes: 2 out of 14 lymph nodes positive for metastatic carcinoma.\n- Pathologic TNM Descriptor: pT2N1M0 (pending systemic imaging correlation).\n\nSERUM MARKER BASELINE:\n- CA 15-3: 39 U/mL (reference < 30 U/mL).\n"
+}

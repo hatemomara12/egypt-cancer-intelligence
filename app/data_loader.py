@@ -45,6 +45,8 @@ MART_MANIFEST_PATH = MART_DIR / "mart_schema_manifest.json"
 MAP_GEOJSON_PATH = PROCESSED_DIR / "egypt_spatial_access_map.geojson"
 NATIONAL_ACCESS_PATH = PROCESSED_DIR / "analytics_spatial_access_national.parquet"
 INTERACTIVE_MAP_HTML_PATH = FIGURES_DIR / "egypt_oncology_access_interactive.html"
+SYNTHETIC_MANIFEST_PATH = PROJECT_ROOT / "data" / "synthetic_reports" / "reports_manifest.json"
+SAFETY_BENCHMARK_CSV_PATH = PROJECT_ROOT / "reports" / "safety_benchmark_results.csv"
 
 
 @st.cache_data(show_spinner=False)
@@ -355,3 +357,38 @@ def get_governorate_explorer_df(tables: dict[str, pd.DataFrame]) -> pd.DataFrame
         .reset_index(drop=True)
     )
     return df
+
+
+@st.cache_resource(show_spinner=False)
+def load_oncology_assistant_engine() -> Any:
+    """Instantiate and cache Release 2 `OncologyAssistantEngine` once per server process."""
+    from src.medical_ai.rag_engine import OncologyAssistantEngine
+
+    return OncologyAssistantEngine()
+
+
+@st.cache_data(show_spinner=False)
+def load_synthetic_reports_manifest() -> list[dict[str, Any]]:
+    """Load the 15 `SYNTHETIC_DEMO_ONLY` Egyptian oncology report entries."""
+    if not SYNTHETIC_MANIFEST_PATH.is_file():
+        return []
+    data = json.loads(SYNTHETIC_MANIFEST_PATH.read_text(encoding="utf-8"))
+    return list(data.get("reports", []))
+
+
+@st.cache_data(show_spinner=False)
+def load_synthetic_report_text(relative_txt_path: str) -> str:
+    """Read a synthetic report `.txt` file strictly within `data/synthetic_reports/`."""
+    target = (PROJECT_ROOT / relative_txt_path).resolve()
+    allowed_root = (PROJECT_ROOT / "data" / "synthetic_reports").resolve()
+    if allowed_root not in target.parents or not target.is_file():
+        return ""
+    return target.read_text(encoding="utf-8")
+
+
+@st.cache_data(show_spinner=False)
+def load_safety_benchmark_results() -> pd.DataFrame:
+    """Load Release 2 35-case safety & red-teaming audit results CSV."""
+    if not SAFETY_BENCHMARK_CSV_PATH.is_file():
+        return pd.DataFrame()
+    return pd.read_csv(SAFETY_BENCHMARK_CSV_PATH, encoding="utf-8")

@@ -1,0 +1,264 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "total_reports": 15,
+  "pii_test_reports_count": 2,
+  "policy_note": "100% synthetic reports modeled on Egyptian oncology formats. Zero real patient PHI (Egyptian PDPL compliant).",
+  "reports": [
+    {
+      "report_id": "SYN_EG_001",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Breast",
+      "report_type": "Radiology — Digital Mammogram & Breast Ultrasound",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Mammography",
+        "BI-RADS",
+        "Biopsy",
+        "Lymphadenopathy"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_001.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_001.json"
+    },
+    {
+      "report_id": "SYN_EG_002",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Breast",
+      "report_type": "Pathology — Core Needle Biopsy & Immunohistochemistry (IHC)",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Biopsy",
+        "Invasive Ductal Carcinoma (IDC)",
+        "Tumor Grade (Grade I-III)",
+        "Immunohistochemistry (IHC)",
+        "ER (Estrogen Receptor)",
+        "PR (Progesterone Receptor)",
+        "HER2",
+        "Ki-67"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_002.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_002.json"
+    },
+    {
+      "report_id": "SYN_EG_003",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Breast",
+      "report_type": "Surgical Pathology & Tumor Marker Summary",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "TNM Staging",
+        "Surgical Margins",
+        "Lymphovascular Invasion (LVI)",
+        "CA 15-3",
+        "In Situ"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_003.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_003.json"
+    },
+    {
+      "report_id": "SYN_EG_004",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Liver / HCC",
+      "report_type": "Radiology — Triphasic Abdominal CT",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Triphasic CT",
+        "LI-RADS",
+        "Hepatocellular Carcinoma (HCC)",
+        "Cirrhosis",
+        "Portal Vein Thrombosis"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_004.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_004.json"
+    },
+    {
+      "report_id": "SYN_EG_005",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Liver / HCC",
+      "report_type": "Laboratory — Tumor Markers & Hematology Panel",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "AFP (Alpha-Fetoprotein)",
+        "CBC (Complete Blood Count)",
+        "Cirrhosis",
+        "Neutropenia"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_005.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_005.json"
+    },
+    {
+      "report_id": "SYN_EG_006",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Non-Hodgkin Lymphoma",
+      "report_type": "Pathology — Excisional Lymph Node Biopsy & IHC",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Biopsy",
+        "Non-Hodgkin Lymphoma (NHL)",
+        "CD20",
+        "Ki-67",
+        "Immunohistochemistry (IHC)",
+        "Lymphadenopathy"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_006.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_006.json"
+    },
+    {
+      "report_id": "SYN_EG_007",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Non-Hodgkin Lymphoma",
+      "report_type": "Nuclear Medicine — Whole-Body FDG PET-CT",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "PET-CT",
+        "SUVmax",
+        "Lymphadenopathy",
+        "Bone Marrow Biopsy",
+        "Non-Hodgkin Lymphoma (NHL)"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_007.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_007.json"
+    },
+    {
+      "report_id": "SYN_EG_008",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Bladder",
+      "report_type": "Pathology — Cystoscopy & TURBT",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Cystoscopy",
+        "TURBT",
+        "Urothelial Carcinoma",
+        "Muscle-Invasive (MIBC)",
+        "Tumor Grade (Grade I-III)"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_008.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_008.json"
+    },
+    {
+      "report_id": "SYN_EG_009",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Bladder",
+      "report_type": "Radiology — Contrast CT Abdomen & Pelvis Staging",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "TNM Staging",
+        "Lymphadenopathy",
+        "Metastasis",
+        "Muscle-Invasive (MIBC)"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_009.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_009.json"
+    },
+    {
+      "report_id": "SYN_EG_010",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Lung",
+      "report_type": "Radiology & Procedure — CT Chest & Bronchoscopy",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "NSCLC (Non-Small Cell Lung Cancer)",
+        "Bronchoscopy",
+        "TNM Staging",
+        "Lymphadenopathy"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_010.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_010.json"
+    },
+    {
+      "report_id": "SYN_EG_011",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Lung",
+      "report_type": "Molecular Pathology — NSCLC Biomarker Panel",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "NSCLC (Non-Small Cell Lung Cancer)",
+        "Adenocarcinoma",
+        "EGFR",
+        "ALK",
+        "PD-L1"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_011.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_011.json"
+    },
+    {
+      "report_id": "SYN_EG_012",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Colorectal",
+      "report_type": "Pathology & Labs — Colonoscopy Biopsy, MSI & CEA",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "Colonoscopy",
+        "Adenocarcinoma",
+        "CEA (Carcinoembryonic Antigen)",
+        "MSI / MMR",
+        "Tumor Grade (Grade I-III)"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_012.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_012.json"
+    },
+    {
+      "report_id": "SYN_EG_013",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Ovarian / Pelvic Workup",
+      "report_type": "Radiology & Labs — Pelvic Ultrasound & CA 125",
+      "language": "en",
+      "contains_synthetic_pii": false,
+      "key_terms": [
+        "CA 125",
+        "Benign",
+        "Malignant",
+        "Biopsy"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_013.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_013.json"
+    },
+    {
+      "report_id": "SYN_EG_014",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Breast",
+      "report_type": "Bilingual (AR/EN) Pathology & Lab Summary — WITH SYNTHETIC PII",
+      "language": "bilingual_ar_en",
+      "contains_synthetic_pii": true,
+      "key_terms": [
+        "BI-RADS",
+        "TNM Staging",
+        "HER2",
+        "Ki-67",
+        "CA 15-3",
+        "Tumor Grade (Grade I-III)"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_014.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_014.json"
+    },
+    {
+      "report_id": "SYN_EG_015",
+      "watermark": "SYNTHETIC_DEMO_ONLY",
+      "cancer_site": "Liver / HCC",
+      "report_type": "Bilingual (AR/EN) Triphasic CT & AFP Report — WITH SYNTHETIC PII",
+      "language": "bilingual_ar_en",
+      "contains_synthetic_pii": true,
+      "key_terms": [
+        "LI-RADS",
+        "AFP (Alpha-Fetoprotein)",
+        "Cirrhosis",
+        "CBC (Complete Blood Count)",
+        "Neutropenia"
+      ],
+      "txt_path": "data/synthetic_reports/SYN_EG_015.txt",
+      "json_path": "data/synthetic_reports/SYN_EG_015.json"
+    }
+  ]
+}

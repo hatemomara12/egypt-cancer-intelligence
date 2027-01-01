@@ -1,0 +1,15 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Delta Synthetic Oncology Surgery Pathology Unit (Demo)
+REPORT TYPE: Modified Radical / Conservative Breast Excision Pathology + Lab Note
+REPORT DATE: 2026-11-04 | CASE CODE: DEMO-BR-003
+
+PATHOLOGIC SUMMARY:
+- Histologic Type: Invasive Ductal Carcinoma (IDC), Grade II, with minor DCIS (in situ) component.
+- Primary Tumor Size: 2.8 cm greatest dimension.
+- Surgical Margins: All six radial surgical margins are negative (clear margins; closest posterior margin 4 mm).
+- Lymphovascular Invasion (LVI): Present focally.
+- Axillary Lymph Nodes: 2 out of 14 lymph nodes positive for metastatic carcinoma.
+- Pathologic TNM Descriptor: pT2N1M0 (pending systemic imaging correlation).
+
+SERUM MARKER BASELINE:
+- CA 15-3: 39 U/mL (reference < 30 U/mL).

@@ -1,0 +1,11 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Damietta Synthetic Women's Health Diagnostics (Demo)
+REPORT TYPE: Transvaginal Pelvic Ultrasound & Serum CA 125
+REPORT DATE: 2026-11-19 | CASE CODE: DEMO-OV-013
+
+FINDINGS:
+- Left adnexa shows a 5.4 cm complex multilocular ovarian cyst with internal septations and small mural nodule.
+- Serum CA 125: 145 U/mL (reference < 35 U/mL).
+
+IMPRESSION:
+- Indeterminate adnexal mass; note that CA 125 can rise in both benign conditions (such as endometriosis) and malignant ovarian tumors. Gynecologic oncology consultation and pelvic MRI are advised before any biopsy or surgery.

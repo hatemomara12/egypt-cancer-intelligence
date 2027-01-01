@@ -1,0 +1,12 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Giza Synthetic Nuclear Medicine Center (Demo)
+REPORT TYPE: Baseline Whole-Body 18F-FDG PET-CT
+EXAM DATE: 2026-10-22 | CASE CODE: DEMO-NHL-007
+
+FINDINGS:
+- Neck & Chest: Multiple FDG-avid left cervical and mediastinal lymph nodes (lymphadenopathy), largest mediastinal conglomerate 4.3 cm with SUVmax 14.2.
+- Abdomen & Pelvis: Mildly enlarged para-aortic lymph nodes showing SUVmax 9.8. Spleen normal in size and uptake.
+- Skeleton: No focal hypermetabolic bone marrow lesions detected (correlate regarding need for bone marrow biopsy).
+
+IMPRESSION:
+- Hypermetabolic nodal disease above and below the diaphragm compatible with Non-Hodgkin Lymphoma baseline staging.

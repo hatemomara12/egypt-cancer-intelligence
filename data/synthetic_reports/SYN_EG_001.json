@@ -1,0 +1,21 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_001",
+  "cancer_site": "Breast",
+  "report_type": "Radiology — Digital Mammogram & Breast Ultrasound",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Mammography",
+    "BI-RADS",
+    "Biopsy",
+    "Lymphadenopathy"
+  ],
+  "clinical_markers_to_preserve": [
+    "BI-RADS 4B",
+    "2.1 x 1.8 cm"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Cairo Synthetic Diagnostic Imaging Unit (Demo)\nREPORT TYPE: Bilateral Digital Mammography & Complementary Breast Ultrasound\nEXAM DATE: 2026-10-12 | CASE CODE: DEMO-BR-001\n\nCLINICAL INDICATION:\nPalpable painless lump in the upper outer quadrant of the right breast noticed 4 weeks ago.\n\nFINDINGS:\n- Breast composition: ACR category C (heterogeneously dense breast parenchyma).\n- Right breast (10 o'clock position): Irregular, spiculated, hypoechoic solid mass measuring 2.1 x 1.8 cm with fine pleomorphic microcalcifications on mammography.\n- Right axilla: One mildly enlarged axillary lymph node (short axis 1.2 cm) with focal cortical thickening (suspicious lymphadenopathy).\n- Left breast and left axilla: Unremarkable; no suspicious masses or calcifications.\n\nIMPRESSION:\n- Suspicious right breast mass classified as BI-RADS 4B (moderate suspicion for malignancy).\n- Recommendation: Ultrasound-guided core needle biopsy of the right breast mass and fine-needle assessment of the right axillary node for definitive histopathology.\n"
+}

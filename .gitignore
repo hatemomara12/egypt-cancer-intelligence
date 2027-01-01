@@ -12,6 +12,7 @@ venv/
 env/
 .env
 .env.*
+.streamlit/secrets.toml
 
 # Large raw rasters, geospatial bundles, and archives
 data/raw/**/*.tif

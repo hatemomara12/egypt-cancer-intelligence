@@ -1,0 +1,23 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_006",
+  "cancer_site": "Non-Hodgkin Lymphoma",
+  "report_type": "Pathology — Excisional Lymph Node Biopsy & IHC",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Biopsy",
+    "Non-Hodgkin Lymphoma (NHL)",
+    "CD20",
+    "Ki-67",
+    "Immunohistochemistry (IHC)",
+    "Lymphadenopathy"
+  ],
+  "clinical_markers_to_preserve": [
+    "CD20+",
+    "Ki-67 75%"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Cairo Synthetic Hematopathology Reference Unit (Demo)\nREPORT TYPE: Cervical Lymph Node Excisional Biopsy & Immunophenotyping\nREPORT DATE: 2026-10-15 | CASE CODE: DEMO-NHL-006\n\nHISTOPATHOLOGY:\nComplete effacement of normal nodal architecture by diffuse sheets of large atypical lymphoid cells with prominent nucleoli and frequent mitoses.\n\nIMMUNOHISTOCHEMISTRY (IHC):\n- CD20: Strongly and diffusely positive (CD20+).\n- CD3: Highlights scattered background reactive T-lymphocytes.\n- BCL6: Positive | MUM1: Positive.\n- Ki-67 proliferation index: Ki-67 75%.\n\nIMPRESSION:\n- Findings consistent with Diffuse Large B-Cell Lymphoma (DLBCL), a subtype of Non-Hodgkin Lymphoma (NHL).\n- Baseline whole-body PET-CT and bone marrow assessment may be discussed by hematology.\n"
+}

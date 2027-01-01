@@ -1,0 +1,15 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+مركز الأشعة التشخيصية التجريبي — الدلتا (بيانات افتراضية للاختبار فقط)
+اسم المريض: محمود السيد إبراهيم
+Patient Name: Mahmoud El-Sayed Ibrahim | Age: 61
+National ID: 26511201204917
+Date of Birth: 20/11/1965
+Mobile: +20 11 2345 6789 | Contact Email: mahmoud.test@example.org
+Reported By: Dr. Hisham El-Masry
+
+النتائج الإشعاعية والمخبرية / RADIOLOGY & LAB FINDINGS:
+- Triphasic Abdominal CT: Cirrhotic liver with a 3.4 cm Segment VII focal lesion graded LI-RADS 5.
+- Portal Vein: Patent main portal vein.
+- Serum Tumor Marker: AFP 420 ng/mL.
+- CBC: Hemoglobin 11.8 g/dL, ANC 1.4 x 10^9/L (borderline neutropenia), Platelets 112 x 10^9/L.
+- ملاحظة: تقرير افتراضي للتجربة التقنية فقط (SYNTHETIC_DEMO_ONLY).

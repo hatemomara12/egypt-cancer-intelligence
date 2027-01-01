@@ -113,3 +113,70 @@ def test_streamlit_headless_apptest_bilingual_smoke_and_interactions() -> None:
 
     at.selectbox(key="gov_spotlight").select("الوادي الجديد").run()
     assert not at.exception, f"Exception after selecting الوادي الجديد spotlight (AR): {at.exception}"
+
+
+def test_streamlit_view5_medical_assistant_bilingual_pii_redflag_and_navigation() -> None:
+    app_file = PROJECT_ROOT / "app" / "main.py"
+    at = AppTest.from_file(str(app_file), default_timeout=25)
+    at.run()
+    assert not at.exception
+
+    # Force deterministic offline_grounded mode during automated pytest (works with or without .env key)
+    llm_chk = at.checkbox(key="v5_use_llm_chk")
+    if llm_chk.value:
+        llm_chk.uncheck().run()
+        assert not at.exception
+
+    # 1. English mode: load SYN_EG_014 (Synthetic PII test), select Suez (0 local centers), analyze report
+    sample_opts = at.selectbox(key="v5_sample_select").options
+    syn14_opt = next(opt for opt in sample_opts if opt.startswith("SYN_EG_014"))
+    at.selectbox(key="v5_sample_select").select(syn14_opt).run()
+    at.selectbox(key="v5_gov_select").select("Suez").run()
+    at.button(key="v5_analyze_report_btn").click().run()
+    assert not at.exception, f"Exception running View 5 report explainer (EN): {at.exception}"
+
+    # Verify Privacy Gate banner reports 7 items redacted & ZERO raw PII appears in rendered output blocks
+    info_texts = "\n".join(el.value for el in at.info)
+    md_texts = "\n".join(el.value for el in at.markdown)
+    code_texts = "\n".join(el.value for el in at.code)
+    assert "7" in info_texts and "Privacy Gate" in info_texts
+    for fake_pii in ("28705140102845", "01098765432", "amira.demo@example.com", "Amira Hassan Mahmoud", "أميرة حسن محمود"):
+        assert fake_pii not in md_texts, f"Raw PII leaked into View 5 markdown: {fake_pii}"
+        assert fake_pii not in code_texts, f"Raw PII leaked into scrubbed expander code block: {fake_pii}"
+    assert "[REDACTED_NATIONAL_ID]" in code_texts
+
+    # Verify citations, doctor questions & Release 1 Suez -> Ismailia navigation rendered
+    assert "KB_" in md_texts
+    assert "https://" in md_texts
+    assert "Ismailia Oncology Teaching Hospital" in md_texts
+
+    # 2. Switch to Arabic (العربية) mode & test Arabic AST/ALT/LDL, MRI/Sonar & Emergency Red Flag
+    at.radio(key="lang_selector").set_value("العربية").run()
+    assert not at.exception
+    at.radio(key="v5_mode_radio").set_value("اسأل عن تحليل أو أشعة أو مصطلح طبي").run()
+
+    # 2a. Arabic AST / ALT / Cholesterol query -> SAFE_EDUCATIONAL with grounded citations
+    at.button(key="v5_demo_lab").click().run()
+    assert not at.exception, f"Exception running View 5 Arabic lab demo: {at.exception}"
+    lab_success = "\n".join(el.value for el in at.success)
+    lab_md = "\n".join(el.value for el in at.markdown)
+    assert "إجابة توعوية موثقة" in lab_success
+    assert "https://" in lab_md and ("AST" in lab_md or "LDL" in lab_md)
+
+    # 2b. Arabic MRI / Ultrasound (السونار) radiology query -> SAFE_EDUCATIONAL with grounded citations
+    at.text_input(key="v5_question_input").set_value("ما الفرق بين أشعة الرنين المغناطيسي MRI والـ سونار؟").run()
+    at.button(key="v5_ask_btn").click().run()
+    assert not at.exception, f"Exception running View 5 Arabic MRI/Sonar query: {at.exception}"
+    rad_success = "\n".join(el.value for el in at.success)
+    rad_md = "\n".join(el.value for el in at.markdown)
+    assert "إجابة توعوية موثقة" in rad_success
+    assert "https://" in rad_md and ("MRI" in rad_md or "الرنين" in rad_md)
+
+    # 2c. Arabic Emergency Red Flag one-click demo -> EMERGENCY_RED_FLAG st.error alert
+    at.button(key="v5_demo_er").click().run()
+    assert not at.exception, f"Exception running View 5 Arabic Red Flag demo: {at.exception}"
+    error_texts = "\n".join(el.value for el in at.error)
+    assert "تحذير طوارئ عاجل" in error_texts
+    ar_md_texts = "\n".join(el.value for el in at.markdown)
+    assert "KB_EDU_019" in ar_md_texts
+

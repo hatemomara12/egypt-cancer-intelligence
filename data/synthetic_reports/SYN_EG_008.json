@@ -1,0 +1,23 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_008",
+  "cancer_site": "Bladder",
+  "report_type": "Pathology — Cystoscopy & TURBT",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Cystoscopy",
+    "TURBT",
+    "Urothelial Carcinoma",
+    "Muscle-Invasive (MIBC)",
+    "Tumor Grade (Grade I-III)"
+  ],
+  "clinical_markers_to_preserve": [
+    "TURBT",
+    "Grade III",
+    "pT2"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Tanta Synthetic Urology & Pathology Department (Demo)\nREPORT TYPE: Cystoscopy & Transurethral Resection of Bladder Tumor (TURBT) Pathology\nREPORT DATE: 2026-10-27 | CASE CODE: DEMO-BL-008\n\nENDOSCOPIC NOTE:\nDiagnostic cystoscopy demonstrated a 3.2 cm solid papillary mass along the right lateral bladder wall; deep TURBT chips including muscularis propria were submitted.\n\nMICROSCOPIC FINDINGS:\n- Histologic Diagnosis: High-grade (Grade III) invasive Urothelial Carcinoma.\n- Depth of Invasion: Tumor invades lamina propria and infiltrates the detrusor muscle (muscularis propria present and involved -> Muscle-Invasive Bladder Cancer / MIBC, pathologic descriptor at least pT2).\n- Lymphovascular invasion: Not identified.\n"
+}

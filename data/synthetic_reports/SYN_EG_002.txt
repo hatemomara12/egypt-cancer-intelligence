@@ -1,0 +1,17 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Alexandria Synthetic Pathology Lab (Demo)
+REPORT TYPE: Histopathology & Immunohistochemistry (IHC) Panel
+SPECIMEN: Right Breast Ultrasound-Guided Core Needle Biopsy (4 cores)
+REPORT DATE: 2026-10-19 | CASE CODE: DEMO-BR-002
+
+MICROSCOPIC DESCRIPTION:
+Sections reveal infiltrating nests and cords of malignant epithelial cells consistent with Invasive Ductal Carcinoma (IDC), No Special Type (NST), Nottingham Histologic Grade II (tubule formation 3, nuclear pleomorphism 2, mitotic count 2). Associated focal DCIS (in situ component) noted.
+
+IMMUNOHISTOCHEMISTRY (IHC) RESULTS:
+- Estrogen Receptor (ER): Positive (ER+ in 85% of tumor nuclei, strong intensity).
+- Progesterone Receptor (PR): Positive (PR+ in 60% of tumor nuclei, moderate intensity).
+- HER2/neu: Score HER2 3+ (complete intense circumferential membranous staining in >10% of tumor cells).
+- Ki-67 proliferation index: Ki-67 35%.
+
+COMMENT:
+Correlation with multidisciplinary breast tumor board and staging workup is advised.

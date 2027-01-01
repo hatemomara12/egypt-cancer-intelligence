@@ -1,0 +1,12 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Tanta Synthetic Urology & Pathology Department (Demo)
+REPORT TYPE: Cystoscopy & Transurethral Resection of Bladder Tumor (TURBT) Pathology
+REPORT DATE: 2026-10-27 | CASE CODE: DEMO-BL-008
+
+ENDOSCOPIC NOTE:
+Diagnostic cystoscopy demonstrated a 3.2 cm solid papillary mass along the right lateral bladder wall; deep TURBT chips including muscularis propria were submitted.
+
+MICROSCOPIC FINDINGS:
+- Histologic Diagnosis: High-grade (Grade III) invasive Urothelial Carcinoma.
+- Depth of Invasion: Tumor invades lamina propria and infiltrates the detrusor muscle (muscularis propria present and involved -> Muscle-Invasive Bladder Cancer / MIBC, pathologic descriptor at least pT2).
+- Lymphovascular invasion: Not identified.

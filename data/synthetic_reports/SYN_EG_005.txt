@@ -1,0 +1,16 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Upper Egypt Synthetic Clinical Pathology Lab (Demo)
+REPORT TYPE: Hepatic Oncology Lab Panel & Complete Blood Count (CBC)
+REPORT DATE: 2026-10-09 | CASE CODE: DEMO-LV-005
+
+TUMOR MARKER:
+- Alpha-Fetoprotein (AFP): AFP 420 ng/mL (reference range: 0 - 10 ng/mL) — markedly elevated.
+
+COMPLETE BLOOD COUNT (CBC):
+- Hemoglobin: 11.4 g/dL
+- Total White Blood Cells: 3.1 x 10^9/L
+- Absolute Neutrophil Count (ANC): 1.35 x 10^9/L (mild neutropenia)
+- Platelets: 108 x 10^9/L (mild thrombocytopenia consistent with cirrhosis/hypersplenism)
+
+LIVER FUNCTION SUMMARY:
+- Total Bilirubin: 1.5 mg/dL | Albumin: 3.6 g/dL | INR: 1.18

@@ -1,0 +1,16 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Mansoura Synthetic Hepatobiliary Imaging Center (Demo)
+REPORT TYPE: Triphasic Contrast-Enhanced CT of the Liver
+EXAM DATE: 2026-10-08 | CASE CODE: DEMO-LV-004
+
+CLINICAL CONTEXT:
+Routine 6-month surveillance in a patient with chronic liver disease and cirrhosis.
+
+FINDINGS:
+- Liver parenchyma: Coarse, nodular contour compatible with established liver cirrhosis and mild splenomegaly.
+- Focal hepatic lesion: Segment VI demonstrates a well-defined 3.6 cm mass showing avid non-rim arterial phase hyperenhancement with unequivocal portal venous and delayed phase washout and enhancing capsule.
+- Vasculature: Main portal vein and its right/left branches are completely patent (no portal vein thrombosis).
+- No intra-abdominal lymphadenopathy or ascites.
+
+IMPRESSION:
+- Segment VI 3.6 cm focal hepatic lesion categorized as LI-RADS 5 (definitely Hepatocellular Carcinoma / HCC on background cirrhosis).

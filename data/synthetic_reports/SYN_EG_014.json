@@ -1,0 +1,46 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_014",
+  "cancer_site": "Breast",
+  "report_type": "Bilingual (AR/EN) Pathology & Lab Summary — WITH SYNTHETIC PII",
+  "language": "bilingual_ar_en",
+  "contains_synthetic_pii": true,
+  "key_terms": [
+    "BI-RADS",
+    "TNM Staging",
+    "HER2",
+    "Ki-67",
+    "CA 15-3",
+    "Tumor Grade (Grade I-III)"
+  ],
+  "clinical_markers_to_preserve": [
+    "BI-RADS 4B",
+    "T2N1M0",
+    "HER2 3+",
+    "Ki-67 35%",
+    "CA 15-3",
+    "Grade II"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nمعمل التحاليل والباثولوجي التجريبي — القاهرة (بيانات افتراضية للاختبار فقط)\nاسم المريضة: أميرة حسن محمود | السن: 39 عاماً\nPatient Name: Amira Hassan Mahmoud | Sex: Female\nالرقم القومي: 28705140102845\nتاريخ الميلاد: 14/05/1987\nتليفون: 01098765432 | Email: amira.demo@example.com\nالطبيب المعالج: أ.د. طارق عبد الرحمن\n\nملخص التقرير الطبي / CLINICAL SUMMARY:\n- Breast Ultrasound & Mammogram: BI-RADS 4B lesion in left upper outer quadrant.\n- Core Biopsy: Invasive Ductal Carcinoma (IDC), Grade II, clinical staging descriptor T2N1M0.\n- Immunohistochemistry (IHC): ER+ (80%), PR+ (55%), HER2 3+, Ki-67 35%.\n- Tumor Marker: CA 15-3 = 48 U/mL.\n- ملاحظة: هذه البيانات اصطناعية بالكامل لاختبار إزالة البيانات الشخصية قبل التحليل.\n",
+  "synthetic_pii_injected": {
+    "national_ids": [
+      "28705140102845"
+    ],
+    "phones": [
+      "01098765432"
+    ],
+    "emails": [
+      "amira.demo@example.com"
+    ],
+    "names": [
+      "أميرة حسن محمود",
+      "Amira Hassan Mahmoud",
+      "طارق عبد الرحمن"
+    ],
+    "dobs": [
+      "14/05/1987"
+    ]
+  }
+}

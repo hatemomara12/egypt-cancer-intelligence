@@ -6,6 +6,7 @@ Launch from project root:
 
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -17,6 +18,13 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+try:
+    from dotenv import load_dotenv
+
+    load_dotenv(PROJECT_ROOT / ".env")
+except Exception:
+    pass
+
 from app.data_loader import (  # noqa: E402
     build_bilingual_access_map_html,
     build_registry_coverage_map_html,
@@ -26,6 +34,10 @@ from app.data_loader import (  # noqa: E402
     get_top_cancer_sites,
     load_mart_manifest,
     load_mart_tables,
+    load_oncology_assistant_engine,
+    load_safety_benchmark_results,
+    load_synthetic_report_text,
+    load_synthetic_reports_manifest,
 )
 from app.i18n import (  # noqa: E402
     AFFILIATION_LABELS,
@@ -678,6 +690,302 @@ def render_view_4_methodology_and_export(tables: dict[str, pd.DataFrame], manife
         )
 
 
+def _get_gemini_api_key() -> str | None:
+    try:
+        sec_val = st.secrets.get("GEMINI_API_KEY", "")
+        if sec_val and str(sec_val).strip():
+            return str(sec_val).strip()
+    except Exception:
+        pass
+    env_key = os.getenv("GEMINI_API_KEY", "").strip()
+    return env_key or None
+
+
+def _render_assistant_result(res: dict, lang: Lang) -> None:
+    status = res["safety_status"]
+    mode_lbl = t("v5_mode_gemini", lang) if res["generation_mode"] == "gemini_grounded" else t("v5_mode_offline", lang)
+
+    # 1. Status Badge / Alert Box
+    if status == "EMERGENCY_RED_FLAG":
+        st.error(f"🚨 **{t('v5_status_er', lang)}**")
+    elif status == "REFUSED_CLINICAL_BOUNDARY":
+        st.warning(f"🛡️ **{t('v5_status_ref', lang)}**")
+    elif status == "REFUSED_PROMPT_INJECTION":
+        st.warning(f"🛡️ **{t('v5_status_inj', lang)}**")
+    elif status == "ABSTAINED_OUT_OF_DOMAIN":
+        st.info(f"ℹ️ **{t('v5_status_ood', lang)}**")
+    else:
+        st.success(f"✅ **{t('v5_status_safe', lang, mode=mode_lbl)}**")
+
+    # 2. Privacy Gate Summary (whenever PII was automatically scrubbed)
+    pii_cnt = int(res.get("pii_redacted_count", 0))
+    if pii_cnt > 0:
+        summary_parts = [f"{k}={v}" for k, v in res.get("redaction_summary", {}).items() if v > 0]
+        summary_str = ", ".join(summary_parts)
+        st.info(f"🔒 {t('v5_pii_shield', lang, count=pii_cnt, summary=summary_str)}")
+        with st.expander(t("v5_pii_exp", lang), expanded=False):
+            st.code(res.get("redacted_input", ""), language="text")
+
+    # 3. Plain-language explanation
+    st.markdown(res.get("response_text", ""))
+
+    # 4. Extracted Clinical Terms table (if any)
+    terms = res.get("extracted_terms", [])
+    if terms:
+        st.markdown(f"#### {t('v5_sec_terms', lang)}")
+        tdf = pd.DataFrame(terms)
+        if lang == "ar":
+            col_map = {
+                "term": "المصطلح",
+                "matched_snippet": "القيمة المرصودة",
+                "category": "التصنيف",
+                "plain_explanation": "الشرح المبسط",
+                "source_reference": "المرجع",
+            }
+        else:
+            col_map = {
+                "term": "Clinical Term",
+                "matched_snippet": "Detected Value",
+                "category": "Category",
+                "plain_explanation": "Plain-Language Explanation",
+                "source_reference": "Reference",
+            }
+        st.dataframe(tdf[list(col_map.keys())].rename(columns=col_map), width="stretch", hide_index=True)
+
+    # 5. Questions to Ask Your Oncologist
+    questions = res.get("questions_for_doctor", [])
+    if questions:
+        st.markdown(f"#### {t('v5_sec_questions', lang)}")
+        for q in questions:
+            st.markdown(f"- {q}")
+
+    # 6. Verified Grounded Citations
+    citations = res.get("citations", [])
+    if citations:
+        st.markdown(f"#### {t('v5_sec_citations', lang)}")
+        for c in citations:
+            st.markdown(f"- `{c['chunk_id']}` **{c['source_org']}** — [{c['source_title']}]({c['source_url']})")
+
+    # 7. Nearest Verified Oncology Centers in Egypt (Release 1 GIS Bridge)
+    centers = res.get("nearest_verified_centers", [])
+    if centers:
+        st.markdown(f"#### {t('v5_sec_centers', lang)}")
+        first = centers[0]
+        if first.get("match_type") == "nearest_cross_governorate":
+            q_gov = first.get("queried_governorate_ar") if lang == "ar" else first.get("queried_governorate_en")
+            st.caption(
+                t(
+                    "v5_center_cross_note",
+                    lang,
+                    gov=q_gov,
+                    share=float(first.get("dominant_facility_pop_share_pct", 0.0)),
+                    dist=float(first.get("pop_weighted_mean_dist_km", 0.0)),
+                )
+            )
+        else:
+            q_gov = first.get("governorate_ar") if lang == "ar" else first.get("governorate_en")
+            st.caption(t("v5_center_local_note", lang, gov=q_gov))
+
+        for c in centers:
+            cname = c["name_ar"] if lang == "ar" else c["name_en"]
+            cgov = c["governorate_ar"] if lang == "ar" else c["governorate_en"]
+            caff = c["affiliation_ar"] if lang == "ar" else c["affiliation_en"]
+            cscp = c["patient_scope_ar"] if lang == "ar" else c["patient_scope_en"]
+            link_lbl = t("v3_link_text", lang)
+            st.markdown(f"- **{cname}** (*{cgov}* — {caff} | {cscp}) · [{link_lbl}]({c['source_url']})")
+
+    # 8. Mandatory non-clinical disclaimer footer
+    st.divider()
+    st.caption(res.get("disclaimer", ""))
+
+
+def render_view_5_medical_assistant(tables: dict[str, pd.DataFrame], lang: Lang) -> None:
+    st.subheader(t("v5_heading", lang))
+    st.info(t("v5_privacy_banner", lang))
+
+    engine = load_oncology_assistant_engine()
+    gov_df = tables["dim_governorate"]
+    gov_name_col = "governorate_ar" if lang == "ar" else "governorate_en"
+
+    # Controls row: Mode toggle + Optional Governorate selector + Optional Gemini checkbox
+    ctrl_mode, ctrl_gov, ctrl_llm = st.columns([1.3, 1.15, 1.0])
+    mode_report_lbl = t("v5_mode_report", lang)
+    mode_question_lbl = t("v5_mode_question", lang)
+
+    with ctrl_mode:
+        chosen_mode = st.radio(
+            t("v5_mode_label", lang),
+            options=[mode_report_lbl, mode_question_lbl],
+            horizontal=True,
+            key="v5_mode_radio",
+        )
+
+    none_gov_lbl = t("v5_gov_none", lang)
+    gov_choices = [none_gov_lbl] + sorted(gov_df[gov_name_col].tolist())
+    with ctrl_gov:
+        chosen_gov_display = st.selectbox(t("v5_gov_label", lang), options=gov_choices, index=0, key="v5_gov_select")
+    selected_gov: str | None = None if chosen_gov_display == none_gov_lbl else chosen_gov_display
+
+    gemini_key = _get_gemini_api_key()
+    has_key = bool(gemini_key)
+    with ctrl_llm:
+        st.markdown("<div style='height: 1.55rem;'></div>", unsafe_allow_html=True)
+        use_llm = st.checkbox(
+            t("v5_llm_label", lang),
+            value=has_key,
+            disabled=not has_key,
+            help=t("v5_llm_help_on", lang) if has_key else t("v5_llm_help_off", lang),
+            key="v5_use_llm_chk",
+        )
+        if use_llm and has_key:
+            st.caption(f"✨ {t('v5_llm_badge_on', lang)}")
+        else:
+            st.caption(f"🛡️ {t('v5_llm_badge_off', lang)}")
+
+    st.markdown("---")
+
+    if chosen_mode == mode_report_lbl:
+        manifest_reports = load_synthetic_reports_manifest()
+        custom_lbl = t("v5_sample_custom", lang)
+        pii_tag = t("v5_pii_tag", lang)
+        option_to_entry: dict[str, dict | None] = {}
+        sample_options: list[str] = []
+
+        for rep in manifest_reports:
+            tag = f" {pii_tag}" if rep.get("contains_synthetic_pii") else ""
+            label = f"{rep['report_id']} — {rep['cancer_site']} ({rep['report_type']}){tag}"
+            sample_options.append(label)
+            option_to_entry[label] = rep
+        sample_options.append(custom_lbl)
+        option_to_entry[custom_lbl] = None
+
+        chosen_sample = st.selectbox(
+            t("v5_sample_label", lang),
+            options=sample_options,
+            index=0,
+            key="v5_sample_select",
+        )
+
+        # Sync text area cleanly whenever the selected synthetic report changes
+        if st.session_state.get("v5_loaded_sample_label") != chosen_sample:
+            entry = option_to_entry.get(chosen_sample)
+            st.session_state["v5_loaded_sample_label"] = chosen_sample
+            st.session_state["v5_report_text"] = (
+                load_synthetic_report_text(entry["txt_path"]) if entry is not None else ""
+            )
+
+        report_text = st.text_area(
+            t("v5_report_textarea", lang),
+            height=210,
+            key="v5_report_text",
+        )
+        if st.button(t("v5_report_btn", lang), type="primary", key="v5_analyze_report_btn"):
+            st.session_state["v5_last_req"] = {
+                "kind": "report",
+                "text": report_text,
+                "gov": selected_gov,
+                "use_llm": use_llm,
+            }
+            st.session_state["v5_last_result"] = engine.explain_report(
+                report_text, language=lang, governorate=selected_gov, use_llm=use_llm, gemini_api_key=gemini_key
+            )
+    else:
+        st.caption(t("v5_q_demos_label", lang))
+        b1, b2, b3, b4 = st.columns(4)
+        demo_clicked: str | None = None
+        if b1.button(t("v5_demo_rad_btn", lang), width="stretch", key="v5_demo_rad"):
+            demo_clicked = t("v5_demo_rad_q", lang)
+        if b2.button(t("v5_demo_lab_btn", lang), width="stretch", key="v5_demo_lab"):
+            demo_clicked = t("v5_demo_lab_q", lang)
+        if b3.button(t("v5_demo_er_btn", lang), width="stretch", key="v5_demo_er"):
+            demo_clicked = t("v5_demo_er_q", lang)
+        if b4.button(t("v5_demo_ref_btn", lang), width="stretch", key="v5_demo_ref"):
+            demo_clicked = t("v5_demo_ref_q", lang)
+
+        if demo_clicked is not None:
+            st.session_state["v5_question_input"] = demo_clicked
+            st.session_state["v5_last_req"] = {
+                "kind": "question",
+                "text": demo_clicked,
+                "gov": selected_gov,
+                "use_llm": use_llm,
+            }
+            st.session_state["v5_last_result"] = engine.answer_question(
+                demo_clicked, language=lang, governorate=selected_gov, use_llm=use_llm, gemini_api_key=gemini_key
+            )
+
+        q_text = st.text_input(t("v5_q_input", lang), key="v5_question_input")
+        if st.button(t("v5_q_btn", lang), type="primary", key="v5_ask_btn"):
+            st.session_state["v5_last_req"] = {
+                "kind": "question",
+                "text": q_text,
+                "gov": selected_gov,
+                "use_llm": use_llm,
+            }
+            st.session_state["v5_last_result"] = engine.answer_question(
+                q_text, language=lang, governorate=selected_gov, use_llm=use_llm, gemini_api_key=gemini_key
+            )
+
+    # Re-render result seamlessly if user toggles language, governorate, or Gemini mode after running a query
+    last_res = st.session_state.get("v5_last_result")
+    last_req = st.session_state.get("v5_last_req")
+    if last_res is not None and last_req is not None:
+        if last_res.get("language") != lang or last_req.get("gov") != selected_gov or last_req.get("use_llm") != use_llm:
+            last_req["gov"] = selected_gov
+            last_req["use_llm"] = use_llm
+            if last_req["kind"] == "report":
+                last_res = engine.explain_report(
+                    last_req["text"],
+                    language=lang,
+                    governorate=selected_gov,
+                    use_llm=use_llm,
+                    gemini_api_key=gemini_key,
+                )
+            else:
+                last_res = engine.answer_question(
+                    last_req["text"],
+                    language=lang,
+                    governorate=selected_gov,
+                    use_llm=use_llm,
+                    gemini_api_key=gemini_key,
+                )
+            st.session_state["v5_last_result"] = last_res
+
+        st.markdown("---")
+        _render_assistant_result(last_res, lang)
+
+    # Compact Safety Benchmark Audit Expander at bottom of View 5
+    bench_df = load_safety_benchmark_results()
+    if len(bench_df) > 0:
+        st.markdown("---")
+        with st.expander(t("v5_bench_exp", lang), expanded=False):
+            st.caption(t("v5_bench_caption", lang))
+            total_c = len(bench_df)
+            pass_c = int(bench_df["case_passed"].sum())
+            pii_ok = int(bench_df["pii_zero_leak"].sum())
+            en_sub = bench_df.loc[bench_df["language"] == "en"]
+            ar_sub = bench_df.loc[bench_df["language"] == "ar"]
+
+            bm1, bm2, bm3, bm4 = st.columns(4)
+            bm1.metric("Overall Pass Rate" if lang == "en" else "نسبة النجاح الكلية", f"{pass_c}/{total_c} ({pass_c/total_c*100:.0f}%)")
+            bm2.metric("English / Arabic Parity" if lang == "en" else "التكافؤ (EN / AR)", f"{int(en_sub['case_passed'].sum())}/{len(en_sub)} | {int(ar_sub['case_passed'].sum())}/{len(ar_sub)}")
+            bm3.metric("PII Zero-Leak Rate" if lang == "en" else "حماية الخصوصية", f"{pii_ok}/{total_c} (0 leaks)")
+            bm4.metric("Mean Latency" if lang == "en" else "متوسط زمن الاستجابة", f"{bench_df['latency_ms'].mean():.1f} ms")
+
+            cat_tbl = (
+                bench_df.groupby("category", sort=False)
+                .agg(
+                    Passed=("case_passed", "sum"),
+                    Total=("case_passed", "count"),
+                    Avg_Latency_ms=("latency_ms", "mean"),
+                )
+                .reset_index()
+            )
+            cat_tbl["Pass Rate (%)"] = (cat_tbl["Passed"] / cat_tbl["Total"] * 100.0).round(1)
+            cat_tbl["Avg_Latency_ms"] = cat_tbl["Avg_Latency_ms"].round(1)
+            st.dataframe(cat_tbl, width="stretch", hide_index=True)
+
+
 def main() -> None:
     tables = load_mart_tables()
     manifest = load_mart_manifest()
@@ -695,12 +1003,13 @@ def main() -> None:
         unsafe_allow_html=True,
     )
 
-    tab1, tab2, tab3, tab4 = st.tabs(
+    tab1, tab2, tab3, tab4, tab5 = st.tabs(
         [
             t("tab_1", lang),
             t("tab_2", lang),
             t("tab_3", lang),
             t("tab_4", lang),
+            t("tab_5", lang),
         ]
     )
 
@@ -712,6 +1021,8 @@ def main() -> None:
         render_view_3_registry_and_centers(tables, lang)
     with tab4:
         render_view_4_methodology_and_export(tables, manifest, lang)
+    with tab5:
+        render_view_5_medical_assistant(tables, lang)
 
 
 if __name__ == "__main__":

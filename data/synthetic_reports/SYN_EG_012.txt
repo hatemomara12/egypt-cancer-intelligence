@@ -1,0 +1,12 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Sohag Synthetic GI & Pathology Center (Demo)
+REPORT TYPE: Colonoscopic Biopsy Pathology, MMR Panel & Baseline CEA
+REPORT DATE: 2026-11-16 | CASE CODE: DEMO-CRC-012
+
+ENDOSCOPY & PATHOLOGY:
+- Colonoscopy identified an ulcerated mass in the sigmoid colon at 28 cm from the anal verge.
+- Biopsy confirms moderately differentiated (Grade II) colonic Adenocarcinoma.
+
+BIOMARKERS & LABS:
+- Mismatch Repair (MMR / MSI IHC): Intact nuclear expression of MLH1, MSH2, MSH6, PMS2 (pMMR / MSS).
+- Baseline Carcinoembryonic Antigen (CEA): CEA 18.4 ng/mL (reference < 5.0 ng/mL).

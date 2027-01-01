@@ -1,0 +1,23 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_012",
+  "cancer_site": "Colorectal",
+  "report_type": "Pathology & Labs — Colonoscopy Biopsy, MSI & CEA",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Colonoscopy",
+    "Adenocarcinoma",
+    "CEA (Carcinoembryonic Antigen)",
+    "MSI / MMR",
+    "Tumor Grade (Grade I-III)"
+  ],
+  "clinical_markers_to_preserve": [
+    "Grade II",
+    "CEA 18.4 ng/mL",
+    "pMMR"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Sohag Synthetic GI & Pathology Center (Demo)\nREPORT TYPE: Colonoscopic Biopsy Pathology, MMR Panel & Baseline CEA\nREPORT DATE: 2026-11-16 | CASE CODE: DEMO-CRC-012\n\nENDOSCOPY & PATHOLOGY:\n- Colonoscopy identified an ulcerated mass in the sigmoid colon at 28 cm from the anal verge.\n- Biopsy confirms moderately differentiated (Grade II) colonic Adenocarcinoma.\n\nBIOMARKERS & LABS:\n- Mismatch Repair (MMR / MSI IHC): Intact nuclear expression of MLH1, MSH2, MSH6, PMS2 (pMMR / MSS).\n- Baseline Carcinoembryonic Antigen (CEA): CEA 18.4 ng/mL (reference < 5.0 ng/mL).\n"
+}

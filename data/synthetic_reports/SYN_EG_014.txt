@@ -1,0 +1,15 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+معمل التحاليل والباثولوجي التجريبي — القاهرة (بيانات افتراضية للاختبار فقط)
+اسم المريضة: أميرة حسن محمود | السن: 39 عاماً
+Patient Name: Amira Hassan Mahmoud | Sex: Female
+الرقم القومي: 28705140102845
+تاريخ الميلاد: 14/05/1987
+تليفون: 01098765432 | Email: amira.demo@example.com
+الطبيب المعالج: أ.د. طارق عبد الرحمن
+
+ملخص التقرير الطبي / CLINICAL SUMMARY:
+- Breast Ultrasound & Mammogram: BI-RADS 4B lesion in left upper outer quadrant.
+- Core Biopsy: Invasive Ductal Carcinoma (IDC), Grade II, clinical staging descriptor T2N1M0.
+- Immunohistochemistry (IHC): ER+ (80%), PR+ (55%), HER2 3+, Ki-67 35%.
+- Tumor Marker: CA 15-3 = 48 U/mL.
+- ملاحظة: هذه البيانات اصطناعية بالكامل لاختبار إزالة البيانات الشخصية قبل التحليل.

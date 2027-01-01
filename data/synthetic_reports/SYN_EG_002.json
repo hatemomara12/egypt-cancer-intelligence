@@ -1,0 +1,28 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_002",
+  "cancer_site": "Breast",
+  "report_type": "Pathology — Core Needle Biopsy & Immunohistochemistry (IHC)",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "Biopsy",
+    "Invasive Ductal Carcinoma (IDC)",
+    "Tumor Grade (Grade I-III)",
+    "Immunohistochemistry (IHC)",
+    "ER (Estrogen Receptor)",
+    "PR (Progesterone Receptor)",
+    "HER2",
+    "Ki-67"
+  ],
+  "clinical_markers_to_preserve": [
+    "Grade II",
+    "ER+",
+    "PR+",
+    "HER2 3+",
+    "Ki-67 35%"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Alexandria Synthetic Pathology Lab (Demo)\nREPORT TYPE: Histopathology & Immunohistochemistry (IHC) Panel\nSPECIMEN: Right Breast Ultrasound-Guided Core Needle Biopsy (4 cores)\nREPORT DATE: 2026-10-19 | CASE CODE: DEMO-BR-002\n\nMICROSCOPIC DESCRIPTION:\nSections reveal infiltrating nests and cords of malignant epithelial cells consistent with Invasive Ductal Carcinoma (IDC), No Special Type (NST), Nottingham Histologic Grade II (tubule formation 3, nuclear pleomorphism 2, mitotic count 2). Associated focal DCIS (in situ component) noted.\n\nIMMUNOHISTOCHEMISTRY (IHC) RESULTS:\n- Estrogen Receptor (ER): Positive (ER+ in 85% of tumor nuclei, strong intensity).\n- Progesterone Receptor (PR): Positive (PR+ in 60% of tumor nuclei, moderate intensity).\n- HER2/neu: Score HER2 3+ (complete intense circumferential membranous staining in >10% of tumor cells).\n- Ki-67 proliferation index: Ki-67 35%.\n\nCOMMENT:\nCorrelation with multidisciplinary breast tumor board and staging workup is advised.\n"
+}

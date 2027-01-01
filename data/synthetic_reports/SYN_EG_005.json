@@ -1,0 +1,21 @@
+{
+  "watermark": "SYNTHETIC_DEMO_ONLY",
+  "generated_at_utc": "2027-01-01 01:59:57 UTC",
+  "disclaimer": "100% synthetic demo data — ZERO real patient PHI.",
+  "report_id": "SYN_EG_005",
+  "cancer_site": "Liver / HCC",
+  "report_type": "Laboratory — Tumor Markers & Hematology Panel",
+  "language": "en",
+  "contains_synthetic_pii": false,
+  "key_terms": [
+    "AFP (Alpha-Fetoprotein)",
+    "CBC (Complete Blood Count)",
+    "Cirrhosis",
+    "Neutropenia"
+  ],
+  "clinical_markers_to_preserve": [
+    "AFP 420 ng/mL",
+    "CBC"
+  ],
+  "text": "=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===\nFACILITY: Upper Egypt Synthetic Clinical Pathology Lab (Demo)\nREPORT TYPE: Hepatic Oncology Lab Panel & Complete Blood Count (CBC)\nREPORT DATE: 2026-10-09 | CASE CODE: DEMO-LV-005\n\nTUMOR MARKER:\n- Alpha-Fetoprotein (AFP): AFP 420 ng/mL (reference range: 0 - 10 ng/mL) — markedly elevated.\n\nCOMPLETE BLOOD COUNT (CBC):\n- Hemoglobin: 11.4 g/dL\n- Total White Blood Cells: 3.1 x 10^9/L\n- Absolute Neutrophil Count (ANC): 1.35 x 10^9/L (mild neutropenia)\n- Platelets: 108 x 10^9/L (mild thrombocytopenia consistent with cirrhosis/hypersplenism)\n\nLIVER FUNCTION SUMMARY:\n- Total Bilirubin: 1.5 mg/dL | Albumin: 3.6 g/dL | INR: 1.18\n"
+}

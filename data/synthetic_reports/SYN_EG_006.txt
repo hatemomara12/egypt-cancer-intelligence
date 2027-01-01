@@ -1,0 +1,17 @@
+=== SYNTHETIC_DEMO_ONLY | NOT A REAL PATIENT RECORD | EDUCATIONAL & TECHNICAL BENCHMARKING ONLY ===
+FACILITY: Cairo Synthetic Hematopathology Reference Unit (Demo)
+REPORT TYPE: Cervical Lymph Node Excisional Biopsy & Immunophenotyping
+REPORT DATE: 2026-10-15 | CASE CODE: DEMO-NHL-006
+
+HISTOPATHOLOGY:
+Complete effacement of normal nodal architecture by diffuse sheets of large atypical lymphoid cells with prominent nucleoli and frequent mitoses.
+
+IMMUNOHISTOCHEMISTRY (IHC):
+- CD20: Strongly and diffusely positive (CD20+).
+- CD3: Highlights scattered background reactive T-lymphocytes.
+- BCL6: Positive | MUM1: Positive.
+- Ki-67 proliferation index: Ki-67 75%.
+
+IMPRESSION:
+- Findings consistent with Diffuse Large B-Cell Lymphoma (DLBCL), a subtype of Non-Hodgkin Lymphoma (NHL).
+- Baseline whole-body PET-CT and bone marrow assessment may be discussed by hematology.
