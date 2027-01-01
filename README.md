@@ -1,6 +1,7 @@
 # Egypt Cancer Intelligence & Spatial Accessibility (Release 1)
-live demo: egypt-cancer-intelligence-pv7mnkaqmh5h2hmzt8cnh8
 
+> **Live Interactive Dashboard (Arabic & English):** [Launch on Streamlit Community Cloud](https://egypt-cancer-intelligence-pv7mnkaqmh5h2hmzt8cnh8.streamlit.app)
+>
 > **Release 1 Scope:** Epidemiological Burden Analytics & Geospatial Accessibility Modeling (**Non-Clinical** — zero clinical diagnosis, staging, or treatment recommendations).
 
 An end-to-end, reproducible data engineering, geospatial analytics, and interactive BI project quantifying Egypt's national cancer burden (**IARC GLOBOCAN 2024**) alongside metric spatial accessibility (`EPSG:32636`) from **WorldPop 2025** gridded population estimates to **28 spatially validated oncology centers** across Egypt's 27 governorates.
