@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.1",
+  "pcode_standard": "ISO 3166-2:EG (aligned with GADM v4.1 Egypt Level-1 gadm41_EGY_1.json)",
+  "governorates": [
+    {
+      "gov_pcode": "EG-C",
+      "governorate_en": "Cairo",
+      "governorate_ar": "القاهرة",
+      "region_en": "Greater Cairo",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Cairo", "Cairo Governorate", "Al Qahirah", "AlQahirah", "El Qahira", "القاهرة", "القاهره", "محافظة القاهرة", "محافظه القاهره"]
+    },
+    {
+      "gov_pcode": "EG-GZ",
+      "governorate_en": "Giza",
+      "governorate_ar": "الجيزة",
+      "region_en": "Greater Cairo",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Giza", "Giza Governorate", "Al Jizah", "AlJizah", "Al Giza", "El Giza", "الجيزة", "الجيزه", "محافظة الجيزة", "محافظه الجيزه"]
+    },
+    {
+      "gov_pcode": "EG-KB",
+      "governorate_en": "Qalyubia",
+      "governorate_ar": "القليوبية",
+      "region_en": "Greater Cairo",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Qalyubia", "Qalyubia Governorate", "Kalyoubia", "Qalyubiya", "Al Qalyubiyah", "AlQalyubiyah", "Qalubia", "Kaliobia", "القليوبية", "القليوبيه", "محافظة القليوبية"]
+    },
+    {
+      "gov_pcode": "EG-ALX",
+      "governorate_en": "Alexandria",
+      "governorate_ar": "الإسكندرية",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Alexandria", "Alexandria Governorate", "Al Iskandariyah", "AlIskandariyah", "Alex", "الإسكندرية", "الاسكندرية", "الاسكندريه", "محافظة الإسكندرية"]
+    },
+    {
+      "gov_pcode": "EG-BH",
+      "governorate_en": "Beheira",
+      "governorate_ar": "البحيرة",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "Published 2022-2024 Registry Scope (Raw Table Not Ingested)",
+      "aliases": ["Beheira", "Beheira Governorate", "Al Buhayrah", "AlBuhayrah", "Behera", "El Beheira", "Al Beheira", "البحيرة", "البحيره", "محافظة البحيرة"]
+    },
+    {
+      "gov_pcode": "EG-DK",
+      "governorate_en": "Dakahlia",
+      "governorate_ar": "الدقهلية",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Dakahlia", "Dakahlia Governorate", "Ad Daqahliyah", "AdDaqahliyah", "Dakahliya", "Daqahlia", "Al Dakahlia", "الدقهلية", "الدقهليه", "محافظة الدقهلية"]
+    },
+    {
+      "gov_pcode": "EG-DT",
+      "governorate_en": "Damietta",
+      "governorate_ar": "دمياط",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "Published 2022-2024 Registry Scope (Raw Table Not Ingested)",
+      "aliases": ["Damietta", "Damietta Governorate", "Dumyat", "Domyat", "Damieta", "دمياط", "محافظة دمياط"]
+    },
+    {
+      "gov_pcode": "EG-GH",
+      "governorate_en": "Gharbia",
+      "governorate_ar": "الغربية",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Gharbia", "Gharbia Governorate", "Gharbiyya", "Gharbiyya Governorate", "Al Gharbiyah", "AlGharbiyah", "Gharbeya", "El Gharbia", "الغربية", "الغربيه", "محافظة الغربية"]
+    },
+    {
+      "gov_pcode": "EG-KFS",
+      "governorate_en": "Kafr El-Sheikh",
+      "governorate_ar": "كفر الشيخ",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Kafr El-Sheikh", "Kafr El Sheikh", "Kafr el-Sheikh Governorate", "Kafr ash Shaykh", "KafrashShaykh", "Kafr Al Sheikh", "Kafr Elshiekh", "كفر الشيخ", "كفرالشيخ", "محافظة كفر الشيخ"]
+    },
+    {
+      "gov_pcode": "EG-MNF",
+      "governorate_en": "Monufia",
+      "governorate_ar": "المنوفية",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Monufia", "Monufia Governorate", "Menoufia", "Menofia", "Al Minufiyah", "AlMinufiyah", "Monofia", "El Menoufia", "المنوفية", "المنوفيه", "محافظة المنوفية"]
+    },
+    {
+      "gov_pcode": "EG-SHR",
+      "governorate_en": "Sharqia",
+      "governorate_ar": "الشرقية",
+      "region_en": "Delta",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Sharqia", "Sharqia Governorate", "Al Sharqia", "Al Sharqia Governorate", "Ash Sharqiyah", "AshSharqiyah", "Sharkia", "El Sharqia", "الشرقية", "الشرقيه", "محافظة الشرقية"]
+    },
+    {
+      "gov_pcode": "EG-IS",
+      "governorate_en": "Ismailia",
+      "governorate_ar": "الإسماعيلية",
+      "region_en": "Canal",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Ismailia", "Ismailia Governorate", "Al Ismailiyah", "AlIsma`iliyah", "AlIsmailiyah", "Ismailiya", "El Ismailia", "الإسماعيلية", "الاسماعيلية", "الاسماعيليه", "محافظة الإسماعيلية"]
+    },
+    {
+      "gov_pcode": "EG-PTS",
+      "governorate_en": "Port Said",
+      "governorate_ar": "بورسعيد",
+      "region_en": "Canal",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Port Said", "Port Said Governorate", "Bur Said", "BurSa`id", "BurSaid", "Port-Said", "Portsaid", "بورسعيد", "بور سعيد", "محافظة بورسعيد"]
+    },
+    {
+      "gov_pcode": "EG-SUZ",
+      "governorate_en": "Suez",
+      "governorate_ar": "السويس",
+      "region_en": "Canal",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Suez", "Suez Governorate", "As Suways", "AsSuways", "El Suez", "السويس", "محافظة السويس"]
+    },
+    {
+      "gov_pcode": "EG-FYM",
+      "governorate_en": "Faiyum",
+      "governorate_ar": "الفيوم",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Faiyum", "Faiyum Governorate", "Fayoum", "Fayum", "Al Fayyum", "AlFayyum", "El Fayoum", "الفيوم", "محافظة الفيوم"]
+    },
+    {
+      "gov_pcode": "EG-BNS",
+      "governorate_en": "Beni Suef",
+      "governorate_ar": "بني سويف",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Beni Suef", "Beni Suef Governorate", "Bani Suwayf", "BaniSuwayf", "Bani Sweif", "Beni-Suef", "بني سويف", "بنى سويف", "محافظة بني سويف"]
+    },
+    {
+      "gov_pcode": "EG-MN",
+      "governorate_en": "Minya",
+      "governorate_ar": "المنيا",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "Published 2022-2024 Registry Scope (Raw Table Not Ingested)",
+      "aliases": ["Minya", "Minya Governorate", "Minya Governate", "Al Minya", "AlMinya", "El Minya", "Menia", "المنيا", "محافظة المنيا"]
+    },
+    {
+      "gov_pcode": "EG-AST",
+      "governorate_en": "Asyut",
+      "governorate_ar": "أسيوط",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Asyut", "Asyut Governorate", "Assiut", "Assuit", "Asyout", "أسيوط", "اسيوط", "محافظة أسيوط"]
+    },
+    {
+      "gov_pcode": "EG-SHG",
+      "governorate_en": "Sohag",
+      "governorate_ar": "سوهاج",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "Published 2022-2024 Registry Scope (Raw Table Not Ingested)",
+      "aliases": ["Sohag", "Sohag Governorate", "Suhaj", "Suhag", "Souhag", "سوهاج", "محافظة سوهاج"]
+    },
+    {
+      "gov_pcode": "EG-KN",
+      "governorate_en": "Qena",
+      "governorate_ar": "قنا",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Qena", "Qena Governorate", "Qina", "Kena", "قنا", "محافظة قنا"]
+    },
+    {
+      "gov_pcode": "EG-LX",
+      "governorate_en": "Luxor",
+      "governorate_ar": "الأقصر",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "Published 2022-2024 Registry Scope (Raw Table Not Ingested)",
+      "aliases": ["Luxor", "Luxor Governorate", "Luxor Governate", "Al Uqsur", "AlUqsur", "El Luxor", "الأقصر", "الاقصر", "محافظة الأقصر"]
+    },
+    {
+      "gov_pcode": "EG-ASN",
+      "governorate_en": "Aswan",
+      "governorate_ar": "أسوان",
+      "region_en": "Upper Egypt",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Aswan", "Aswan Governorate", "Asswan", "Assouan", "أسوان", "اسوان", "محافظة أسوان"]
+    },
+    {
+      "gov_pcode": "EG-BA",
+      "governorate_en": "Red Sea",
+      "governorate_ar": "البحر الأحمر",
+      "region_en": "Frontier",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Red Sea", "Red Sea Governorate", "Al Bahr al Ahmar", "AlBahralAhmar", "El Bahr El Ahmar", "البحر الأحمر", "البحر الاحمر", "محافظة البحر الأحمر"]
+    },
+    {
+      "gov_pcode": "EG-WAD",
+      "governorate_en": "New Valley",
+      "governorate_ar": "الوادي الجديد",
+      "region_en": "Frontier",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["New Valley", "New Valley Governorate", "Al Wadi al Jadid", "AlWadialJadid", "El Wadi El Gedid", "Wadi El Gedid", "الوادي الجديد", "الوادى الجديد", "محافظة الوادي الجديد"]
+    },
+    {
+      "gov_pcode": "EG-MT",
+      "governorate_en": "Matrouh",
+      "governorate_ar": "مطروح",
+      "region_en": "Frontier",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["Matrouh", "Matrouh Governorate", "Matruh", "Marsa Matrouh", "Marsa Matruh", "مطروح", "مرسى مطروح", "مرسي مطروح", "محافظة مطروح"]
+    },
+    {
+      "gov_pcode": "EG-SIN",
+      "governorate_en": "North Sinai",
+      "governorate_ar": "شمال سيناء",
+      "region_en": "Frontier",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["North Sinai", "North Sinai Governorate", "Shamal Sina", "ShamalSina'", "ShamalSina", "Northern Sinai", "شمال سيناء", "شمال سينا", "محافظة شمال سيناء"]
+    },
+    {
+      "gov_pcode": "EG-JS",
+      "governorate_en": "South Sinai",
+      "governorate_ar": "جنوب سيناء",
+      "region_en": "Frontier",
+      "ncr_2022_2024_status": "No Published Registry Data",
+      "aliases": ["South Sinai", "South Sinai Governorate", "Janub Sina", "JanubSina'", "JanubSina", "Southern Sinai", "جنوب سيناء", "جنوب سينا", "محافظة جنوب سيناء"]
+    }
+  ]
+}

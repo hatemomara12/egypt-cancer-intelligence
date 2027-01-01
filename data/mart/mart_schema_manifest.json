@@ -1,0 +1,290 @@
+{
+  "schema_name": "egypt_cancer_intelligence_release1_mart",
+  "generated_at_utc": "2027-01-01 01:35:24 UTC",
+  "compression_standard": "ZSTD",
+  "strict_source_separation_note": "fact_cancer_burden is strictly National-level (IARC GLOBOCAN 2024) and has NO gov_pcode join key; dim_governorate.registry_coverage_status tracks 5-gov NCR scope with strictly NULL metrics for uncovered governorates.",
+  "tables": {
+    "dim_governorate": {
+      "relative_path": "data/mart/dim_governorate.parquet",
+      "row_count": 27,
+      "column_count": 13,
+      "columns": [
+        "gov_pcode",
+        "governorate_en",
+        "governorate_ar",
+        "region_en",
+        "area_km2",
+        "registry_coverage_status",
+        "is_in_5gov_registry_scope",
+        "registry_analysis_mode",
+        "registry_reported_cases",
+        "registry_crude_incidence_rate",
+        "registry_asr_world",
+        "coverage_limitation_note",
+        "source_id"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 4.27,
+      "table_type": "dimension",
+      "primary_key": "gov_pcode",
+      "foreign_keys": [
+        "source_id"
+      ]
+    },
+    "dim_cancer_type": {
+      "relative_path": "data/mart/dim_cancer_type.parquet",
+      "row_count": 36,
+      "column_count": 6,
+      "columns": [
+        "cancer_id",
+        "cancer_code",
+        "cancer_name_en",
+        "icd10_code",
+        "is_aggregate_row",
+        "source_id"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 1.79,
+      "table_type": "dimension",
+      "primary_key": "cancer_id",
+      "foreign_keys": [
+        "source_id"
+      ]
+    },
+    "dim_data_source": {
+      "relative_path": "data/mart/dim_data_source.parquet",
+      "row_count": 4,
+      "column_count": 7,
+      "columns": [
+        "source_id",
+        "source_name",
+        "geographic_level",
+        "year_or_period",
+        "file_origin",
+        "known_limitations",
+        "ingested_at"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 3.76,
+      "table_type": "dimension",
+      "primary_key": "source_id",
+      "foreign_keys": []
+    },
+    "fact_cancer_burden": {
+      "relative_path": "data/mart/fact_cancer_burden.parquet",
+      "row_count": 99,
+      "column_count": 38,
+      "columns": [
+        "country_code",
+        "country_iso3",
+        "country_name",
+        "geographic_level",
+        "year",
+        "cancer_id",
+        "is_aggregate_row",
+        "sex_code",
+        "sex_label",
+        "incidence_cases",
+        "incidence_ui_low",
+        "incidence_ui_high",
+        "incidence_asr_world",
+        "incidence_crude_rate",
+        "incidence_cum_risk",
+        "incidence_share_pct",
+        "mortality_cases",
+        "mortality_ui_low",
+        "mortality_ui_high",
+        "mortality_asr_world",
+        "mortality_crude_rate",
+        "mortality_cum_risk",
+        "mortality_share_pct",
+        "prev_1yr_cases",
+        "prev_1yr_prop_per_100k",
+        "prev_3yr_cases",
+        "prev_3yr_prop_per_100k",
+        "prev_5yr_cases",
+        "prev_5yr_prop_per_100k",
+        "prev_5yr_share_pct",
+        "mir",
+        "mir_flag",
+        "mir_methodology_note",
+        "rank_incidence",
+        "rank_mortality",
+        "rank_prev_5yr",
+        "rank_mir",
+        "source_id"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 15.49,
+      "table_type": "fact",
+      "primary_key": [
+        "year",
+        "cancer_id",
+        "sex_code"
+      ],
+      "foreign_keys": [
+        "cancer_id",
+        "source_id"
+      ],
+      "geographic_grain": "National (Egypt only — never join to dim_governorate)"
+    },
+    "fact_spatial_access": {
+      "relative_path": "data/mart/fact_spatial_access.parquet",
+      "row_count": 27,
+      "column_count": 21,
+      "columns": [
+        "gov_pcode",
+        "worldpop_2025_pop",
+        "centers_total_count",
+        "centers_general_count",
+        "pop_weighted_mean_dist_km",
+        "pop_weighted_median_dist_km",
+        "pop_weighted_p90_dist_km",
+        "pct_pop_within_30km",
+        "pct_pop_over_30km",
+        "pct_pop_over_60km",
+        "pct_pop_over_100km",
+        "pop_over_60km",
+        "pop_over_100km",
+        "dominant_nearest_facility_id",
+        "dominant_nearest_facility_gov_pcode",
+        "dominant_facility_pop_share_pct",
+        "is_cross_governorate_dominant",
+        "pop_weighted_mean_dist_public_ngo_km",
+        "pop_weighted_mean_dist_breast_km",
+        "methodology_note",
+        "source_id"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 7.14,
+      "table_type": "fact",
+      "primary_key": "gov_pcode",
+      "foreign_keys": [
+        "gov_pcode",
+        "source_id",
+        "dominant_nearest_facility_id"
+      ],
+      "geographic_grain": "Governorate (Admin 1 — 27 Governorates)"
+    },
+    "fact_oncology_centers": {
+      "relative_path": "data/mart/fact_oncology_centers.parquet",
+      "row_count": 28,
+      "column_count": 21,
+      "columns": [
+        "facility_id",
+        "name_ar",
+        "name_en",
+        "affiliation",
+        "patient_scope",
+        "gov_pcode",
+        "city_or_district",
+        "latitude",
+        "longitude",
+        "x_utm36n",
+        "y_utm36n",
+        "coord_precision",
+        "has_radiotherapy",
+        "operational_status",
+        "polygon_gov_pcode",
+        "border_generalization_warning",
+        "distance_to_declared_gov_m",
+        "source_url",
+        "verified_date",
+        "notes",
+        "source_id"
+      ],
+      "compression": "ZSTD",
+      "size_kb": 10.22,
+      "table_type": "fact",
+      "primary_key": "facility_id",
+      "foreign_keys": [
+        "gov_pcode",
+        "source_id"
+      ],
+      "geographic_grain": "Facility (Point Coordinates)"
+    }
+  },
+  "relationships": [
+    {
+      "from_table": "dim_governorate",
+      "from_column": "source_id",
+      "to_table": "dim_data_source",
+      "to_column": "source_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "dim_cancer_type",
+      "from_column": "source_id",
+      "to_table": "dim_data_source",
+      "to_column": "source_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_cancer_burden",
+      "from_column": "cancer_id",
+      "to_table": "dim_cancer_type",
+      "to_column": "cancer_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_cancer_burden",
+      "from_column": "source_id",
+      "to_table": "dim_data_source",
+      "to_column": "source_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_oncology_centers",
+      "from_column": "gov_pcode",
+      "to_table": "dim_governorate",
+      "to_column": "gov_pcode",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_oncology_centers",
+      "from_column": "source_id",
+      "to_table": "dim_data_source",
+      "to_column": "source_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_spatial_access",
+      "from_column": "gov_pcode",
+      "to_table": "dim_governorate",
+      "to_column": "gov_pcode",
+      "cardinality": "One-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_spatial_access",
+      "from_column": "source_id",
+      "to_table": "dim_data_source",
+      "to_column": "source_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    },
+    {
+      "from_table": "fact_spatial_access",
+      "from_column": "dominant_nearest_facility_id",
+      "to_table": "fact_oncology_centers",
+      "to_column": "facility_id",
+      "cardinality": "Many-to-One",
+      "orphan_rows": 0,
+      "status": "VALID"
+    }
+  ]
+}

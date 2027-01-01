@@ -1,0 +1,2 @@
+severity,check,facility_id,name_en,detail
+WARNING,Check 3 (Border-Generalization Warning),ONC_EG_022,"Shefaa Al-Orman Oncology Hospital (Tiba, Luxor)","Declared gov_pcode='EG-LX', containing GADM v4.1 polygon='EG-KN' (Qena); distance to declared governorate border is 1631.9 m (<= 2000 m approved tolerance; kept as 'EG-LX')."

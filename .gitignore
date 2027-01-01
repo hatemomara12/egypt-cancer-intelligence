@@ -1,0 +1,44 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Large raw rasters, geospatial bundles, and archives
+data/raw/**/*.tif
+data/raw/**/*.tiff
+data/raw/**/*.zip
+data/raw/**/*.rar
+data/raw/**/*.7z
+data/raw/**/*.tar
+data/raw/**/*.gz
+data/raw/**/*.bz2
+data/raw/**/*.gpkg
+data/raw/**/*.shp
+data/raw/**/*.dbf
+data/raw/**/*.shx
+data/raw/**/*.prj
+data/raw/**/*.cpg
+
+# Generated large intermediate artifacts (keep lightweight BI mart Parquet, GeoJSON & curated CSVs tracked)
+data/processed/*.parquet
+!data/processed/analytics_spatial_access_national.parquet
+data/processed/*.gpkg
+data/mart/*.duckdb
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.xlsx
+.vscode/
+.idea/
