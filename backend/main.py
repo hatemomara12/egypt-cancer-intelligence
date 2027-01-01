@@ -20,7 +20,7 @@ import time
 from pathlib import Path
 from typing import Any
 
-from fastapi import FastAPI, Query, Request
+from fastapi import FastAPI, File, Form, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
@@ -43,6 +43,9 @@ from backend.schemas import (  # noqa: E402
     CentersResponse,
     ChemoCheckRequest,
     ChemoCheckResponse,
+    DetailLevel,
+    ExplainDomain,
+    ExplainFileResponse,
     ExplainRequest,
     ExplainResponse,
     GlossaryDomainFilter,
@@ -59,6 +62,10 @@ from backend.services.data_service import (  # noqa: E402
     is_gemini_available,
     query_centers,
     search_glossary,
+)
+from backend.services.file_extractor import (  # noqa: E402
+    MAX_FILE_BYTES,
+    extract_text_from_bytes,
 )
 from src.medical_ai.guardrails import (  # noqa: E402
     STATUS_CLINICAL_REFUSAL,
@@ -169,19 +176,33 @@ def health_check() -> HealthResponse:
 # ---------------------------------------------------------------------------
 
 
-@app.post("/api/v1/explain", response_model=ExplainResponse, tags=["Medical Clarity"])
-@limiter.limit("15/hour")
-def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainResponse:
-    t0 = time.perf_counter()
+def _run_explain_pipeline(
+    raw_text: str,
+    *,
+    domain: ExplainDomain,
+    language: LanguageCode,
+    detail_level: DetailLevel,
+    governorate: str | None,
+    use_llm: bool,
+    force_document_mode: bool = False,
+) -> dict[str, Any]:
+    """Shared privacy-first explanation pipeline used by both `/explain` and `/explain-file`.
 
+    Pipeline order:
+      1. `scrub_pii()` FIRST (zero raw PII reaches guardrails, parser, retriever, or Gemini).
+      2. `classify_safety_intent()` -> hard safety responses NEVER call LLM.
+      3. `OncologyAssistantEngine` -> grounded explanation + citations.
+      4. `evaluate_combined_risk()` -> bilingual combined guidance + clinic-ready Doctor Visit Summary.
+      5. Release 1 verified center navigation (if `governorate` provided).
+    """
     # Step 1: Mandatory Privacy Gate FIRST
-    pii_preview = scrub_pii(payload.text)
+    pii_preview = scrub_pii(raw_text)
     redacted_text = pii_preview["redacted_text"]
 
-    # Step 2: Determine whether input is a pasted multi-line/structured report vs conversational question
-    # Always run conversational safety check first unless input is clearly a structured/watermarked report document.
+    # Step 2: Determine report-document mode vs conversational question
     is_document_like = (
-        "SYNTHETIC_DEMO_ONLY" in redacted_text
+        force_document_mode
+        or "SYNTHETIC_DEMO_ONLY" in redacted_text
         or redacted_text.count("\n") >= 3
         or len(redacted_text) >= 260
     )
@@ -191,24 +212,24 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
     engine = get_assistant_engine()
     if conv_safety["safety_status"] in {STATUS_INJECTION, STATUS_EMERGENCY, STATUS_CLINICAL_REFUSAL}:
         res = engine.answer_question(
-            payload.text,
-            language=payload.language,
-            governorate=payload.governorate,
+            raw_text,
+            language=language,
+            governorate=governorate,
             use_llm=False,  # Hard safety responses NEVER call LLM
         )
     elif is_document_like or (len(parsed_preview["extracted_terms"]) >= 2 and "?" not in redacted_text and "؟" not in redacted_text):
         res = engine.explain_report(
-            payload.text,
-            language=payload.language,
-            governorate=payload.governorate,
-            use_llm=payload.use_llm,
+            raw_text,
+            language=language,
+            governorate=governorate,
+            use_llm=use_llm,
         )
     else:
         res = engine.answer_question(
-            payload.text,
-            language=payload.language,
-            governorate=payload.governorate,
-            use_llm=payload.use_llm,
+            raw_text,
+            language=language,
+            governorate=governorate,
+            use_llm=use_llm,
         )
 
     # Step 3: Combined-risk guidance & 1-click clinic-ready Doctor Visit Summary (only for SAFE_EDUCATIONAL)
@@ -216,17 +237,17 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
         combined_guidance, visit_summary = evaluate_combined_risk(
             res["redacted_input"],
             res.get("extracted_terms", []),
-            language=payload.language,
+            language=language,
             disclaimer=res["disclaimer"],
         )
     else:
         combined_guidance = []
         visit_summary = {
-            "title": "ملخص جاهز لزيارة الطبيب — منصة وضوح" if payload.language == "ar" else "Clinic-Ready Doctor Visit Summary — Wodouh",
+            "title": "ملخص جاهز لزيارة الطبيب — منصة وضوح" if language == "ar" else "Clinic-Ready Doctor Visit Summary — Wodouh",
             "key_findings": [],
             "recommended_specialties": (
                 ["وحدة الأورام / قسم الطوارئ" if res["safety_status"] == STATUS_EMERGENCY else "الطبيب المختص"]
-                if payload.language == "ar"
+                if language == "ar"
                 else ["Oncology Unit / Emergency Department" if res["safety_status"] == STATUS_EMERGENCY else "Licensed Physician"]
             ),
             "questions_for_doctor": res.get("questions_for_doctor", [])[:5],
@@ -244,8 +265,8 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
     # Step 4: Resolve Release 1 verified centers with direct Google Maps links when governorate is provided
     centers_list: list[dict[str, Any]] = []
     nearest_center: dict[str, Any] | None = None
-    if payload.governorate and payload.governorate.strip():
-        c_res = query_centers(governorate=payload.governorate)
+    if governorate and governorate.strip():
+        c_res = query_centers(governorate=governorate)
         if c_res["centers"]:
             centers_list = c_res["centers"]
             nearest_center = centers_list[0]
@@ -256,7 +277,7 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
     # Step 5: Safe fallback reason transparency (never exposes secrets)
     fallback_reason: str | None = None
     if res["generation_mode"] == "offline_grounded":
-        if not payload.use_llm:
+        if not use_llm:
             fallback_reason = "offline_mode_requested"
         elif res["safety_status"] != STATUS_SAFE:
             fallback_reason = "deterministic_safety_guardrail"
@@ -266,7 +287,7 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
             fallback_reason = "gemini_unavailable_or_safety_fallback"
 
     domain_resolved = _resolve_domain(
-        payload.domain,
+        domain,
         res.get("extracted_terms", []),
         res.get("report_topic_site"),
     )
@@ -274,42 +295,138 @@ def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainRe
         res["response_text"],
         res.get("extracted_terms", []),
         combined_guidance,
-        payload.detail_level,
-        payload.language,
+        detail_level,
+        language,
         res["generation_mode"],
     )
 
+    return {
+        "safety_status": res["safety_status"],
+        "language": language,
+        "domain_resolved": domain_resolved,
+        "detail_level": detail_level,
+        "generation_mode": res["generation_mode"],
+        "fallback_reason": fallback_reason,
+        "pii_redacted_count": int(res["pii_redacted_count"]),
+        "redaction_summary": res["redaction_summary"],
+        "redacted_input": res["redacted_input"],
+        "extracted_terms": res.get("extracted_terms", []),
+        "response_text": adapted_text,
+        "combined_guidance": combined_guidance,
+        "questions_for_doctor": merged_questions,
+        "doctor_visit_summary": visit_summary,
+        "citations": res.get("citations", []),
+        "nearest_center": nearest_center,
+        "nearest_verified_centers": centers_list,
+        "disclaimer": res["disclaimer"],
+    }
+
+
+@app.post("/api/v1/explain", response_model=ExplainResponse, tags=["Medical Clarity"])
+@limiter.limit("15/hour")
+def explain_medical_text(request: Request, payload: ExplainRequest) -> ExplainResponse:
+    t0 = time.perf_counter()
+    out = _run_explain_pipeline(
+        payload.text,
+        domain=payload.domain,
+        language=payload.language,
+        detail_level=payload.detail_level,
+        governorate=payload.governorate,
+        use_llm=payload.use_llm,
+        force_document_mode=False,
+    )
     elapsed_ms = round((time.perf_counter() - t0) * 1000.0, 1)
     logger.info(
         "endpoint=/api/v1/explain status=%s mode=%s lang=%s domain=%s pii_redacted=%d latency_ms=%.1f",
-        res["safety_status"],
-        res["generation_mode"],
+        out["safety_status"],
+        out["generation_mode"],
         payload.language,
-        domain_resolved,
-        int(res["pii_redacted_count"]),
+        out["domain_resolved"],
+        out["pii_redacted_count"],
         elapsed_ms,
     )
+    return ExplainResponse(**out)
 
-    return ExplainResponse(
-        safety_status=res["safety_status"],
-        language=payload.language,
-        domain_resolved=domain_resolved,
-        detail_level=payload.detail_level,
-        generation_mode=res["generation_mode"],
-        fallback_reason=fallback_reason,
-        pii_redacted_count=int(res["pii_redacted_count"]),
-        redaction_summary=res["redaction_summary"],
-        redacted_input=res["redacted_input"],
-        extracted_terms=res.get("extracted_terms", []),
-        response_text=adapted_text,
-        combined_guidance=combined_guidance,
-        questions_for_doctor=merged_questions,
-        doctor_visit_summary=visit_summary,
-        citations=res.get("citations", []),
-        nearest_center=nearest_center,
-        nearest_verified_centers=centers_list,
-        disclaimer=res["disclaimer"],
-    )
+
+# ---------------------------------------------------------------------------
+# 2b. POST /api/v1/explain-file (Zero-Retention In-Memory PDF & Image Extractor)
+# ---------------------------------------------------------------------------
+
+
+@app.post("/api/v1/explain-file", response_model=ExplainFileResponse, tags=["Medical Clarity"])
+@limiter.limit("5/hour")
+async def explain_medical_file(
+    request: Request,
+    file: UploadFile = File(...),
+    domain: ExplainDomain = Form(default="auto"),
+    language: LanguageCode = Form(default="ar"),
+    detail_level: DetailLevel = Form(default="simple"),
+    governorate: str | None = Form(default=None),
+    use_llm: bool = Form(default=True),
+) -> ExplainFileResponse:
+    t0 = time.perf_counter()
+    chunks: list[bytes] = []
+    total_read = 0
+    file_bytes: bytes | None = None
+    extracted_text: str | None = None
+
+    try:
+        # Read strictly in RAM in bounded chunks, aborting immediately if > 5 MB
+        while True:
+            chunk = await file.read(262_144)
+            if not chunk:
+                break
+            total_read += len(chunk)
+            if total_read > MAX_FILE_BYTES:
+                msg = (
+                    "حجم الملف يتجاوز الحد الأقصى المسموح به (5 ميجابايت)."
+                    if language == "ar"
+                    else "File size exceeds the maximum allowed limit of 5 MB."
+                )
+                raise HTTPException(status_code=413, detail=msg)
+            chunks.append(chunk)
+
+        file_bytes = b"".join(chunks)
+        chunks.clear()
+
+        # Local in-memory text extraction ONLY (NEVER sends raw PDF/image to external vision APIs)
+        ext = extract_text_from_bytes(file_bytes, language=language)
+        extracted_text = ext["extracted_text"]
+
+        # Pass immediately into privacy-first pipeline (`scrub_pii()` runs FIRST; raw text never returned)
+        out = _run_explain_pipeline(
+            extracted_text,
+            domain=domain,
+            language=language,
+            detail_level=detail_level,
+            governorate=governorate,
+            use_llm=use_llm,
+            force_document_mode=True,
+        )
+        file_meta = {
+            "source_type": ext["source_type"],
+            "pages_processed": ext["pages_processed"],
+            "extracted_char_count": ext["extracted_char_count"],
+            "extraction_ms": ext["extraction_ms"],
+        }
+
+        elapsed_ms = round((time.perf_counter() - t0) * 1000.0, 1)
+        logger.info(
+            "endpoint=/api/v1/explain-file source_type=%s pages=%d status=%s mode=%s lang=%s pii_redacted=%d latency_ms=%.1f",
+            file_meta["source_type"],
+            file_meta["pages_processed"],
+            out["safety_status"],
+            out["generation_mode"],
+            language,
+            out["pii_redacted_count"],
+            elapsed_ms,
+        )
+        return ExplainFileResponse(**out, file_extraction=file_meta)
+    finally:
+        chunks.clear()
+        file_bytes = None
+        extracted_text = None
+        await file.close()
 
 
 # ---------------------------------------------------------------------------

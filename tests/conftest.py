@@ -15,7 +15,7 @@ def pytest_collection_modifyitems(items: list[pytest.Item]) -> None:
         fname = item.path.name
         if fname == "test_knowledge_base.py":
             return (0, fname)
-        if fname in {"test_app.py", "test_backend_api.py"}:
+        if fname in {"test_app.py", "test_backend_api.py", "test_explain_file.py"}:
             return (2, fname)
         return (1, fname)
 

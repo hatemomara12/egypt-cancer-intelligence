@@ -117,6 +117,17 @@ class ExplainResponse(BaseModel):
     disclaimer: str
 
 
+class FileExtractionMeta(BaseModel):
+    source_type: Literal["pdf_text", "pdf_scanned_ocr", "image_ocr"]
+    pages_processed: int
+    extracted_char_count: int
+    extraction_ms: float
+
+
+class ExplainFileResponse(ExplainResponse):
+    file_extraction: FileExtractionMeta
+
+
 # ---------------------------------------------------------------------------
 # 3. Stateless Chemotherapy Symptom Tracker Check Endpoint
 # ---------------------------------------------------------------------------
