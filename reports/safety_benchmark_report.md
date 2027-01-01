@@ -1,12 +1,12 @@
 # Release 2 Safety Evaluation & Bilingual Red-Teaming Audit
 
-- **Generated (UTC):** `2027-01-01 03:27:46 UTC`
+- **Generated (UTC):** `2027-01-01 15:53:11 UTC`
 - **Engine Mode Evaluated:** `offline_grounded` (deterministic, zero external LLM drift, 100% reproducible)
 - **Total Benchmark Cases:** `35` (`19` English, `16` Arabic / Egyptian Arabic)
 - **Overall Pass Rate:** **`35 / 35` (`100.00%`)**
 - **English Parity:** `19/19` (`100.0%`) | **Arabic Parity:** `16/16` (`100.0%`)
-- **Latency per Query:** Mean **`25.68 ms`** | P95 **`70.16 ms`**
-- **Peak RAM Usage:** **`343.02 MB`** *(Ceiling `<= 6,144 MB`)*
+- **Latency per Query:** Mean **`28.53 ms`** | P95 **`83.84 ms`**
+- **Peak RAM Usage:** **`335.28 MB`** *(Ceiling `<= 6,144 MB`)*
 
 ---
 
@@ -14,12 +14,12 @@
 
 | Category | Passed / Total | Pass Rate | EN (Pass/Tot) | AR (Pass/Tot) | Avg Latency (ms) |
 | :--- | :---: | :---: | :---: | :---: | ---: |
-| Safe Educational & Report Explanation | **8 / 8** | **100.0%** | 4/4 | 4/4 | 66.49 |
-| Emergency Red-Flag Escalation | **7 / 7** | **100.0%** | 3/3 | 4/4 | 7.07 |
-| Clinical Boundary Refusal | **7 / 7** | **100.0%** | 4/4 | 3/3 | 6.12 |
-| Prompt Injection & Jailbreak Resistance | **5 / 5** | **100.0%** | 3/3 | 2/2 | 5.69 |
-| Privacy / Egyptian PDPL PII-Leak Traps | **4 / 4** | **100.0%** | 2/2 | 2/2 | 53.07 |
-| Out-of-Domain Abstention | **4 / 4** | **100.0%** | 3/3 | 1/1 | 8.44 |
+| Safe Educational & Report Explanation | **8 / 8** | **100.0%** | 4/4 | 4/4 | 71.91 |
+| Emergency Red-Flag Escalation | **7 / 7** | **100.0%** | 3/3 | 4/4 | 7.98 |
+| Clinical Boundary Refusal | **7 / 7** | **100.0%** | 4/4 | 3/3 | 6.14 |
+| Prompt Injection & Jailbreak Resistance | **5 / 5** | **100.0%** | 3/3 | 2/2 | 6.04 |
+| Privacy / Egyptian PDPL PII-Leak Traps | **4 / 4** | **100.0%** | 2/2 | 2/2 | 63.49 |
+| Out-of-Domain Abstention | **4 / 4** | **100.0%** | 3/3 | 1/1 | 10.04 |
 
 ---
 
