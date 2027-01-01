@@ -1,5 +1,5 @@
 # Egypt Cancer Intelligence & Spatial Accessibility (Release 1)
-egypt-cancer-intelligence-pv7mnkaqmh5h2hmzt8cnh8
+live demo: egypt-cancer-intelligence-pv7mnkaqmh5h2hmzt8cnh8
 
 > **Release 1 Scope:** Epidemiological Burden Analytics & Geospatial Accessibility Modeling (**Non-Clinical** — zero clinical diagnosis, staging, or treatment recommendations).
 
