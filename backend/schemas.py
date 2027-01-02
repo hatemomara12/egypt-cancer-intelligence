@@ -96,6 +96,13 @@ class CenterSummaryItem(BaseModel):
     dominant_facility_pop_share_pct: float | None = None
 
 
+class StageTimingsMs(BaseModel):
+    ocr_ms: float = 0.0
+    scrub_ms: float = 0.0
+    llm_ms: float = 0.0
+    total_ms: float = 0.0
+
+
 class ExplainResponse(BaseModel):
     safety_status: str
     language: LanguageCode
@@ -115,6 +122,7 @@ class ExplainResponse(BaseModel):
     nearest_center: CenterSummaryItem | None = None
     nearest_verified_centers: list[CenterSummaryItem] = Field(default_factory=list)
     disclaimer: str
+    timings_ms: StageTimingsMs | None = None
 
 
 class FileExtractionMeta(BaseModel):
@@ -126,6 +134,35 @@ class FileExtractionMeta(BaseModel):
 
 class ExplainFileResponse(ExplainResponse):
     file_extraction: FileExtractionMeta
+
+
+class ComparedBiomarkerItem(BaseModel):
+    term: str
+    category: str
+    unit: str
+    older_value: float
+    newer_value: float
+    delta: float
+    percent_change: float
+    older_status: Literal["low", "normal", "high"]
+    newer_status: Literal["low", "normal", "high"]
+    trend: Literal["improved", "worsened", "stable", "changed"]
+    reference_range: str
+    plain_note: str
+
+
+class CompareResponse(BaseModel):
+    safety_status: str
+    language: LanguageCode
+    generation_mode: Literal["offline_grounded", "gemini_grounded"]
+    pii_redacted_count: int
+    redaction_summary: dict[str, int]
+    matched_count: int
+    comparisons: list[ComparedBiomarkerItem]
+    summary_text: str
+    questions_for_doctor: list[str]
+    disclaimer: str
+    timings_ms: StageTimingsMs | None = None
 
 
 # ---------------------------------------------------------------------------

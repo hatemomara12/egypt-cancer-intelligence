@@ -1,0 +1,27 @@
+# Keep Docker build context lean and free of secrets or large raw files
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+.streamlit/
+frontend/
+app/
+tests/
+scripts/
+supabase/
+docs/
+data/raw/
+data/synthetic_reports/
+data/evaluation/
+data/processed/*.gpkg
+data/processed/*.geojson
+data/processed/*.parquet
+!data/processed/analytics_spatial_access_national.parquet
+reports/figures/
+reports/*.xlsx
+reports/*.md

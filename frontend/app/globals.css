@@ -5,15 +5,79 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #f8fafc;
+    background-color: #f7fafc;
     color: #0f172a;
   }
 
   body {
-    background-color: #f8fafc;
+    background-color: #f7fafc;
+    background-image: radial-gradient(
+      68% 420px at 50% 0%,
+      rgba(13, 148, 136, 0.055) 0%,
+      rgba(247, 250, 252, 0) 75%
+    );
+    background-repeat: no-repeat;
     color: #0f172a;
     -webkit-font-smoothing: antialiased;
   }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pacs-laser-sweep {
+  0% {
+    top: 4%;
+  }
+  50% {
+    top: 90%;
+  }
+  100% {
+    top: 4%;
+  }
+}
+
+.pacs-laser-beam {
+  animation: pacs-laser-sweep 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pacs-laser-beam {
+    animation: none;
+    top: 48%;
+  }
+}
+
+/* Senior-Friendly Large Text & High Contrast Accessibility Mode («خط كبير ومريح») */
+html[data-senior-mode="true"] {
+  font-size: 118%;
+  overflow-x: clip;
+}
+
+@media (min-width: 768px) {
+  html[data-senior-mode="true"] {
+    font-size: 120%;
+  }
+}
+
+html[data-senior-mode="true"] body {
+  line-height: 1.72;
+  overflow-x: clip;
+}
+
+html[data-senior-mode="true"] .text-slate-500 {
+  color: #334155 !important;
+}
+
+html[data-senior-mode="true"] .text-slate-600 {
+  color: #1e293b !important;
+}
+
+html[data-senior-mode="true"] main button,
+html[data-senior-mode="true"] main input:not([type="checkbox"]),
+html[data-senior-mode="true"] main select {
+  min-height: 48px;
 }
 
 @media print {
@@ -22,5 +86,6 @@
   }
   body {
     background: #ffffff !important;
+    background-image: none !important;
   }
 }

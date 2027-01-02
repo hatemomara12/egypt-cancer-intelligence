@@ -1,3 +1,5 @@
+import { compressImageIfNeeded } from "@/lib/imageCompress";
+
 export type Language = "ar" | "en";
 export type ExplainDomain = "auto" | "general" | "oncology";
 export type DetailLevel = "simple" | "detailed";
@@ -88,6 +90,13 @@ export interface FileExtractionMeta {
   extraction_ms: number;
 }
 
+export interface StageTimingsMs {
+  ocr_ms: number;
+  scrub_ms: number;
+  llm_ms: number;
+  total_ms: number;
+}
+
 export interface ExplainResponse {
   safety_status: string;
   language: Language;
@@ -108,6 +117,36 @@ export interface ExplainResponse {
   nearest_verified_centers: CenterSummaryItem[];
   disclaimer: string;
   file_extraction?: FileExtractionMeta;
+  timings_ms?: StageTimingsMs | null;
+}
+
+export interface ComparedBiomarkerItem {
+  term: string;
+  category: string;
+  unit: string;
+  older_value: number;
+  newer_value: number;
+  delta: number;
+  percent_change: number;
+  older_status: "low" | "normal" | "high";
+  newer_status: "low" | "normal" | "high";
+  trend: "improved" | "worsened" | "stable" | "changed";
+  reference_range: string;
+  plain_note: string;
+}
+
+export interface CompareResponse {
+  safety_status: string;
+  language: Language;
+  generation_mode: "offline_grounded" | "gemini_grounded";
+  pii_redacted_count: number;
+  redaction_summary: Record<string, number>;
+  matched_count: number;
+  comparisons: ComparedBiomarkerItem[];
+  summary_text: string;
+  questions_for_doctor: string[];
+  disclaimer: string;
+  timings_ms?: StageTimingsMs | null;
 }
 
 export interface ChemoCheckRequest {
@@ -263,14 +302,14 @@ function friendlyErrorMessage(status: number, serverDetail: string | undefined, 
   }
   if (status === 502 || status === 503 || status === 504) {
     return lang === "ar"
-      ? "تعذّر الوصول إلى خادم وضوح الخلفي أو استغرق التحليل وقتاً أطول من المعتاد. يرجى التأكد من تشغيل FastAPI على المنفذ 8000 ثم إعادة المحاولة."
-      : "Could not reach the Wodouh backend or the request timed out. Please confirm FastAPI is running on port 8000 and try again.";
+      ? "استغرق تحليل التقرير وقتاً أطول من المعتاد أو الخدمة مشغولة حالياً. يُرجى المحاولة مرة أخرى بعد لحظات."
+      : "Analysis took longer than expected or the service is temporarily busy. Please try again in a moment.";
   }
   return (
     serverDetail ||
     (lang === "ar"
-      ? "حدث خطأ أثناء الاتصال بالخادم. يرجى التأكد من تشغيل خادم وضوح والمحاولة مرة أخرى."
-      : "Unable to complete the request. Please verify the Wodouh API server is running and try again.")
+      ? "تعذّر إتمام الطلب حالياً. يُرجى المحاولة مرة أخرى بعد قليل."
+      : "Unable to complete the request right now. Please try again shortly.")
   );
 }
 
@@ -281,8 +320,8 @@ async function requestJson<T>(url: string, init: RequestInit, lang: Language): P
   } catch {
     throw new ApiError(
       lang === "ar"
-        ? "تعذّر الاتصال بخادم وضوح. يرجى التأكد من تشغيل الـ API المحلي أو التحقق من الإنترنت."
-        : "Network error: Could not reach the Wodouh API server.",
+        ? "تعذّر الاتصال بالخدمة حالياً. يُرجى التحقق من اتصالك بالإنترنت والمحاولة مرة أخرى."
+        : "Connection error: Please check your internet connection and try again.",
       0
     );
   }
@@ -343,8 +382,9 @@ export async function explainFile(params: {
   governorate?: string | null;
   use_llm?: boolean;
 }): Promise<ExplainResponse> {
+  const { file: uploadFile } = await compressImageIfNeeded(params.file, 1500, 0.85);
   const form = new FormData();
-  form.append("file", params.file);
+  form.append("file", uploadFile);
   form.append("domain", params.domain);
   form.append("language", params.language);
   form.append("detail_level", params.detail_level);
@@ -354,7 +394,68 @@ export async function explainFile(params: {
   form.append("use_llm", String(params.use_llm ?? true));
 
   return requestJson<ExplainResponse>(
-    `${API_BASE_URL}/api/v1/explain-file`,
+    `${API_BASE_URL}/api/v1/explain/file`,
+    { method: "POST", body: form },
+    params.language
+  );
+}
+
+export async function explainFiles(params: {
+  files: File[];
+  domain: ExplainDomain;
+  language: Language;
+  detail_level: DetailLevel;
+  governorate?: string | null;
+  use_llm?: boolean;
+}): Promise<ExplainResponse> {
+  const form = new FormData();
+  for (const rawFile of params.files.slice(0, 3)) {
+    const { file: uploadFile } = await compressImageIfNeeded(rawFile, 1500, 0.85);
+    form.append("files", uploadFile);
+  }
+  form.append("domain", params.domain);
+  form.append("language", params.language);
+  form.append("detail_level", params.detail_level);
+  if (params.governorate) {
+    form.append("governorate", params.governorate);
+  }
+  form.append("use_llm", String(params.use_llm ?? true));
+
+  return requestJson<ExplainResponse>(
+    `${API_BASE_URL}/api/v1/explain/files`,
+    { method: "POST", body: form },
+    params.language
+  );
+}
+
+export async function compareReports(params: {
+  olderFile?: File | null;
+  newerFile?: File | null;
+  olderText?: string | null;
+  newerText?: string | null;
+  language: Language;
+  use_llm?: boolean;
+}): Promise<CompareResponse> {
+  const form = new FormData();
+  if (params.olderFile) {
+    const { file: compOld } = await compressImageIfNeeded(params.olderFile, 1500, 0.85);
+    form.append("older_file", compOld);
+  } else if (params.olderText?.trim()) {
+    form.append("older_text", params.olderText.trim());
+  }
+
+  if (params.newerFile) {
+    const { file: compNew } = await compressImageIfNeeded(params.newerFile, 1500, 0.85);
+    form.append("newer_file", compNew);
+  } else if (params.newerText?.trim()) {
+    form.append("newer_text", params.newerText.trim());
+  }
+
+  form.append("language", params.language);
+  form.append("use_llm", String(params.use_llm ?? true));
+
+  return requestJson<CompareResponse>(
+    `${API_BASE_URL}/api/v1/compare`,
     { method: "POST", body: form },
     params.language
   );

@@ -38,7 +38,7 @@ export function QuickGlossary() {
           <div className="flex items-center gap-2 text-[#0D9488]">
             <BookMarked className="h-5 w-5" />
             <span className="text-xs font-bold uppercase tracking-wide">
-              {lang === "ar" ? "قاموس طبي فوري (بدون ذكاء اصطناعي)" : "Instant Medical Glossary (Zero-LLM)"}
+              {lang === "ar" ? "قاموس طبي مبسّط" : "Quick Medical Glossary"}
             </span>
           </div>
           <h2 className="mt-1 text-xl font-bold text-[#1E3A5F]">

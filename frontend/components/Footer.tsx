@@ -21,8 +21,8 @@ export function Footer() {
               <Lock className="h-3.5 w-3.5 shrink-0 text-[#059669]" />
               <span>
                 {lang === "ar"
-                  ? "خصوصية تامة (صفر احتفاظ بالبيانات): يتم إخفاء البيانات الشخصية تلقائياً قبل المعالجة، ولا يتم حفظ أي ملفات أو نصوص على الخادم."
-                  : "Zero-Retention Privacy (Egyptian PDPL): Personal identifiers are redacted automatically before processing; zero files or medical texts are stored on the server."}
+                  ? "خصوصية تامة: يتم إخفاء البيانات الشخصية تلقائياً قبل التحليل، ولا يتم حفظ أي ملفات أو نصوص طبية."
+                  : "Complete Privacy: Personal identifiers are hidden automatically before analysis; zero medical files or texts are ever stored."}
               </span>
             </p>
           </div>
@@ -31,10 +31,10 @@ export function Footer() {
             href="https://github.com/hatemomara12/egypt-cancer-intelligence"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 self-start rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:border-[#0D9488] hover:text-[#0D9488] transition-colors md:self-center"
+            className="inline-flex items-center gap-1 self-start text-[11px] font-medium text-slate-400 hover:text-[#0F766E] transition-colors md:self-center"
           >
-            <span>GitHub Open Source</span>
-            <ExternalLink className="h-3.5 w-3.5" />
+            <span>GitHub</span>
+            <ExternalLink className="h-3 w-3" />
           </a>
         </div>
       </div>

@@ -13,9 +13,11 @@ STRICT PRIVACY & MEMORY GUARANTEES:
 from __future__ import annotations
 
 import io
+import logging
 import os
 import re
 import sys
+import threading
 import time
 from functools import lru_cache
 from pathlib import Path
@@ -35,12 +37,13 @@ from PIL import Image
 
 MAX_FILE_BYTES = 5 * 1024 * 1024  # 5 MB hard ceiling
 MAX_PDF_PAGES = 5
-MAX_IMAGE_DIM = 2000
-SCAN_DPI = 160  # Bounded 150–180 DPI for crisp OCR under low RAM
+MAX_IMAGE_DIM = 1600  # Server-side safety cap for fast, crisp CPU RapidOCR
+SCAN_DPI = 150  # Bounded 150 DPI for fast crisp OCR under low RAM
 MIN_EMBEDDED_PDF_CHARS = 25
 MIN_READABLE_REPORT_CHARS = 10
 
 _READABLE_CHAR_RE = re.compile(r"[A-Za-z0-9\u0621-\u064A]")
+_logger = logging.getLogger("wodouh.ocr")
 
 
 def detect_magic_file_type(file_bytes: bytes) -> str | None:
@@ -60,14 +63,30 @@ def detect_magic_file_type(file_bytes: bytes) -> str | None:
 
 @lru_cache(maxsize=1)
 def _get_rapid_ocr() -> Any:
-    """Lazy-load RapidOCR singleton only on first image or scanned-PDF OCR request."""
+    """Cached RapidOCR singleton (pre-warmed on server startup or lazily on first OCR call)."""
     from rapidocr_onnxruntime import RapidOCR
 
     return RapidOCR()
 
 
+def warmup_rapid_ocr_background() -> None:
+    """Pre-warm RapidOCR in a non-blocking daemon thread so the first upload has zero cold-start delay."""
+    if os.getenv("PYTEST_CURRENT_TEST") or os.getenv("DISABLE_OCR_WARMUP", "0").strip() == "1":
+        return
+
+    def _runner() -> None:
+        t0 = time.perf_counter()
+        try:
+            _get_rapid_ocr()
+            _logger.info("RapidOCR pre-warmed in %.1f ms", (time.perf_counter() - t0) * 1000.0)
+        except Exception:
+            _logger.warning("RapidOCR background pre-warm skipped; will lazy-load on first OCR request.")
+
+    threading.Thread(target=_runner, name="wodouh-ocr-warmup", daemon=True).start()
+
+
 def _downscale_rgb_image(img: Image.Image) -> Image.Image:
-    """Convert to fresh RGB (stripping EXIF metadata) and cap max dimension at 2000px."""
+    """Convert to fresh RGB (stripping EXIF metadata) and cap max dimension at 1600px."""
     rgb = img.convert("RGB")
     w, h = rgb.size
     max_side = max(w, h)

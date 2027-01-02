@@ -1,8 +1,8 @@
 # Data Dictionary & Raw Data Audit — Egypt Cancer Intelligence (Release 1)
 
-- **Audit Timestamp (UTC):** `2027-01-01 17:30:34 UTC`
+- **Audit Timestamp (UTC):** `2027-01-02 03:10:56 UTC`
 - **Raw Directory Audited:** `data/raw/` (strictly read-only)
-- **Peak Process Memory Usage:** `317.38 MB` (Ceiling: `<= 6,144 MB`)
+- **Peak Process Memory Usage:** `318.69 MB` (Ceiling: `<= 6,144 MB`)
 - **Physical Files Discovered:** `13`
 
 ## 1. Source Bucket Overview

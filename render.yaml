@@ -1,0 +1,16 @@
+# Render Blueprint — Wodouh (وضوح) FastAPI Backend (Free Tier)
+# Docs: https://docs.render.com/blueprint-spec
+services:
+  - type: web
+    name: wodouh-medical-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://your-wodouh-app.vercel.app,http://localhost:3000,http://127.0.0.1:3000
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DISABLE_RATE_LIMIT
+        value: "0"

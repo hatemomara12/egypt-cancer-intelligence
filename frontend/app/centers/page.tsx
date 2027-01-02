@@ -22,6 +22,18 @@ export default function CentersDirectoryPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
+  // Honor `?gov=<Governorate>` deep links from Atlas "My Governorate" spotlight
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const govParam = new URLSearchParams(window.location.search).get("gov");
+    if (govParam) {
+      const matched = EGYPT_GOVERNORATES.find(
+        (g) => g.en.toLowerCase() === govParam.trim().toLowerCase() || g.ar === govParam.trim()
+      );
+      if (matched) setGovernorate(matched.en);
+    }
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     async function load() {
@@ -47,29 +59,35 @@ export default function CentersDirectoryPage() {
   }, [governorate, facilityType, lang]);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 space-y-6">
+    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 space-y-6">
       <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-bold text-[#1E3A5F]">
+          <span className="mb-2 inline-flex items-center gap-1.5 rounded-full border border-teal-200 bg-[#F0FDFA] px-3 py-1 text-[11px] font-bold text-[#0F766E]">
+            <MapPin className="h-3.5 w-3.5" />
+            <span className="tabular-nums">
+              {lang === "ar" ? "28 مركزاً موثّقاً مكانياً · 20 محافظة" : "28 Spatially Verified Hubs · 20 Governorates"}
+            </span>
+          </span>
+          <h1 className="text-2xl sm:text-3xl font-extrabold text-[#0F172A]">
             {lang === "ar" ? "دليل مراكز الأورام الموثّقة في مصر" : "Verified Egypt Oncology Centers Directory"}
           </h1>
-          <p className="mt-1 text-sm text-slate-600">
+          <p className="mt-1 text-sm text-[#475569]">
             {lang === "ar"
               ? "28 مركز أورام نشطاً موثّقاً مكانياً عبر 20 محافظة، مع تحديد تلقائي لأقرب مركز للمحافظات غير المغطاة."
               : "28 spatially verified active oncology centers across 20 governorates, with automatic nearest-hub guidance for underserved governorates."}
           </p>
         </div>
 
-        {/* Compact Egypt Emergency Numbers Card */}
-        <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-red-200 bg-red-50/70 px-4 py-2.5 text-xs">
-          <PhoneCall className="h-4 w-4 text-[#DC2626]" />
-          <span className="font-bold text-[#DC2626]">
+        {/* Compact Clinical Light Egypt Emergency Numbers Card */}
+        <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-rose-200 bg-[#FFF1F2] px-4 py-2.5 text-xs shadow-sm">
+          <PhoneCall className="h-4 w-4 text-[#E11D48]" />
+          <span className="font-bold text-[#E11D48]">
             {lang === "ar" ? "طوارئ مصر:" : "Egypt Emergency:"}
           </span>
-          <a href="tel:123" className="rounded-lg bg-white px-2.5 py-1 font-bold text-[#DC2626] border border-red-200">
+          <a href="tel:123" className="rounded-lg bg-[#E11D48] px-2.5 py-1 font-bold text-white tabular-nums hover:bg-rose-700">
             {lang === "ar" ? "الإسعاف 123" : "Ambulance 123"}
           </a>
-          <a href="tel:105" className="rounded-lg bg-white px-2.5 py-1 font-bold text-[#1E3A5F] border border-slate-200">
+          <a href="tel:105" className="rounded-lg border border-slate-200 bg-white px-2.5 py-1 font-bold text-[#0F172A] tabular-nums hover:bg-slate-50">
             {lang === "ar" ? "وزارة الصحة 105" : "MOH 105"}
           </a>
         </div>
