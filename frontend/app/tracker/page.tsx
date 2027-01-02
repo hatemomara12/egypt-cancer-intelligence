@@ -24,7 +24,7 @@ import {
   ChevronUp,
 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import { useAuth } from "@/context/AuthContext";
+import { localizeAuthError, useAuth } from "@/context/AuthContext";
 import { useToast } from "@/context/ToastContext";
 import {
   checkChemoEntry,
@@ -94,6 +94,7 @@ export default function ChemoTrackerPage() {
     signInWithOtp,
     signInWithPassword,
     signUpWithPassword,
+    resetPasswordForEmail,
     signOut,
   } = useAuth();
 
@@ -115,7 +116,7 @@ export default function ChemoTrackerPage() {
   const [cloudNotice, setCloudNotice] = useState<string | null>(null);
   const [cloudError, setCloudError] = useState<string | null>(null);
   const [syncPanelOpen, setSyncPanelOpen] = useState(false);
-  const [authMode, setAuthMode] = useState<"otp" | "signin" | "signup">("otp");
+  const [authMode, setAuthMode] = useState<"otp" | "signin" | "signup" | "forgot">("otp");
   const [authEmail, setAuthEmail] = useState("");
   const [authPassword, setAuthPassword] = useState("");
   const [pdplConsent, setPdplConsent] = useState(false);
@@ -126,6 +127,16 @@ export default function ChemoTrackerPage() {
 
   useEffect(() => {
     setLocalLogs(readLocalLogs());
+    if (typeof window !== "undefined") {
+      const authParam = new URLSearchParams(window.location.search).get("auth");
+      if (authParam === "forgot") {
+        setSyncPanelOpen(true);
+        setAuthMode("forgot");
+      } else if (authParam === "signin") {
+        setSyncPanelOpen(true);
+        setAuthMode("signin");
+      }
+    }
   }, []);
 
   const refreshCloudLogs = useCallback(async () => {
@@ -186,6 +197,31 @@ export default function ChemoTrackerPage() {
     setCloudError(null);
     setCloudNotice(null);
 
+    if (!authEmail.trim()) {
+      setCloudError(lang === "ar" ? "يرجى إدخال بريد إلكتروني صحيح." : "Please enter a valid email address.");
+      return;
+    }
+
+    if (authMode === "forgot") {
+      setCloudBusy(true);
+      try {
+        const res = await resetPasswordForEmail(authEmail);
+        if (res.error) {
+          setCloudError(localizeAuthError(res.error, lang));
+        } else {
+          const msg =
+            lang === "ar"
+              ? "تم إرسال رابط إعادة تعيين كلمة المرور إلى بريدك الإلكتروني، يرجى مراجعة البريد الوارد أو الرسائل غير المرغوب فيها (Spam)."
+              : "A password reset link has been sent to your email. Please check your inbox or spam folder.";
+          setCloudNotice(msg);
+          showToast(msg, "success");
+        }
+      } finally {
+        setCloudBusy(false);
+      }
+      return;
+    }
+
     if (!pdplConsent) {
       setCloudError(
         lang === "ar"
@@ -194,17 +230,13 @@ export default function ChemoTrackerPage() {
       );
       return;
     }
-    if (!authEmail.trim()) {
-      setCloudError(lang === "ar" ? "يرجى إدخال بريد إلكتروني صحيح." : "Please enter a valid email address.");
-      return;
-    }
 
     setCloudBusy(true);
     try {
       if (authMode === "otp") {
         const res = await signInWithOtp(authEmail);
         if (res.error) {
-          setCloudError(res.error);
+          setCloudError(localizeAuthError(res.error, lang));
         } else {
           const msg =
             lang === "ar"
@@ -222,7 +254,7 @@ export default function ChemoTrackerPage() {
         }
         const res = await signInWithPassword(authEmail, authPassword);
         if (res.error) {
-          setCloudError(res.error);
+          setCloudError(localizeAuthError(res.error, lang));
         } else {
           showToast(lang === "ar" ? "تم تسجيل الدخول وتفعيل المزامنة السحابية." : "Signed in — cloud sync active.");
         }
@@ -235,7 +267,7 @@ export default function ChemoTrackerPage() {
         }
         const res = await signUpWithPassword(authEmail, authPassword);
         if (res.error) {
-          setCloudError(res.error);
+          setCloudError(localizeAuthError(res.error, lang));
         } else {
           const msg =
             lang === "ar"
@@ -584,37 +616,61 @@ export default function ChemoTrackerPage() {
               className="overflow-hidden rounded-2xl border border-teal-200/80 bg-white/95 p-4 shadow-sm space-y-3"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <p className="text-xs font-bold text-[#1E3A5F]">
-                  {lang === "ar"
-                    ? "تفعيل المزامنة السحابية الاختيارية (لسجل الأعراض فقط)"
-                    : "Enable Optional Cloud Sync (Symptom Logs Only)"}
+                <p className="text-xs font-bold text-[#0F172A]">
+                  {authMode === "forgot"
+                    ? lang === "ar"
+                      ? "إعادة تعيين كلمة المرور"
+                      : "Reset Your Password"
+                    : lang === "ar"
+                      ? "تفعيل المزامنة السحابية الاختيارية (لسجل الأعراض فقط)"
+                      : "Enable Optional Cloud Sync (Symptom Logs Only)"}
                 </p>
                 <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-[11px] font-semibold">
                   <button
                     type="button"
-                    onClick={() => setAuthMode("otp")}
-                    className={`rounded-md px-2.5 py-1 ${authMode === "otp" ? "bg-[#0D9488] text-white" : "text-slate-600"}`}
+                    onClick={() => {
+                      setAuthMode("otp");
+                      setCloudError(null);
+                      setCloudNotice(null);
+                    }}
+                    className={`rounded-md px-2.5 py-1 ${authMode === "otp" ? "bg-[#0F766E] text-white" : "text-slate-600"}`}
                   >
                     {lang === "ar" ? "رابط سريع بالبريد" : "Magic Link"}
                   </button>
                   <button
                     type="button"
-                    onClick={() => setAuthMode("signin")}
-                    className={`rounded-md px-2.5 py-1 ${authMode === "signin" ? "bg-[#0D9488] text-white" : "text-slate-600"}`}
+                    onClick={() => {
+                      setAuthMode("signin");
+                      setCloudError(null);
+                      setCloudNotice(null);
+                    }}
+                    className={`rounded-md px-2.5 py-1 ${authMode === "signin" || authMode === "forgot" ? "bg-[#0F766E] text-white" : "text-slate-600"}`}
                   >
                     {lang === "ar" ? "دخول بكلمة مرور" : "Sign In"}
                   </button>
                   <button
                     type="button"
-                    onClick={() => setAuthMode("signup")}
-                    className={`rounded-md px-2.5 py-1 ${authMode === "signup" ? "bg-[#0D9488] text-white" : "text-slate-600"}`}
+                    onClick={() => {
+                      setAuthMode("signup");
+                      setCloudError(null);
+                      setCloudNotice(null);
+                    }}
+                    className={`rounded-md px-2.5 py-1 ${authMode === "signup" ? "bg-[#0F766E] text-white" : "text-slate-600"}`}
                   >
                     {lang === "ar" ? "حساب جديد" : "Sign Up"}
                   </button>
                 </div>
               </div>
 
-              <div className="grid gap-2.5 sm:grid-cols-2">
+              {authMode === "forgot" && (
+                <p className="text-xs text-slate-600 leading-relaxed">
+                  {lang === "ar"
+                    ? "أدخل بريدك الإلكتروني المسجّل وسنرسل لك رابطاً آمناً لاختيار كلمة مرور جديدة."
+                    : "Enter your registered email address and we will send you a secure link to choose a new password."}
+                </p>
+              )}
+
+              <div className={`grid gap-2.5 ${authMode === "signin" || authMode === "signup" ? "sm:grid-cols-2" : ""}`}>
                 <input
                   type="email"
                   required
@@ -623,7 +679,7 @@ export default function ChemoTrackerPage() {
                   placeholder={lang === "ar" ? "البريد الإلكتروني" : "Email address"}
                   className="w-full rounded-xl border border-slate-200 px-3 py-2 text-xs text-slate-800 focus:border-[#0D9488] focus:outline-none"
                 />
-                {authMode !== "otp" && (
+                {(authMode === "signin" || authMode === "signup") && (
                   <input
                     type="password"
                     required
@@ -636,40 +692,75 @@ export default function ChemoTrackerPage() {
                 )}
               </div>
 
-              <label className="flex items-start gap-2 text-[11px] text-slate-700 leading-relaxed cursor-pointer">
-                <input
-                  type="checkbox"
-                  checked={pdplConsent}
-                  onChange={(e) => setPdplConsent(e.target.checked)}
-                  className="mt-0.5 h-3.5 w-3.5 rounded border-slate-300 text-[#0D9488] focus:ring-[#0D9488]"
-                />
-                <span>
-                  {lang === "ar"
-                    ? "أوافق طوعاً على حفظ سجل أعراض الكيماوي فقط في حسابي الخاص (دون حفظ أي تقارير طبية)، وأعلم أنني أستطيع حذفه نهائياً في أي وقت."
-                    : "I voluntarily consent to storing only my chemotherapy symptom logs in my private account (medical reports are never stored), and I can permanently erase all data anytime."}
-                </span>
-              </label>
+              {authMode !== "forgot" && (
+                <label className="flex items-start gap-2 text-[11px] text-slate-700 leading-relaxed cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={pdplConsent}
+                    onChange={(e) => setPdplConsent(e.target.checked)}
+                    className="mt-0.5 h-3.5 w-3.5 rounded border-slate-300 text-[#0D9488] focus:ring-[#0D9488]"
+                  />
+                  <span>
+                    {lang === "ar"
+                      ? "أوافق طوعاً على حفظ سجل أعراض الكيماوي فقط في حسابي الخاص (دون حفظ أي تقارير طبية)، وأعلم أنني أستطيع حذفه نهائياً في أي وقت."
+                      : "I voluntarily consent to storing only my chemotherapy symptom logs in my private account (medical reports are never stored), and I can permanently erase all data anytime."}
+                  </span>
+                </label>
+              )}
 
-              <div className="flex items-center justify-end gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  {authMode === "signin" && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setAuthMode("forgot");
+                        setCloudError(null);
+                        setCloudNotice(null);
+                      }}
+                      className="text-xs font-semibold text-[#0F766E] hover:underline"
+                    >
+                      {lang === "ar" ? "نسيت كلمة المرور؟" : "Forgot password?"}
+                    </button>
+                  )}
+                  {authMode === "forgot" && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setAuthMode("signin");
+                        setCloudError(null);
+                        setCloudNotice(null);
+                      }}
+                      className="text-xs font-semibold text-slate-600 hover:text-[#0F766E] hover:underline"
+                    >
+                      {lang === "ar" ? "العودة لتسجيل الدخول" : "Back to Sign In"}
+                    </button>
+                  )}
+                </div>
+
                 <motion.button
                   type="submit"
                   whileTap={{ scale: 0.96 }}
                   disabled={cloudBusy || authLoading}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#0D9488] px-4 py-2 text-xs font-bold text-white hover:bg-[#0F766E] disabled:opacity-60"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#0F766E] px-4 py-2 text-xs font-bold text-white hover:bg-[#0D9488] disabled:opacity-60"
                 >
                   {cloudBusy && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   <span>
-                    {authMode === "otp"
+                    {authMode === "forgot"
                       ? lang === "ar"
-                        ? "إرسال رابط الدخول"
-                        : "Send Magic Link"
-                      : authMode === "signin"
+                        ? "إرسال رابط إعادة التعيين"
+                        : "Send Reset Link"
+                      : authMode === "otp"
                         ? lang === "ar"
-                          ? "تسجيل الدخول"
-                          : "Sign In"
-                        : lang === "ar"
-                          ? "إنشاء حساب سحابي"
-                          : "Create Cloud Account"}
+                          ? "إرسال رابط الدخول"
+                          : "Send Magic Link"
+                        : authMode === "signin"
+                          ? lang === "ar"
+                            ? "تسجيل الدخول"
+                            : "Sign In"
+                          : lang === "ar"
+                            ? "إنشاء حساب سحابي"
+                            : "Create Cloud Account"}
                   </span>
                 </motion.button>
               </div>
