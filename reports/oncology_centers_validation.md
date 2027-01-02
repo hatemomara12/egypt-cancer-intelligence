@@ -1,6 +1,6 @@
 # Oncology Centers Spatial & Schema Validation Report
 
-- **Validation Timestamp (UTC):** `2027-01-01 03:27:30 UTC`
+- **Validation Timestamp (UTC):** `2027-01-02 03:11:06 UTC`
 - **Source CSV:** `data/raw/oncology_centers/oncology_centers_egypt.csv`
 - **Total Facilities Evaluated:** `28`
 - **Overall Result:** **PASSED WITH WARNINGS** (`0` hard errors, `1` warnings)

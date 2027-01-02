@@ -12,7 +12,16 @@ venv/
 env/
 .env
 .env.*
+!.env.example
 .streamlit/secrets.toml
+
+# Frontend (Next.js) dependencies & build artifacts
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env*.local
+!frontend/.env.example
 
 # Large raw rasters, geospatial bundles, and archives
 data/raw/**/*.tif
